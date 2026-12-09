@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 생물과 생명과학의 특성 (생명과학 Ⅰ-1 01)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  .sumlist { list-style: none; padding: 0; margin: 0; }
+  .sumlist li { position: relative; padding: 18px 24px 18px 84px; margin-bottom: 16px; background: #fff; border-radius: 20px; font-size: 30px; }
+  .sumlist li::before { content: attr(data-k); position: absolute; left: 24px; top: 18px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; text-align: center; line-height: 44px; }
+  .q { font-size: 32px !important; font-weight: 800; margin-bottom: 14px !important; }
+  #l01-quiz .opt, #l01-check .opt { font-size: 27px; padding: 14px 22px; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 18px; }
+  .two .t { background: #fff; border-radius: 22px; padding: 18px 24px; border-top: 12px solid var(--line); }
+  .two .t h3 { font-size: 31px; margin: 0 0 6px; letter-spacing: -.03em; }
+  .two .t .st { font-size: 25px; font-weight: 700; padding: 9px 14px; border-radius: 12px; background: var(--soft); margin-top: 9px; line-height: 1.38; }
+  .two .life { border-top-color: var(--green); } .two .non { border-top-color: var(--dim); }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="l01-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="가운데 세포를 생물의 일곱 가지 특성이 둘러싼 원형 도식">
+      <defs><radialGradient id="l01-cvcell" cx="45%" cy="40%" r="60%"><stop offset="0" stop-color="#d3f9d8"/><stop offset="1" stop-color="#2b8a3e"/></radialGradient></defs>
+      <circle cx="800" cy="250" r="190" fill="none" stroke="#5c6b8a" stroke-width="3" stroke-dasharray="8 10"/>
+      <circle cx="800" cy="250" r="80" fill="url(#l01-cvcell)"/>
+      <circle cx="820" cy="240" r="24" fill="#1c5e2e" opacity=".8"/>
+      <g id="l01-cvring" font-size="24" font-weight="900" text-anchor="middle"></g>
+      <text x="1560" y="510" fill="#7b8598" font-size="18" text-anchor="end">⚠ 세포 크기는 실제 비율이 아닙니다</text>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">생명과학 · Ⅰ 생명 시스템의 구성 · Ⅰ-1 생명과학의 이해 · 01</p>
+    <h1>생물과 생명과학의 특성</h1>
+    <p class="sub" data-step="1">무엇이 생물을 생물이게 할까</p>
+  </div>
+  <aside class="script">
+    <p>오늘은 생물이 가진 공통 특성과, 생물인지 아닌지 애매한 바이러스, 그리고 생명과학이라는 학문의 성격을 봅니다. 학습지 빈칸 번호가 화면 번호와 같으니, 번호가 열리면 그대로 받아 적게 합니다.</p>
+    <p data-at="1">부제의 질문을 기억하게 하고, 수업 끝에 다시 묻겠다고만 말합니다.</p>
+  </aside>
+</section>
+
+<!-- 2 도입 -->
+<section class="slide soft" id="l01-hook" data-title="첫 추리 — 움직이면 생물?" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>스스로 움직이고 장애물에 반응하는 로봇 청소기는 생물일까?</h2>
+  <div class="cols w64">
+    <div class="card">
+      <p>로봇 청소기는 스스로 돌아다니고, 벽에 부딪히면 방향을 바꾸고, 배터리가 떨어지면 충전기로 돌아갑니다.</p>
+      <p class="mt">반대로 감기를 일으키는 바이러스는 혼자서는 꼼짝도 하지 않습니다.</p>
+    </div>
+    <div class="card yel">
+      <h3>여러분의 추리는?</h3>
+      <div class="opts">
+        <div class="opt">㉠ 움직이고 반응하니 로봇 청소기는 생물이다</div>
+        <div class="opt">㉡ 움직임 하나만으로는 판단할 수 없다</div>
+        <div class="opt">㉢ 바이러스는 움직이지 않으니 확실히 생물이 아니다</div>
+      </div>
+      <p class="small mt" data-step="1">하나를 고르고, 고른 까닭을 한 문장으로 말해 보세요. 답은 수업 끝에 다시 봅니다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>첫 추리 질문입니다. 생물과 무생물을 가르는 기준이 무엇일지 떠올리게 합니다.</p>
+    <p data-at="1">손을 들어 고르게 하고 두세 명에게 까닭을 묻습니다. 답은 주지 않습니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="l01-key" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 다섯 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(5,1fr)">
+    <div class="card"><b>세포</b><span>생물을 이루는 기본 단위</span></div>
+    <div class="card"><b>물질대사</b><span>생물 안에서 일어나는 화학 반응</span></div>
+    <div class="card"><b>항상성</b><span>몸 안 상태를 일정하게 유지하는 성질</span></div>
+    <div class="card"><b>적응과 진화</b><span>환경에 맞게 변해 가는 생물</span></div>
+    <div class="card"><b>바이러스</b><span>생물과 비생물의 특성을 함께 지님</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~13번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 다섯 개를 읽어 주기만 하고 설명은 하지 않습니다.</p>
+  </aside>
+</section>
+
+<!-- 4 세포와 물질대사 -->
+<section class="slide" id="l01-cell" data-title="세포와 물질대사" data-part="① 생물의 특성">
+  <p class="kicker">① 생물의 특성 · 몸을 이루는 단위와 몸 안의 화학 반응</p>
+  <h2>생물은 세포로 되어 있고, 물질대사를 한다</h2>
+  <svg viewBox="0 0 1400 330" width="1400" height="330" aria-label="왼쪽 단세포 생물(짚신벌레)과 다세포 생물(사람), 오른쪽 동화 작용과 이화 작용 화살표">
+    <defs>
+      <marker id="l01-ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#161b28"/></marker>
+    </defs>
+    <ellipse cx="160" cy="150" rx="120" ry="60" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="4"/>
+    <circle cx="190" cy="140" r="22" fill="#2b8a3e" opacity=".7"/>
+    <text x="160" y="250" font-size="24" font-weight="900" fill="#161b28" text-anchor="middle">단세포 생물</text>
+    <text x="160" y="282" font-size="21" font-weight="800" fill="#5f6b80" text-anchor="middle">세포 하나 = 한 개체</text><text x="160" y="310" font-size="21" font-weight="800" fill="#5f6b80" text-anchor="middle">(예: 짚신벌레)</text>
+    <g fill="#ffe8cc" stroke="#e8590c" stroke-width="3">
+      <rect x="350" y="70" width="60" height="50" rx="10"/><rect x="410" y="70" width="60" height="50" rx="10"/><rect x="470" y="70" width="60" height="50" rx="10"/>
+      <rect x="350" y="120" width="60" height="50" rx="10"/><rect x="410" y="120" width="60" height="50" rx="10"/><rect x="470" y="120" width="60" height="50" rx="10"/>
+      <rect x="350" y="170" width="60" height="50" rx="10"/><rect x="410" y="170" width="60" height="50" rx="10"/><rect x="470" y="170" width="60" height="50" rx="10"/>
+    </g>
+    <text x="440" y="250" font-size="24" font-weight="900" fill="#161b28" text-anchor="middle">다세포 생물</text>
+    <text x="440" y="282" font-size="21" font-weight="800" fill="#5f6b80" text-anchor="middle">많은 세포 = 한 개체</text><text x="440" y="310" font-size="21" font-weight="800" fill="#5f6b80" text-anchor="middle">(예: 사람)</text>
+    <g data-step="2">
+      <rect x="700" y="40" width="660" height="250" rx="22" fill="#f8fafc" stroke="#c9d1dd" stroke-width="2"/>
+      <text x="1030" y="80" font-size="26" font-weight="900" fill="#161b28" text-anchor="middle">물질대사 = 동화 작용 + 이화 작용 (효소가 관여)</text>
+      <text x="790" y="168" font-size="24" font-weight="900" fill="#2b8a3e">작은 물질</text>
+      <line x1="930" y1="160" x2="1110" y2="160" stroke="#161b28" stroke-width="4" marker-end="url(#l01-ar)"/>
+      <text x="1130" y="168" font-size="24" font-weight="900" fill="#2b8a3e">큰 물질</text>
+      <text x="1020" y="124" font-size="21" font-weight="800" fill="#2b8a3e" text-anchor="middle">동화 작용 (예: 광합성) · 에너지 흡수</text>
+      <text x="790" y="222" font-size="24" font-weight="900" fill="#d9480f">큰 물질</text>
+      <line x1="1110" y1="214" x2="930" y2="214" stroke="#161b28" stroke-width="4" marker-end="url(#l01-ar)" transform="translate(0,0)"/>
+      <text x="1130" y="222" font-size="24" font-weight="900" fill="#d9480f">작은 물질</text>
+      <text x="1020" y="266" font-size="21" font-weight="800" fill="#d9480f" text-anchor="middle">이화 작용 (예: 세포 호흡) · 에너지 방출</text>
+    </g>
+  </svg>
+  <p class="big" data-step="1">모든 생물은 <b class="blank" data-n="1" data-step="1">세포</b>로 이루어져 있다 — 생명 활동의 기본 단위</p>
+  <p class="big" data-step="2">생물 안에서 일어나는 모든 화학 반응 → <b class="blank" data-n="2" data-step="2">물질대사</b></p>
+  <aside class="script">
+    <p>생물의 첫 번째 특성입니다. 짚신벌레처럼 세포 하나가 한 개체인 생물도, 사람처럼 수많은 세포가 모인 생물도 있습니다.</p>
+    <p data-at="1">빈칸 1번, 세포. 생물은 모두 세포로 이루어져 있습니다.</p>
+    <p data-at="2">빈칸 2번, 물질대사. 작은 물질로 큰 물질을 만드는 동화 작용, 큰 물질을 작게 분해하며 에너지를 얻는 이화 작용이 있고, 둘 다 효소가 도와줍니다. 오른쪽 아래 화살표 방향을 학생에게 짚어 보게 합니다.</p>
+  </aside>
+</section>
+
+<!-- 5 자극과 반응, 항상성 -->
+<section class="slide" id="l01-home" data-title="자극과 반응, 항상성" data-part="① 생물의 특성">
+  <p class="kicker">① 생물의 특성 · 바깥이 변해도</p>
+  <h2>자극에 반응하고, 몸 안을 일정하게 지킨다</h2>
+  <div class="two">
+    <div class="t life"><h3>자극과 반응</h3>
+      <div class="st">미모사 잎을 건드리면 잎이 접힌다</div>
+      <div class="st">밝은 곳에 가면 눈의 동공이 작아진다</div></div>
+    <div class="t life" data-step="1"><h3>몸 안을 일정하게</h3>
+      <div class="st">추운 날에도 사람의 체온은 약 37 ℃로 유지된다</div>
+      <div class="st">식사 뒤에도 혈당량이 일정한 범위로 돌아온다</div></div>
+  </div>
+  <p class="big center mt2" data-step="2">환경이 변해도 몸 안의 상태를 일정하게 유지하는 성질 → <b class="blank" data-n="3" data-step="2">항상성</b></p>
+  <aside class="script">
+    <p>미모사 잎을 건드리면 접히고, 밝은 곳에서는 동공이 작아집니다. 자극에 대한 반응이에요.</p>
+    <p data-at="1">겨울 운동장에 서 있어도 체온은 약 37 ℃, 밥을 먹은 뒤에도 혈당량은 일정한 범위로 돌아옵니다.</p>
+    <p data-at="2">빈칸 3번, 항상성. 자세한 원리는 Ⅱ단원 항상성과 몸의 기능에서 배웁니다.</p>
+  </aside>
+</section>
+
+<!-- 6 발생·생장, 생식·유전, 적응·진화 -->
+<section class="slide" id="l01-evo" data-title="자라고, 물려주고, 변해 간다" data-part="① 생물의 특성">
+  <p class="kicker">① 생물의 특성 · 세대를 거치며</p>
+  <h2>자라고, 물려주고, 환경에 맞게 변해 간다</h2>
+  <svg viewBox="0 0 1400 260" width="1400" height="260" aria-label="수정란에서 세포 분열로 개체가 되는 발생, 어버이의 유전 정보가 자손에게 전해지는 유전, 사막여우의 큰 귀 같은 적응">
+    <defs><marker id="l01-ar2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#5f6b80"/></marker></defs>
+    <circle cx="80" cy="110" r="34" fill="#fff3bf" stroke="#f59f00" stroke-width="4"/>
+    <g fill="#fff3bf" stroke="#f59f00" stroke-width="3"><circle cx="200" cy="96" r="22"/><circle cx="200" cy="128" r="22"/><circle cx="300" cy="92" r="16"/><circle cx="326" cy="92" r="16"/><circle cx="300" cy="124" r="16"/><circle cx="326" cy="124" r="16"/></g>
+    <line x1="118" y1="110" x2="170" y2="110" stroke="#5f6b80" stroke-width="4" marker-end="url(#l01-ar2)"/>
+    <line x1="230" y1="110" x2="275" y2="110" stroke="#5f6b80" stroke-width="4" marker-end="url(#l01-ar2)"/>
+    <text x="200" y="200" font-size="23" font-weight="900" fill="#161b28" text-anchor="middle">수정란 → 세포 분열 → 개체</text>
+    <g data-step="2">
+      <rect x="520" y="60" width="140" height="90" rx="16" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="4"/><text x="590" y="114" font-size="24" font-weight="900" fill="#1864ab" text-anchor="middle">어버이</text>
+      <line x1="665" y1="105" x2="745" y2="105" stroke="#5f6b80" stroke-width="4" marker-end="url(#l01-ar2)"/>
+      <text x="705" y="88" font-size="20" font-weight="800" fill="#5f6b80" text-anchor="middle">생식</text>
+      <rect x="755" y="60" width="140" height="90" rx="16" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="4"/><text x="825" y="114" font-size="24" font-weight="900" fill="#1864ab" text-anchor="middle">자손</text>
+      <text x="707" y="200" font-size="23" font-weight="900" fill="#161b28" text-anchor="middle">유전 정보(DNA)가 전해진다</text>
+    </g>
+    <g data-step="3">
+      <ellipse cx="1180" cy="130" rx="70" ry="44" fill="#ffd8a8" stroke="#d9480f" stroke-width="3"/>
+      <path d="M1130 100 L1100 20 L1160 92 Z M1230 100 L1260 20 L1200 92 Z" fill="#ffc078" stroke="#d9480f" stroke-width="3"/>
+      <text x="1180" y="200" font-size="23" font-weight="900" fill="#161b28" text-anchor="middle">사막여우의 큰 귀 — 열을 잘 내보낸다</text>
+    </g>
+    <text x="1395" y="254" font-size="18" fill="#7b8598" text-anchor="end">⚠ 단순하게 그린 그림</text>
+  </svg>
+  <p class="big" data-step="1">수정란이 세포 분열로 개체가 되고(<b class="blank" data-n="4" data-step="1">발생</b>), 자라서 몸이 커진다(생장)</p>
+  <p class="big" data-step="2">생식으로 어버이의 형질이 자손에게 전해진다 → 생식과 <b class="blank" data-n="5" data-step="2">유전</b></p>
+  <p class="big" data-step="3">환경에 알맞게 변하고(적응), 오랜 세월 여러 세대를 거쳐 새로운 종이 나타난다 → <b class="blank" data-n="6" data-step="3">진화</b></p>
+  <aside class="script">
+    <p>수정란 하나가 세포 분열을 거듭해 개체가 됩니다.</p>
+    <p data-at="1">빈칸 4번, 발생. 개체가 된 뒤 몸이 커지는 것은 생장입니다.</p>
+    <p data-at="2">생물은 생식으로 자손을 남기고, 어버이의 유전 정보가 자손에게 전해집니다. 빈칸 5번, 유전.</p>
+    <p data-at="3">더운 사막에 사는 사막여우는 큰 귀로 열을 잘 내보냅니다. 환경에 맞는 적응이에요. 이런 변화가 여러 세대 쌓여 새 종이 생기는 것이 빈칸 6번, 진화입니다.</p>
+  </aside>
+</section>
+
+<!-- 7 일곱 가지를 함께 -->
+<section class="slide soft" id="l01-all" data-title="여러 특성을 함께 본다" data-part="① 생물의 특성">
+  <p class="kicker">① 생물의 특성 · 첫 추리로 돌아가기</p>
+  <h2>로봇 청소기는 몇 가지를 갖추었을까</h2>
+  <table class="ledger">
+    <tr><td>생물의 특성</td><td class="v">사람</td><td class="v">로봇 청소기</td></tr>
+    <tr><td>세포로 구성</td><td class="v c-green">○</td><td class="v" data-step="1">×</td></tr>
+    <tr><td>물질대사</td><td class="v c-green">○</td><td class="v" data-step="1">× (전기를 쓸 뿐)</td></tr>
+    <tr><td>자극과 반응 · 항상성</td><td class="v c-green">○</td><td class="v" data-step="1">반응은 하지만 프로그램대로</td></tr>
+    <tr><td>발생과 생장 · 생식과 유전</td><td class="v c-green">○</td><td class="v" data-step="1">×</td></tr>
+    <tr><td>적응과 진화</td><td class="v c-green">○</td><td class="v" data-step="1">×</td></tr>
+  </table>
+  <p class="big center mt" data-step="2">움직임 하나가 아니라 생물의 특성을 <b>여러 가지 함께</b> 보고 판단한다</p>
+  <aside class="script">
+    <p>첫 추리로 돌아갑니다. 사람과 로봇 청소기를 생물의 특성으로 비교해 봅시다. 학생에게 하나씩 묻습니다.</p>
+    <p data-at="1">로봇 청소기는 세포도, 물질대사도, 생식도 없습니다. 반응은 하지만 사람이 짠 프로그램대로입니다.</p>
+    <p data-at="2">첫 추리의 답은 ㉡입니다. 그렇다면 움직이지 않는 바이러스는 어떨까요? 다음 장면에서 봅니다.</p>
+  </aside>
+</section>
+
+<!-- 8 세균과 바이러스 -->
+<section class="slide" id="l01-virus" data-title="세균과 바이러스의 구조" data-part="② 바이러스">
+  <p class="kicker">② 바이러스 · 단면으로 비교하기</p>
+  <h2>세균은 세포, 바이러스는 세포가 아니다</h2>
+  <svg viewBox="0 0 1400 360" width="1400" height="360" aria-label="왼쪽 세균 단면(세포벽, 세포막, 세포질, 리보솜, 유전 물질), 오른쪽 바이러스 단면(단백질 껍질 속 핵산)">
+    <rect x="80" y="60" width="520" height="220" rx="110" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="10"/>
+    <rect x="96" y="76" width="488" height="188" rx="94" fill="none" stroke="#8ce99a" stroke-width="4"/>
+    <path d="M220 170 C260 120 320 220 360 160 S440 140 470 180" fill="none" stroke="#c2255c" stroke-width="6"/>
+    <g fill="#5f3dc4"><circle cx="170" cy="130" r="7"/><circle cx="200" cy="220" r="7"/><circle cx="420" cy="110" r="7"/><circle cx="500" cy="220" r="7"/><circle cx="300" cy="235" r="7"/><circle cx="530" cy="140" r="7"/></g>
+    <g font-size="21" font-weight="800" fill="#161b28">
+      <text x="80" y="40">세포벽</text><text x="250" y="40">세포막</text>
+      <text x="370" y="306">유전 물질(DNA)</text><text x="100" y="306">리보솜 · 세포질</text>
+    </g>
+    <text x="340" y="345" font-size="25" font-weight="900" fill="#2b8a3e" text-anchor="middle">세균 — 세포 구조가 있다</text>
+    <g data-step="1">
+      <polygon points="1060,90 1150,140 1150,240 1060,290 970,240 970,140" fill="#ffe3e3" stroke="#e03131" stroke-width="10"/>
+      <path d="M1010 170 C1040 140 1080 220 1110 180 S1100 230 1060 240" fill="none" stroke="#c2255c" stroke-width="6"/>
+      <g font-size="21" font-weight="800" fill="#161b28"><text x="1170" y="140">단백질 껍질</text><text x="1170" y="220">핵산</text></g>
+      <text x="1060" y="345" font-size="25" font-weight="900" fill="#e03131" text-anchor="middle">바이러스 — 세포 구조가 없다</text>
+    </g>
+    <text x="1395" y="20" font-size="18" fill="#7b8598" text-anchor="end">⚠ 바이러스는 세균보다 훨씬 작다 · 크기 비율이 아님</text>
+  </svg>
+  <p class="big" data-step="1">바이러스 = <b class="blank" data-n="8" data-step="2">단백질</b> 껍질 안에 유전 물질인 <b class="blank" data-n="7" data-step="1">핵산</b>이 들어 있는 구조</p>
+  <aside class="script">
+    <p>왼쪽은 세균의 단면입니다. 세포벽과 세포막, 그 안의 세포질과 리보솜, 유전 물질이 있지요. 세균은 세포입니다.</p>
+    <p data-at="1">오른쪽은 바이러스. 빈칸 7번, 핵산이 들어 있습니다.</p>
+    <p data-at="2">그 핵산을 감싼 껍질은 빈칸 8번, 단백질입니다. 세포막도, 리보솜도 없어요. 실제 바이러스는 세균보다 훨씬 작습니다.</p>
+  </aside>
+</section>
+
+<!-- 9 바이러스의 두 얼굴 -->
+<section class="slide" id="l01-mid" data-title="바이러스는 생물일까" data-part="② 바이러스">
+  <p class="kicker">② 바이러스 · 생물의 특성과 비생물의 특성</p>
+  <h2>바이러스는 두 얼굴을 가졌다</h2>
+  <div class="two">
+    <div class="t life"><h3>생물적 특성</h3>
+      <div class="st">유전 물질(핵산)이 있다</div>
+      <div class="st">살아 있는 <b class="blank" data-n="9" data-step="1">숙주 세포</b> 안에서 증식한다</div>
+      <div class="st">유전 물질이 변해 진화한다</div></div>
+    <div class="t non" data-step="2"><h3>비생물적 특성</h3>
+      <div class="st">세포 구조가 없다</div>
+      <div class="st">효소가 없어 스스로 물질대사를 하지 못한다</div>
+      <div class="st">숙주 세포 밖에서는 결정 상태로 만들 수 있다</div></div>
+  </div>
+  <p class="big center mt" data-step="3">바이러스는 생물과 비생물의 <b class="blank" data-n="10" data-step="3">중간</b>적 특성을 지닌다</p>
+  <aside class="script">
+    <p>바이러스는 생물일까요? 생물다운 점부터 봅니다. 유전 물질이 있고,</p>
+    <p data-at="1">빈칸 9번, 숙주 세포 안에 들어가야 그 세포의 효소와 재료를 빌려 증식합니다. 증식하며 변이가 생겨 진화하기도 하지요.</p>
+    <p data-at="2">비생물다운 점. 세포 구조가 없고, 스스로 영양분을 분해해 에너지를 얻지 못합니다. ‘바이러스도 스스로 에너지를 얻는다’는 생각은 틀렸어요. 숙주 밖에서는 물질처럼 결정으로 만들 수도 있습니다.</p>
+    <p data-at="3">빈칸 10번, 중간. 첫 추리의 ㉢처럼 ‘움직이지 않으니 확실히 비생물’이라고 단정하기도 어렵습니다.</p>
+  </aside>
+</section>
+
+<!-- 10 생명과학의 탐구 -->
+<section class="slide soft" id="l01-sci" data-title="생명과학은 어떻게 탐구하나" data-part="③ 생명과학">
+  <p class="kicker">③ 생명과학의 특성 · 탐구 방법</p>
+  <h2>생명 현상을 관찰하고, 실험으로 확인한다</h2>
+  <div class="cols">
+    <div class="card"><h3>관찰</h3><p>현미경으로 세포를 보고, 야외에서 생물의 행동을 기록한다</p></div>
+    <div class="card" data-step="1"><h3>실험</h3><p>조건을 하나만 바꿔 생명 현상의 원인을 확인한다</p></div>
+  </div>
+  <p class="big center mt2" data-step="2">생명과학은 <b class="blank" data-n="11" data-step="2">관찰</b>과 실험으로 생명 현상을 탐구하는 학문이다</p>
+  <aside class="script">
+    <p>생명과학은 생명 현상을 어떻게 탐구할까요? 먼저 자세히 보고 기록합니다.</p>
+    <p data-at="1">그리고 조건을 바꿔 원인을 확인합니다. 융합과학 탐구에서 배운 변인 통제와 같습니다.</p>
+    <p data-at="2">빈칸 11번, 관찰.</p>
+  </aside>
+</section>
+
+<!-- 11 다른 학문과의 연결 -->
+<section class="slide" id="l01-map" data-title="생명과학과 다른 학문" data-part="③ 생명과학">
+  <p class="kicker">③ 생명과학의 특성 · 오늘날의 성과는 함께 만든다</p>
+  <h2>생명과학은 다른 학문과 만나 성과를 낸다</h2>
+  <svg viewBox="0 0 1400 380" width="1400" height="380" aria-label="가운데 생명과학이 화학, 물리학, 정보과학, 의학과 이어진 연결 지도">
+    <g stroke="#adb5bd" stroke-width="5"><line x1="700" y1="190" x2="260" y2="90"/><line x1="700" y1="190" x2="260" y2="300"/><line x1="700" y1="190" x2="1140" y2="90"/><line x1="700" y1="190" x2="1140" y2="300"/></g>
+    <circle cx="700" cy="190" r="100" fill="#2b8a3e"/><text x="700" y="200" font-size="32" font-weight="900" fill="#fff" text-anchor="middle">생명과학</text>
+    <g font-size="27" font-weight="900" text-anchor="middle">
+      <rect x="120" y="50" width="280" height="80" rx="20" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="4"/><text x="260" y="100" fill="#1864ab">정보과학</text>
+      <rect x="120" y="260" width="280" height="80" rx="20" fill="#fff4e6" stroke="#e8590c" stroke-width="4"/><text x="260" y="310" fill="#d9480f">물리학</text>
+      <rect x="1000" y="50" width="280" height="80" rx="20" fill="#f3f0ff" stroke="#7048e8" stroke-width="4"/><text x="1140" y="100" fill="#5f3dc4">화학</text>
+      <rect x="1000" y="260" width="280" height="80" rx="20" fill="#fff0f6" stroke="#c2255c" stroke-width="4"/><text x="1140" y="310" fill="#a61e4d">의학</text>
+    </g>
+    <g font-size="22" font-weight="800" fill="#161b28" text-anchor="middle">
+      <text x="440" y="120" data-step="1">유전체 분석</text>
+      <text x="440" y="290" data-step="2">의료 영상</text>
+      <text x="960" y="120" data-step="3">신약 개발</text>
+      <text x="960" y="290" data-step="3">질병 진단·치료</text>
+    </g>
+  </svg>
+  <p class="big" data-step="1">유전체 분석: 생명과학 + <b class="blank" data-n="12" data-step="1">정보과학</b> (방대한 유전 정보를 컴퓨터로 처리)</p>
+  <p class="big" data-step="2">의료 영상(예: MRI): 생명과학 + <b class="blank" data-n="13" data-step="2">물리학</b> → 성과는 여러 분야가 협력하고 소통하며 나온다</p>
+  <aside class="script">
+    <p>오늘날 생명과학의 성과는 혼자 나오지 않습니다.</p>
+    <p data-at="1">유전체 분석은 엄청난 양의 유전 정보를 컴퓨터로 처리합니다. 빈칸 12번, 정보과학.</p>
+    <p data-at="2">몸속을 들여다보는 MRI 같은 의료 영상은 물리학의 원리를 씁니다. 빈칸 13번, 물리학.</p>
+    <p data-at="3">신약 개발은 화학, 질병의 진단과 치료는 의학과 이어집니다. 그래서 성과를 나누고 함께 소통하는 것도 생명과학의 중요한 특성입니다.</p>
+  </aside>
+</section>
+
+<!-- 12 확인 -->
+<section class="slide" id="l01-check" data-title="확인 — 바이러스의 특성" data-part="정리">
+  <p class="kicker">확인 · 보기 고르기</p>
+  <h2>바이러스에 대한 설명으로 옳은 것은?</h2>
+  <div class="opts" style="max-width:1200px">
+    <div class="opt wrong" data-step="1">㉠ 스스로 영양분을 분해해 에너지를 얻는다</div>
+    <div class="opt right" data-step="1">㉡ 숙주 세포 안에서만 증식한다</div>
+    <div class="opt wrong" data-step="1">㉢ 세포막과 리보솜을 가진 세포이다</div>
+  </div>
+  <aside class="script">
+    <p>손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">㉡입니다. 바이러스는 효소가 없어 스스로 물질대사를 못 하고, 세포 구조도 없습니다.</p>
+  </aside>
+</section>
+
+<!-- 13 정리 -->
+<section class="slide soft" id="l01-sum" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>무엇이 생물을 생물이게 할까</h2>
+  <ul class="sumlist">
+    <li data-k="1" data-step="1">생물은 <b>세포</b>로 이루어져 있고 <b>물질대사</b>를 하며, 자극에 반응하고 <b>항상성</b>을 유지한다</li>
+    <li data-k="2" data-step="2"><b>발생</b>·생장하고, 생식과 <b>유전</b>으로 형질을 물려주며, 적응하고 <b>진화</b>한다 — 여러 특성을 함께 본다</li>
+    <li data-k="3" data-step="3">바이러스: <b>단백질</b> 껍질 + <b>핵산</b>, <b>숙주 세포</b> 안에서만 증식 → 생물과 비생물의 <b>중간</b></li>
+    <li data-k="4" data-step="4">생명과학은 <b>관찰</b>·실험으로 탐구하고, <b>정보과학</b>·<b>물리학</b> 등과 협력해 성과를 낸다</li>
+  </ul>
+  <aside class="script">
+    <p>학습지를 덮고 한 줄씩 말로 먼저 떠올리게 한 다음 열어 줍니다.</p>
+    <p data-at="4">표지의 질문, 무엇이 생물을 생물이게 할까요? 한 문장으로 답하게 하고 마칩니다.</p>
+  </aside>
+</section>
+
+<!-- 14 문제 -->
+<section class="slide" id="l01-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <h2>두 문제만 풀어 봅시다</h2>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. 추운 날에도 체온이 약 37 ℃로 유지되는 것과 가장 관계 깊은 특성은?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="1">㉠ 발생과 생장</div>
+        <div class="opt right" data-step="1">㉡ 항상성</div>
+        <div class="opt wrong" data-step="1">㉢ 적응과 진화</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. 바이러스가 생물과 공통으로 가진 특성은?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="2">㉠ 세포 구조</div>
+        <div class="opt wrong" data-step="2">㉡ 스스로 하는 물질대사</div>
+        <div class="opt right" data-step="2">㉢ 유전 물질(핵산)</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">1번은 ㉡ 항상성.</p>
+    <p data-at="2">2번은 ㉢. 세포 구조와 스스로 하는 물질대사는 바이러스에 없습니다.</p>
+  </aside>
+</section>
+
+<!-- 15 교실에서 해 보기 · 다음 시간 -->
+<section class="slide dark" id="l01-next" data-title="교실에서 해 보기 · 다음 시간" data-part="정리">
+  <p class="kicker">교실에서 해 보기</p>
+  <h2>생물일까, 아닐까 — 판정 카드</h2>
+  <div class="cols">
+    <div class="card"><h3>모둠 활동</h3><p>효모, 씨앗, 불꽃, 바이러스, 로봇 청소기 다섯 장의 카드를 생물의 특성 표에 대어 보고, 생물·비생물·중간으로 나눈 까닭을 한 문장씩 써 보자. 씨앗처럼 지금은 멈춰 있는 것은 어떻게 판단할까?</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">칠판모드 목록으로 →</a></p></div>
+    <div class="card"><h3>다음 시간 · 02 생명 시스템의 구성 단계</h3><p>세포에서 생태계까지, 생명은 어떤 단계로 짜여 있을까요?</p></div>
+  </div>
+  <aside class="script">
+    <p>남은 시간에는 판정 카드 활동을 합니다. 불꽃은 ‘커지고 번진다’는 점 때문에 헷갈리지만 세포·유전 물질이 없습니다. 씨앗은 휴면 중이어도 세포로 되어 있고 조건이 맞으면 물질대사를 시작한다는 점을 짚어 줍니다.</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+<script>
+  /* 표지: 세포를 둘러싼 생물의 특성 일곱 가지 */
+  (function () {
+    var NS = "http://www.w3.org/2000/svg", g = document.getElementById("l01-cvring");
+    var L = ["세포", "물질대사", "자극과 반응", "항상성", "발생과 생장", "생식과 유전", "적응과 진화"];
+    var C = ["#69db7c", "#ffd43b", "#74c0fc", "#ff8787", "#ffa94d", "#b197fc", "#63e6be"];
+    L.forEach(function (t, i) {
+      var a = -Math.PI / 2 + i * 2 * Math.PI / 7, x = 800 + 230 * Math.cos(a) * 1.6, y = 250 + 190 * Math.sin(a);
+      var e = document.createElementNS(NS, "text"); e.setAttribute("x", x.toFixed(1)); e.setAttribute("y", (y + 8).toFixed(1)); e.setAttribute("fill", C[i]); e.textContent = t; g.appendChild(e);
+    });
+  })();
+</script>
+<script src="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/video-links.js" defer></script>
+</body>
+</html>

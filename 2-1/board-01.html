@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 신경 자극의 전도와 시냅스 전달 (생명과학 Ⅱ-1 01)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  table.tb { border-collapse: collapse; font-size: 28px; width: 100%; }
+  table.tb td, table.tb th { border: 2px solid var(--line); padding: 14px 20px; text-align: center; line-height: 1.4; }
+  table.tb th { background: var(--soft); }
+  .sumlist { list-style: none; padding: 0; margin: 0; }
+  .sumlist li { position: relative; padding: 18px 24px 18px 84px; margin-bottom: 16px; background: #fff; border-radius: 20px; font-size: 30px; }
+  .sumlist li::before { content: attr(data-k); position: absolute; left: 24px; top: 18px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; text-align: center; line-height: 44px; }
+  .q { font-size: 32px !important; font-weight: 800; margin-bottom: 14px !important; }
+  #n1-quiz .opt, #n1-check .opt { font-size: 27px; padding: 14px 22px; }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="n1-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="가지 돌기가 뻗은 신경 세포체와 말이집으로 싸인 긴 축삭 돌기, 그리고 다음 뉴런과 맞닿은 축삭 말단">
+      <g stroke="#74c0fc" stroke-width="6" fill="none" stroke-linecap="round">
+        <path d="M260 250 L170 170 M260 250 L150 260 M260 250 L180 350 M200 180 L150 120 M160 260 L90 230 M180 350 L130 410"/>
+      </g>
+      <circle cx="290" cy="250" r="64" fill="#1c3f73" stroke="#74c0fc" stroke-width="5"/>
+      <circle cx="290" cy="250" r="20" fill="#74c0fc"/>
+      <line x1="352" y1="250" x2="1260" y2="250" stroke="#74c0fc" stroke-width="8"/>
+      <g fill="#ffd8a8"><rect x="400" y="228" width="140" height="44" rx="22"/><rect x="570" y="228" width="140" height="44" rx="22"/><rect x="740" y="228" width="140" height="44" rx="22"/><rect x="910" y="228" width="140" height="44" rx="22"/><rect x="1080" y="228" width="140" height="44" rx="22"/></g>
+      <g stroke="#74c0fc" stroke-width="6" fill="none" stroke-linecap="round"><path d="M1260 250 L1340 190 M1260 250 L1350 250 M1260 250 L1340 310"/></g>
+      <g fill="#ffd43b"><circle cx="1346" cy="186" r="12"/><circle cx="1358" cy="250" r="12"/><circle cx="1346" cy="314" r="12"/></g>
+      <path d="M1420 150 Q 1390 250 1420 350" fill="none" stroke="#63e6be" stroke-width="8"/>
+      <g fill="#fff3bf"><circle cx="1380" cy="230" r="4"/><circle cx="1388" cy="262" r="4"/><circle cx="1376" cy="290" r="4"/></g>
+      <text x="1590" y="510" font-size="18" fill="#c9d4ee" text-anchor="end">⚠ 길이와 굵기를 단순하게 바꿔 그린 모식도</text>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">생명과학 · Ⅱ-1 자극에 대한 반응과 항상성 · 01</p>
+    <h1>신경 자극의 전도와 시냅스 전달</h1>
+    <p class="sub" data-step="1">뉴런은 신호를 어떻게 만들고, 어떻게 다음 뉴런에 넘길까</p>
+  </div>
+  <aside class="script">
+    <p>오늘은 신경 세포 하나 안에서 신호가 어떻게 달려가는지(전도), 그리고 뉴런과 뉴런 사이를 어떻게 건너는지(전달)를 봅니다. 학습지 빈칸 번호가 화면 번호와 같으니, 번호가 열리면 그대로 받아 적게 합니다.</p>
+    <p data-at="1">부제의 질문을 기억하게 하고, 수업 끝에 다시 묻겠다고만 말합니다.</p>
+  </aside>
+</section>
+
+<!-- 2 도입 · 첫 추리 -->
+<section class="slide soft" id="n1-hook" data-title="첫 추리 — 신호가 건너는 방향" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>뉴런과 뉴런 사이, 신호는 어느 쪽으로 건널까?</h2>
+  <div class="cols w64">
+    <div class="card">
+      <p>손끝에서 받은 자극은 여러 개의 뉴런을 거쳐 뇌까지 전해진다.</p>
+      <p class="mt">그런데 뉴런과 뉴런은 서로 딱 붙어 있지 않고 <b>아주 좁은 틈</b>을 사이에 두고 마주 보고 있다.</p>
+      <p class="mt">두 뉴런 가운데 어느 쪽을 자극해도 신호가 상대편으로 건너갈까?</p>
+    </div>
+    <div class="card yel">
+      <h3>여러분의 추리는?</h3>
+      <div class="opts">
+        <div class="opt">㉠ 틈을 사이에 두었으니 양쪽 어느 방향으로나 건넌다</div>
+        <div class="opt">㉡ 정해진 한 방향으로만 건넌다</div>
+        <div class="opt">㉢ 틈이 있으면 신호는 건너지 못한다</div>
+      </div>
+      <p class="small mt" data-step="1">하나를 고르고, 고른 까닭을 한 문장으로 말해 보세요. 답은 오늘 수업 뒤쪽에서 확인합니다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>첫 추리 질문입니다. 뉴런 사이의 좁은 틈을 신호가 어느 쪽으로 건널지 생각하게 합니다.</p>
+    <p data-at="1">손을 들어 고르게 하고 두세 명에게 까닭을 묻습니다. 답은 주지 않고 다음 장면으로 넘어갑니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="n1-key" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 네 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(4,1fr)">
+    <div class="card"><b>뉴런</b><span>신경계를 이루는 신경 세포</span></div>
+    <div class="card"><b>활동 전위</b><span>자극을 받아 막전위가 잠깐 뒤집히는 변화</span></div>
+    <div class="card"><b>도약 전도</b><span>말이집 신경에서 흥분이 건너뛰며 전도됨</span></div>
+    <div class="card"><b>시냅스</b><span>한 뉴런과 다음 뉴런이 맞닿은 곳</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~14번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 네 개를 읽어 주기만 하고 설명은 하지 않습니다. 수업 끝 정리에서 다시 나옵니다.</p>
+  </aside>
+</section>
+
+<!-- 4 뉴런의 구조 -->
+<section class="slide" id="n1-neuron" data-title="뉴런의 구조" data-part="① 뉴런과 전도">
+  <p class="kicker">① 뉴런과 전도 · 신경 세포의 생김새</p>
+  <h2>받아들이고, 모으고, 멀리 보낸다</h2>
+  <svg viewBox="0 0 1400 330" width="1400" height="330" aria-label="뉴런의 구조. 왼쪽 신경 세포체와 가지 돌기, 가운데 말이집으로 싸인 축삭 돌기와 그 사이 랑비에 결절, 오른쪽 축삭 말단">
+    <g stroke="#1462d8" stroke-width="6" fill="none" stroke-linecap="round">
+      <path d="M150 170 L70 100 M150 170 L50 180 M150 170 L80 250 M95 120 L60 70 M80 250 L40 290"/>
+    </g>
+    <circle cx="180" cy="170" r="60" fill="#d0ebff" stroke="#1462d8" stroke-width="5"/>
+    <circle cx="180" cy="170" r="20" fill="#1462d8"/>
+    <line x1="238" y1="170" x2="1180" y2="170" stroke="#1462d8" stroke-width="8"/>
+    <g fill="#ffd8a8" stroke="#e8590c" stroke-width="3" data-step="2"><rect x="300" y="150" width="150" height="40" rx="20"/><rect x="480" y="150" width="150" height="40" rx="20"/><rect x="660" y="150" width="150" height="40" rx="20"/><rect x="840" y="150" width="150" height="40" rx="20"/><rect x="1020" y="150" width="140" height="40" rx="20"/></g>
+    <g stroke="#1462d8" stroke-width="6" fill="none" stroke-linecap="round"><path d="M1180 170 L1260 110 M1180 170 L1270 170 M1180 170 L1260 230"/></g>
+    <g fill="#ffd43b" stroke="#e67700" stroke-width="2"><circle cx="1266" cy="106" r="12"/><circle cx="1278" cy="170" r="12"/><circle cx="1266" cy="234" r="12"/></g>
+    <g font-size="24" font-weight="900" fill="#161b28" text-anchor="middle">
+      <text x="70" y="40">가지 돌기</text>
+      <text x="180" y="270">신경 세포체</text>
+      <text x="915" y="126" data-step="1">축삭 돌기</text>
+      <text x="1290" y="300">축삭 말단</text>
+    </g>
+    <g data-step="2" font-size="22" font-weight="800" text-anchor="middle">
+      <text x="555" y="126" fill="#e8590c">말이집</text>
+      <text x="645" y="232" fill="#d9302c">랑비에 결절</text>
+      <line x1="645" y1="208" x2="645" y2="192" stroke="#d9302c" stroke-width="3"/>
+    </g>
+    <text x="1395" y="324" font-size="18" fill="#7b8598" text-anchor="end">⚠ 축삭 돌기 길이를 줄여 그린 모식도</text>
+  </svg>
+  <p class="center">핵이 있는 <b class="blank" data-n="1" data-step="1">신경 세포체</b> · 자극을 받아들이는 가지 돌기 · 흥분을 멀리 보내는 <b class="blank" data-n="2" data-step="1">축삭 돌기</b></p>
+  <p class="center" data-step="2">축삭 돌기를 감싼 <b class="blank" data-n="3" data-step="2">말이집</b>, 말이집 사이 드러난 곳 = 랑비에 결절</p>
+  <aside class="script">
+    <p>뉴런의 모양부터 봅니다. 가지 돌기가 자극을 받아들이고, 신경 세포체가 모읍니다.</p>
+    <p data-at="1">빈칸 1번 신경 세포체, 빈칸 2번 축삭 돌기. 핵과 세포 소기관이 있는 곳이 신경 세포체, 흥분을 멀리 보내는 긴 돌기가 축삭 돌기예요.</p>
+    <p data-at="2">빈칸 3번, 말이집. 어떤 뉴런은 축삭 돌기가 말이집으로 군데군데 싸여 있고, 그 사이 드러난 짧은 부분을 랑비에 결절이라고 합니다. 이것이 다음 장면의 열쇠예요.</p>
+  </aside>
+</section>
+
+<!-- 5 도약 전도 -->
+<section class="slide" id="n1-jump" data-title="도약 전도" data-part="① 뉴런과 전도">
+  <p class="kicker">① 뉴런과 전도 · 말이집이 있으면</p>
+  <h2>말이집 신경은 결절에서 결절로 건너뛴다</h2>
+  <svg viewBox="0 0 1400 360" width="1400" height="360" aria-label="말이집이 없는 신경은 축삭 돌기를 따라 차례로 흥분이 이어지고, 말이집 신경은 랑비에 결절에서만 활동 전위가 생겨 건너뛰며 전도된다">
+    <defs><marker id="n1-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#d9302c"/></marker></defs>
+    <text x="40" y="70" font-size="26" font-weight="900" fill="#161b28">말이집 없음</text>
+    <line x1="260" y1="80" x2="1320" y2="80" stroke="#1462d8" stroke-width="8"/>
+    <g fill="#ff8787"><circle cx="300" cy="80" r="9"/><circle cx="340" cy="80" r="9"/><circle cx="380" cy="80" r="9"/><circle cx="420" cy="80" r="9"/><circle cx="460" cy="80" r="9"/><circle cx="500" cy="80" r="9"/><circle cx="540" cy="80" r="9"/></g>
+    <text x="560" y="130" font-size="22" font-weight="800" fill="#5f6b80">축삭 돌기를 따라 차례차례 이어진다</text>
+    <g data-step="1">
+      <text x="40" y="250" font-size="26" font-weight="900" fill="#161b28">말이집 신경</text>
+      <line x1="260" y1="260" x2="1320" y2="260" stroke="#1462d8" stroke-width="8"/>
+      <g fill="#ffd8a8" stroke="#e8590c" stroke-width="3"><rect x="290" y="240" width="200" height="40" rx="20"/><rect x="520" y="240" width="200" height="40" rx="20"/><rect x="750" y="240" width="200" height="40" rx="20"/><rect x="980" y="240" width="200" height="40" rx="20"/></g>
+      <g fill="#d9302c"><circle cx="505" cy="260" r="10"/><circle cx="735" cy="260" r="10"/><circle cx="965" cy="260" r="10"/><circle cx="1195" cy="260" r="10"/></g>
+      <g stroke="#d9302c" stroke-width="4" fill="none"><path d="M505 236 Q 620 170 730 232" marker-end="url(#n1-ar)"/><path d="M735 236 Q 850 170 960 232" marker-end="url(#n1-ar)"/><path d="M965 236 Q 1080 170 1190 232" marker-end="url(#n1-ar)"/></g>
+      <text x="740" y="325" font-size="22" font-weight="800" fill="#d9302c" text-anchor="middle">랑비에 결절에서만 활동 전위 → 건너뛰어 더 빠르다</text>
+    </g>
+    <text x="1395" y="354" font-size="18" fill="#7b8598" text-anchor="end">⚠ 전도의 차이를 단순하게 비교한 모식도</text>
+  </svg>
+  <p class="big center" data-step="2">결절에서 결절로 건너뛰는 <b class="blank" data-n="4" data-step="2">도약 전도</b> → 말이집 없는 신경보다 빠르다</p>
+  <aside class="script">
+    <p>말이집이 없는 신경은 흥분이 축삭 돌기를 따라 바로 옆으로 차례차례 이어집니다.</p>
+    <p data-at="1">말이집은 전기가 잘 통하지 않아, 말이집 신경에서는 드러난 랑비에 결절에서만 활동 전위가 생겨요.</p>
+    <p data-at="2">빈칸 4번, 도약 전도. 말이집이 절연체처럼 작용해 결절에서 결절로 건너뛰니 같은 거리를 훨씬 빨리 전도합니다.</p>
+  </aside>
+</section>
+
+<!-- 6 휴지 전위 -->
+<section class="slide" id="n1-rest" data-title="휴지 전위와 이온 분포" data-part="② 막전위 변화">
+  <p class="kicker">② 막전위 변화 · 쉬고 있을 때</p>
+  <h2>쉬고 있는 뉴런의 막 안쪽은 바깥보다 음(−)전하</h2>
+  <svg viewBox="0 0 1400 380" width="1400" height="380" aria-label="세포막을 사이에 두고 바깥에는 나트륨 이온이 많고 양전하, 안쪽에는 칼륨 이온이 많고 음전하. 가운데 나트륨-칼륨 펌프가 ATP를 써서 나트륨 이온 3개를 밖으로, 칼륨 이온 2개를 안으로 옮긴다">
+    <defs><marker id="n1-ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#161b28"/></marker></defs>
+    <rect x="60" y="20" width="1280" height="140" fill="#fff4e6"/>
+    <rect x="60" y="220" width="1280" height="140" fill="#e7f5ff"/>
+    <rect x="60" y="160" width="1280" height="60" fill="#ced4da"/>
+    <text x="80" y="52" font-size="24" font-weight="900" fill="#d9480f">세포 바깥 (+)</text>
+    <text x="80" y="350" font-size="24" font-weight="900" fill="#1971c2">세포 안 (−)</text>
+    <g font-size="22" font-weight="900" fill="#d9480f" text-anchor="middle">
+      <text x="260" y="100">Na⁺</text><text x="360" y="130">Na⁺</text><text x="460" y="90">Na⁺</text><text x="920" y="110">Na⁺</text><text x="1020" y="80">Na⁺</text><text x="1120" y="125">Na⁺</text><text x="1220" y="95">Na⁺</text>
+      <text x="560" y="140">+</text><text x="840" y="140">+</text><text x="1290" y="140">+</text>
+    </g>
+    <g font-size="22" font-weight="900" fill="#1971c2" text-anchor="middle">
+      <text x="260" y="290">K⁺</text><text x="360" y="320">K⁺</text><text x="460" y="280">K⁺</text><text x="920" y="300">K⁺</text><text x="1020" y="330">K⁺</text><text x="1120" y="285">K⁺</text><text x="1220" y="315">K⁺</text>
+      <text x="560" y="245">−</text><text x="840" y="245">−</text><text x="1290" y="245">−</text>
+    </g>
+    <g data-step="2">
+      <rect x="640" y="140" width="120" height="100" rx="24" fill="#e6fcf5" stroke="#0ca678" stroke-width="4"/>
+      <text x="700" y="198" font-size="22" font-weight="900" fill="#087f5b" text-anchor="middle">펌프</text>
+      <line x1="670" y1="140" x2="670" y2="60" stroke="#161b28" stroke-width="4" marker-end="url(#n1-ar2)"/>
+      <text x="630" y="60" font-size="22" font-weight="900" fill="#d9480f" text-anchor="end">Na⁺ 3개 밖으로</text>
+      <line x1="730" y1="40" x2="730" y2="130" stroke="#161b28" stroke-width="4" marker-end="url(#n1-ar2)"/>
+      <line x1="730" y1="250" x2="730" y2="300" stroke="#161b28" stroke-width="4" marker-end="url(#n1-ar2)"/>
+      <text x="750" y="320" font-size="22" font-weight="900" fill="#1971c2">K⁺ 2개 안으로</text>
+      <text x="610" y="290" font-size="22" font-weight="900" fill="#e67700" text-anchor="end">ATP 사용</text>
+    </g>
+    <text x="1395" y="374" font-size="18" fill="#7b8598" text-anchor="end">⚠ 이온 수와 크기는 단순하게 나타냄</text>
+  </svg>
+  <p class="center" data-step="1">막 안팎의 전위 차 = <b class="blank" data-n="5" data-step="1">휴지 전위</b> (약 −70 mV) <span data-step="2">· ATP를 써서 Na⁺는 밖, K⁺는 안으로 = <b class="blank" data-n="6" data-step="2">Na⁺-K⁺ 펌프</b></span></p>
+  <aside class="script">
+    <p>자극을 받지 않은 뉴런의 막을 확대해 봅니다. 바깥에는 나트륨 이온이, 안에는 칼륨 이온이 많아요.</p>
+    <p data-at="1">빈칸 5번, 휴지 전위. 이때 막 안쪽은 바깥보다 음전하를 띠고, 그 차이가 약 −70 mV입니다.</p>
+    <p data-at="2">빈칸 6번, 나트륨-칼륨 펌프. ATP 에너지를 써서 나트륨 이온 3개를 밖으로, 칼륨 이온 2개를 안으로 옮기며 이 불균형을 유지해요.</p>
+  </aside>
+</section>
+
+<!-- 7 활동 전위 -->
+<section class="slide" id="n1-ap" data-title="활동 전위 — 막전위가 뒤집히다" data-part="② 막전위 변화">
+  <p class="kicker">② 막전위 변화 · 자극을 받으면</p>
+  <h2>Na⁺가 들어오고, 이어서 K⁺가 나간다</h2>
+  <svg viewBox="0 0 1400 400" width="1400" height="400" aria-label="막전위 변화 그래프. 약 −70 mV에서 나트륨 이온이 들어오며 약 +30 mV까지 올랐다가, 칼륨 이온이 나가며 약 −80 mV 부근까지 내려간 뒤 다시 −70 mV로 돌아온다">
+    <line x1="140" y1="360" x2="1300" y2="360" stroke="#161b28" stroke-width="3"/>
+    <line x1="140" y1="360" x2="140" y2="30" stroke="#161b28" stroke-width="3"/>
+    <line x1="140" y1="132" x2="1300" y2="132" stroke="#adb5bd" stroke-width="2" stroke-dasharray="6 6"/>
+    <g font-size="20" fill="#5f6b80" text-anchor="end"><text x="130" y="69">+30</text><text x="130" y="138">0</text><text x="130" y="300">−70</text><text x="130" y="323">−80</text></g>
+    <text x="156" y="26" font-size="22" font-weight="800" fill="#161b28">막전위(mV)</text>
+    <text x="1300" y="390" font-size="22" font-weight="800" fill="#161b28" text-anchor="end">시간 →</text>
+    <path d="M140 294 L400 294 C 450 294, 470 63, 520 63 C 570 63, 600 317, 680 317 C 760 317, 820 294, 900 294 L1300 294" fill="none" stroke="#1462d8" stroke-width="6"/>
+    <g data-step="1"><path d="M400 294 C 450 294, 470 63, 520 63" fill="none" stroke="#e8590c" stroke-width="10"/>
+      <text x="380" y="190" font-size="24" font-weight="900" fill="#e8590c" text-anchor="end">Na⁺ 들어옴</text></g>
+    <g data-step="2"><circle cx="520" cy="63" r="12" fill="#d9302c"/><text x="560" y="58" font-size="24" font-weight="900" fill="#d9302c">막 안쪽이 잠깐 (+)</text></g>
+    <g data-step="3"><path d="M520 63 C 570 63, 600 317, 680 317" fill="none" stroke="#0ca678" stroke-width="10"/>
+      <text x="700" y="230" font-size="24" font-weight="900" fill="#087f5b">K⁺ 나감</text></g>
+    <text x="1395" y="22" font-size="18" fill="#7b8598" text-anchor="end">⚠ 모양을 보이려고 단순하게 그린 그래프(값은 어림값)</text>
+  </svg>
+  <p class="center" data-step="1"><b class="blank" data-n="7" data-step="1">탈분극</b><span data-step="2"> → 막전위가 뒤집히는 <b class="blank" data-n="8" data-step="2">활동 전위</b></span><span data-step="3"> → 다시 내려가는 <b class="blank" data-n="9" data-step="3">재분극</b></span></p>
+  <aside class="script">
+    <p>자극을 받은 한 지점의 막전위를 시간에 따라 그린 그래프입니다. 처음엔 −70 mV에 머물러요.</p>
+    <p data-at="1">빈칸 7번, 탈분극. 나트륨 통로가 열려 나트륨 이온이 안으로 들어오면 막전위가 빠르게 올라갑니다.</p>
+    <p data-at="2">빈칸 8번, 활동 전위. 약 +30 mV까지 오르니 막 안쪽이 잠깐 양전하가 돼요. 활동 전위 때도 안쪽이 계속 음전하라는 생각은 틀린 겁니다.</p>
+    <p data-at="3">빈칸 9번, 재분극. 이어서 칼륨 이온이 밖으로 나가며 막전위가 다시 내려가고, 잠깐 −70보다 더 내려갔다가 휴지 전위로 돌아옵니다.</p>
+  </aside>
+</section>
+
+<!-- 8 시냅스 -->
+<section class="slide" id="n1-syn" data-title="시냅스에서의 전달" data-part="③ 시냅스 전달">
+  <p class="kicker">③ 시냅스 전달 · 틈을 건너는 화학 신호</p>
+  <h2>축삭 말단에서 물질을 내보내 다음 뉴런을 깨운다</h2>
+  <svg viewBox="0 0 1400 380" width="1400" height="380" aria-label="시냅스 확대 단면. 왼쪽 축삭 말단 속 소포에 담긴 신경 전달 물질이 시냅스 틈으로 분비되어 오른쪽 다음 뉴런 막의 수용체에 결합한다">
+    <path d="M60 40 L380 40 Q 560 40 560 190 Q 560 340 380 340 L60 340 Z" fill="#d0ebff" stroke="#1462d8" stroke-width="5"/>
+    <text x="200" y="80" font-size="24" font-weight="900" fill="#1462d8" text-anchor="middle">축삭 말단</text>
+    <g fill="#fff" stroke="#e8590c" stroke-width="3"><circle cx="300" cy="140" r="34"/><circle cx="420" cy="230" r="34"/><circle cx="260" cy="260" r="34"/></g>
+    <g fill="#e8590c"><circle cx="292" cy="132" r="5"/><circle cx="308" cy="148" r="5"/><circle cx="412" cy="222" r="5"/><circle cx="428" cy="238" r="5"/><circle cx="252" cy="252" r="5"/><circle cx="268" cy="268" r="5"/></g>
+    <text x="300" y="320" font-size="20" font-weight="800" fill="#e8590c" text-anchor="middle">소포</text>
+    <path d="M700 30 L700 350" stroke="#0ca678" stroke-width="8"/>
+    <rect x="700" y="30" width="640" height="320" fill="#e6fcf5"/>
+    <text x="1020" y="80" font-size="24" font-weight="900" fill="#087f5b" text-anchor="middle">다음 뉴런</text>
+    <g fill="none" stroke="#0ca678" stroke-width="5"><path d="M690 120 q 0 -24 20 -24 q 20 0 20 24"/><path d="M690 190 q 0 -24 20 -24 q 20 0 20 24"/><path d="M690 260 q 0 -24 20 -24 q 20 0 20 24"/></g>
+    <text x="630" y="372" font-size="20" font-weight="800" fill="#5f6b80" text-anchor="middle">시냅스 틈</text>
+    <g data-step="1">
+      <path d="M560 150 Q 568 190 560 230" fill="#fff" stroke="#e8590c" stroke-width="3"/>
+      <g fill="#e8590c"><circle cx="600" cy="150" r="6"/><circle cx="620" cy="185" r="6"/><circle cx="595" cy="215" r="6"/><circle cx="640" cy="250" r="6"/><circle cx="625" cy="125" r="6"/></g>
+    </g>
+    <g data-step="2">
+      <g fill="#e8590c"><circle cx="710" cy="104" r="7"/><circle cx="710" cy="174" r="7"/><circle cx="710" cy="244" r="7"/></g>
+      <g font-size="22" font-weight="900" fill="#d9302c"><text x="800" y="170">Na⁺ 들어와 탈분극</text></g>
+      <text x="760" y="300" font-size="22" font-weight="800" fill="#087f5b">수용체</text>
+    </g>
+    <text x="1395" y="22" font-size="18" fill="#7b8598" text-anchor="end">⚠ 틈과 분자 크기를 크게 키운 모식도</text>
+  </svg>
+  <p class="center">맞닿은 곳 = <b class="blank" data-n="10" data-step="1">시냅스</b> <span data-step="1">· 분비되는 <b class="blank" data-n="11" data-step="1">신경 전달 물질</b></span><span data-step="2"> → 다음 뉴런의 <b class="blank" data-n="12" data-step="2">수용체</b>에 결합</span></p>
+  <aside class="script">
+    <p>뉴런과 뉴런 사이를 확대했습니다. 흥분이 축삭 말단에 도착하면 무슨 일이 생길까요?</p>
+    <p data-at="1">빈칸 10번 시냅스, 빈칸 11번 신경 전달 물질. 축삭 말단의 소포가 막과 합쳐지며 신경 전달 물질을 시냅스 틈으로 내보냅니다. 전기 신호가 화학 신호로 바뀌는 순간이에요.</p>
+    <p data-at="2">빈칸 12번, 수용체. 신경 전달 물질이 다음 뉴런 막의 수용체에 결합하면 다음 뉴런의 막이 탈분극되어 흥분이 이어집니다.</p>
+  </aside>
+</section>
+
+<!-- 9 한 방향 -->
+<section class="slide" id="n1-oneway" data-title="흥분 전달은 한 방향" data-part="③ 시냅스 전달">
+  <p class="kicker">③ 시냅스 전달 · 첫 추리의 답</p>
+  <h2>소포는 축삭 말단에만, 수용체는 다음 뉴런에만</h2>
+  <svg viewBox="0 0 1400 320" width="1400" height="320" aria-label="뉴런 A의 축삭 말단에서 뉴런 B로는 흥분이 전달되지만, 뉴런 B를 자극해도 흥분이 뉴런 A로 거꾸로 전달되지 않는다">
+    <defs><marker id="n1-ar3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#161b28"/></marker></defs>
+    <circle cx="140" cy="150" r="46" fill="#d0ebff" stroke="#1462d8" stroke-width="4"/><text x="140" y="158" font-size="26" font-weight="900" fill="#1462d8" text-anchor="middle">A</text>
+    <line x1="186" y1="150" x2="620" y2="150" stroke="#1462d8" stroke-width="7"/><circle cx="632" cy="150" r="14" fill="#ffd43b" stroke="#e67700" stroke-width="3"/>
+    <circle cx="780" cy="150" r="46" fill="#e6fcf5" stroke="#0ca678" stroke-width="4"/><text x="780" y="158" font-size="26" font-weight="900" fill="#087f5b" text-anchor="middle">B</text>
+    <line x1="660" y1="150" x2="734" y2="150" stroke="#0ca678" stroke-width="5"/>
+    <line x1="826" y1="150" x2="1300" y2="150" stroke="#0ca678" stroke-width="7"/>
+    <g data-step="1"><line x1="200" y1="100" x2="1280" y2="100" stroke="#161b28" stroke-width="5" marker-end="url(#n1-ar3)"/>
+      <text x="740" y="80" font-size="24" font-weight="900" fill="#161b28" text-anchor="middle">A를 자극 → B까지 전달 ○</text></g>
+    <g data-step="2"><line x1="1000" y1="210" x2="700" y2="210" stroke="#d9302c" stroke-width="5" marker-end="url(#n1-ar3)"/>
+      <text x="660" y="222" font-size="44" font-weight="900" fill="#d9302c" text-anchor="middle">✕</text>
+      <text x="740" y="270" font-size="24" font-weight="900" fill="#d9302c" text-anchor="middle">B를 자극 → A로 거꾸로는 전달되지 않음</text></g>
+    <text x="1395" y="314" font-size="18" fill="#7b8598" text-anchor="end">⚠ 두 뉴런을 단순하게 이어 그린 모식도</text>
+  </svg>
+  <p class="big center" data-step="2">시냅스에서 흥분은 축삭 말단 → 다음 뉴런, <b class="blank" data-n="13" data-step="2">한 방향</b>으로만 전달된다</p>
+  <aside class="script">
+    <p>첫 추리 질문으로 돌아갑니다. 신호는 양쪽으로 건널 수 있을까요?</p>
+    <p data-at="1">A를 자극하면 흥분이 축삭 말단까지 와서 신경 전달 물질을 내보내고, B로 전달됩니다.</p>
+    <p data-at="2">빈칸 13번, 한 방향. B를 자극해도 A로는 가지 않아요. 신경 전달 물질을 담은 소포는 축삭 말단에만, 수용체는 다음 뉴런 쪽에만 있기 때문입니다. 첫 추리의 답은 ㉡이에요.</p>
+  </aside>
+</section>
+
+<!-- 10 약물과 시냅스 -->
+<section class="slide" id="n1-drug" data-title="약물과 시냅스 전달" data-part="③ 시냅스 전달">
+  <p class="kicker">③ 시냅스 전달 · 약물은 어디에 작용할까</p>
+  <h2>시냅스의 세 군데에서 전달을 바꾼다</h2>
+  <div class="cols" style="grid-template-columns:repeat(3,1fr)">
+    <div class="card" data-step="1"><h3>① 분비</h3><p>신경 전달 물질이 더 많이 또는 덜 분비되게 한다</p></div>
+    <div class="card yel" data-step="2"><h3>② 다시 거두어들이기</h3><p>쓰인 물질을 축삭 말단으로 다시 거두는 <b class="blank" data-n="14" data-step="2">재흡수</b>를 막으면 → 틈에 오래 남아 작용이 길어진다</p>
+      <p class="mt small">예: 일부 우울증 치료제는 세로토닌의 재흡수를 막는다</p></div>
+    <div class="card" data-step="3"><h3>③ 수용체</h3><p>수용체에 대신 결합하거나 막아서 → 전달을 강하게 또는 약하게 만든다</p></div>
+  </div>
+  <p class="center mt2" data-step="3">약물은 분비 · 재흡수 · 수용체 결합에 영향을 주어 시냅스 전달을 바꾼다</p>
+  <aside class="script">
+    <p>성취기준에서 약물이 시냅스 전달에 영향을 주는 사례를 조사하게 합니다. 약물이 작용할 수 있는 곳을 세 군데로 정리해요.</p>
+    <p data-at="1">첫째, 신경 전달 물질의 분비량을 바꿉니다.</p>
+    <p data-at="2">빈칸 14번, 재흡수. 쓰인 신경 전달 물질은 다시 축삭 말단으로 거두어들여지는데, 이걸 막으면 틈에 오래 남아 작용이 길어져요.</p>
+    <p data-at="3">셋째, 수용체에 대신 붙거나 막습니다. 모둠별로 조사할 약물 하나를 정해 세 군데 중 어디에 작용하는지 찾아보게 합니다.</p>
+  </aside>
+</section>
+
+<!-- 11 전도와 전달 비교 -->
+<section class="slide soft" id="n1-cmp" data-title="전도와 전달" data-part="③ 시냅스 전달">
+  <p class="kicker">정리하며 · 두 낱말 구별하기</p>
+  <h2>뉴런 안에서는 전도, 뉴런 사이에서는 전달</h2>
+  <table class="tb">
+    <tr><th style="width:20%"></th><th>흥분의 전도</th><th>흥분의 전달</th></tr>
+    <tr><th>일어나는 곳</th><td>한 뉴런 안(축삭 돌기를 따라)</td><td data-step="1">뉴런과 뉴런 사이(시냅스)</td></tr>
+    <tr><th>신호의 형태</th><td>막전위 변화(전기 신호)</td><td data-step="1">신경 전달 물질(화학 신호)</td></tr>
+    <tr><th>빠르게 하는 것</th><td>말이집 → 도약 전도</td><td data-step="2">—</td></tr>
+    <tr><th>방향</th><td>축삭 돌기를 따라 이어짐</td><td data-step="2">축삭 말단 → 다음 뉴런, 한 방향</td></tr>
+  </table>
+  <aside class="script">
+    <p>헷갈리기 쉬운 두 낱말을 표로 구별합니다. 전도는 한 뉴런 안, 막전위 변화가 이어지는 것이에요.</p>
+    <p data-at="1">전달은 뉴런 사이, 신경 전달 물질이라는 화학 신호로 건너는 것입니다.</p>
+    <p data-at="2">그리고 전달은 한 방향이에요. 표를 학습지 정리 칸에 옮겨 적게 해도 좋습니다.</p>
+  </aside>
+</section>
+
+<!-- 12 확인 -->
+<section class="slide" id="n1-check" data-title="확인 — 활동 전위 때 막 안쪽" data-part="정리">
+  <p class="kicker">확인</p>
+  <h2>활동 전위가 생길 때 막 안쪽의 전하는?</h2>
+  <div class="card">
+    <div class="opts">
+      <div class="opt wrong" data-step="1">㉠ 휴지 상태처럼 계속 음(−)전하이다</div>
+      <div class="opt right" data-step="1">㉡ Na⁺가 들어와 잠깐 양(+)전하가 된다</div>
+      <div class="opt wrong" data-step="1">㉢ 이온이 모두 빠져나가 전하가 사라진다</div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>손가락으로 답을 들게 해요.</p>
+    <p data-at="1">㉡입니다. 막전위가 약 +30 mV까지 오르니 안쪽이 잠깐 양전하가 됩니다. 그래프의 0 mV 선을 넘는 부분을 다시 짚어 줍니다.</p>
+  </aside>
+</section>
+
+<!-- 13 정리 -->
+<section class="slide soft" id="n1-sum" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>신호를 만들고, 달리고, 건넌다</h2>
+  <ul class="sumlist">
+    <li data-k="1" data-step="1"><b>뉴런</b>: 가지 돌기 → 신경 세포체 → 축삭 돌기, 말이집 신경은 랑비에 결절에서 <b>도약 전도</b></li>
+    <li data-k="2" data-step="2">휴지 전위 약 −70 mV(안쪽 −), Na⁺-K⁺ 펌프가 ATP로 Na⁺는 밖, K⁺는 안</li>
+    <li data-k="3" data-step="3">Na⁺ 유입 → 탈분극(<b>활동 전위</b>, 안쪽 잠깐 +) → K⁺ 유출 → 재분극</li>
+    <li data-k="4" data-step="4"><b>시냅스</b>: 신경 전달 물질 → 수용체, 한 방향 · 약물은 분비 · 재흡수 · 수용체에 작용</li>
+  </ul>
+  <aside class="script">
+    <p>학습지를 덮고 한 줄씩 말로 먼저 떠올리게 한 다음 열어 줍니다.</p>
+    <p data-at="4">표지의 질문, 뉴런은 신호를 어떻게 만들고 넘길까에 한 문장으로 답하게 하고 마칩니다.</p>
+  </aside>
+</section>
+
+<!-- 14 문제 -->
+<section class="slide" id="n1-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <h2>두 문제만 풀어 봅시다</h2>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. 말이집 신경에서 활동 전위가 생기는 곳은?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="1">㉠ 말이집으로 싸인 부분 전체</div>
+        <div class="opt right" data-step="1">㉡ 랑비에 결절</div>
+        <div class="opt wrong" data-step="1">㉢ 가지 돌기에서만</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. 신경 전달 물질의 재흡수를 막는 약물을 먹으면?</p>
+      <div class="opts">
+        <div class="opt right" data-step="2">㉠ 물질이 시냅스 틈에 오래 남아 작용이 길어진다</div>
+        <div class="opt wrong" data-step="2">㉡ 신경 전달 물질이 분비되지 않는다</div>
+        <div class="opt wrong" data-step="2">㉢ 흥분이 거꾸로 전달된다</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">1번은 ㉡. 말이집은 전기가 잘 통하지 않아 결절에서만 활동 전위가 생깁니다.</p>
+    <p data-at="2">2번은 ㉠. 거두어들이지 못하니 틈에 오래 남아요. 전달 방향은 바뀌지 않습니다.</p>
+  </aside>
+</section>
+
+<!-- 15 교실 활동·다음 시간 -->
+<section class="slide dark" id="n1-next" data-title="교실에서 해 보기 · 다음 시간" data-part="정리">
+  <p class="kicker">교실에서 해 보기</p>
+  <h2>막전위 그래프를 몸으로 설명해 보기</h2>
+  <div class="cols">
+    <div class="card"><h3>모둠 활동 · 생각해 볼 질문</h3><p>짝과 함께 막전위 그래프를 그리고, 오르는 구간 · 꼭대기 · 내려가는 구간에서 어떤 이온이 어느 쪽으로 움직이는지 말로 설명해 보세요. 말이집이 손상되면 전도가 어떻게 달라질까요?</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">칠판모드 목록으로 →</a></p></div>
+    <div class="card"><h3>다음 시간 · 02 신경계의 구조와 기능</h3><p>뜨거운 냄비에서 손을 떼는 반응, 대뇌가 판단한 걸까요?</p></div>
+  </div>
+  <aside class="script">
+    <p>남은 시간에는 짝 활동을 합니다. 학습지 뒷면에 그래프를 그리고 구간마다 이온의 움직임을 써 보게 하세요.</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+<script src="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/video-links.js" defer></script>
+</body>
+</html>

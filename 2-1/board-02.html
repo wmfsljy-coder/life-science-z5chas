@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 신경계의 구조와 기능 (생명과학 Ⅱ-1 02)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  .brain { display: grid; grid-template-columns: 620px 1fr; gap: 26px; align-items: start; }
+  .parts { display: grid; gap: 12px; }
+  .parts .p { background: #fff; border-radius: 16px; padding: 12px 18px; border-left: 10px solid var(--line); font-size: 26px; line-height: 1.4; }
+  .parts .p b.nm { font-size: 28px; margin-right: 10px; }
+  .parts .a { border-left-color: #f03e3e; } .parts .b { border-left-color: #7048e8; } .parts .c { border-left-color: #f08c00; } .parts .d { border-left-color: #2b8a3e; } .parts .e { border-left-color: #1c7ed6; }
+  table.tb { border-collapse: collapse; font-size: 28px; width: 100%; }
+  table.tb td, table.tb th { border: 2px solid var(--line); padding: 12px 18px; text-align: center; line-height: 1.4; }
+  table.tb th { background: var(--soft); }
+  .sumlist { list-style: none; padding: 0; margin: 0; }
+  .sumlist li { position: relative; padding: 18px 24px 18px 84px; margin-bottom: 16px; background: #fff; border-radius: 20px; font-size: 30px; }
+  .sumlist li::before { content: attr(data-k); position: absolute; left: 24px; top: 18px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; text-align: center; line-height: 44px; }
+  .q { font-size: 32px !important; font-weight: 800; margin-bottom: 14px !important; }
+  #n2-quiz .opt, #n2-check .opt { font-size: 27px; padding: 14px 22px; }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="n2-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="옆에서 본 뇌와 그 아래로 이어지는 척수, 척수에서 갈라져 나오는 신경">
+      <path d="M560 300 C 540 170, 660 60, 820 60 C 990 60, 1090 170, 1070 300 C 1060 350, 990 360, 940 350 L 720 350 C 640 360, 570 340, 560 300 Z" fill="#3b2a4f" stroke="#ff8787" stroke-width="5"/>
+      <g fill="none" stroke="#ff8787" stroke-width="3" opacity=".6"><path d="M640 150 q 40 30 90 0 q 50 -30 100 0 q 50 30 100 0"/><path d="M610 230 q 50 30 100 0 q 50 -30 100 0 q 50 30 120 0"/></g>
+      <ellipse cx="980" cy="390" rx="90" ry="55" fill="#4b3a6e" stroke="#b197fc" stroke-width="4"/>
+      <path d="M840 350 L 870 350 L 870 520 L 840 520 Z" fill="#1c3f73" stroke="#74c0fc" stroke-width="4"/>
+      <g stroke="#74c0fc" stroke-width="4"><line x1="840" y1="420" x2="760" y2="440"/><line x1="870" y1="420" x2="950" y2="450"/><line x1="840" y1="480" x2="760" y2="500"/><line x1="870" y1="480" x2="950" y2="505"/></g>
+      <text x="1590" y="510" font-size="18" fill="#c9d4ee" text-anchor="end">⚠ 단순하게 그린 모식도</text>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">생명과학 · Ⅱ-1 자극에 대한 반응과 항상성 · 02</p>
+    <h1>신경계의 구조와 기능</h1>
+    <p class="sub" data-step="1">판단하는 곳, 균형 잡는 곳, 숨 쉬게 하는 곳 — 신경계는 어떻게 나뉘어 일할까</p>
+  </div>
+  <aside class="script">
+    <p>지난 시간에는 뉴런 하나와 시냅스를 봤어요. 오늘은 수많은 뉴런이 모인 신경계 전체를 지도로 그립니다. 학습지 빈칸 번호가 화면 번호와 같으니, 번호가 열리면 그대로 받아 적게 합니다.</p>
+    <p data-at="1">부제의 질문을 기억하게 하고, 수업 끝에 다시 묻겠다고만 말합니다.</p>
+  </aside>
+</section>
+
+<!-- 2 도입 · 첫 추리 -->
+<section class="slide soft" id="n2-hook" data-title="첫 추리 — 손을 떼는 명령" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>뜨거운 냄비에서 손을 떼는 명령은 어디서 내릴까?</h2>
+  <div class="cols w64">
+    <div class="card">
+      <p>요리를 하다 뜨거운 냄비 손잡이를 잡았다. 생각할 틈도 없이 손이 먼저 떨어졌다.</p>
+      <p class="mt">‘뜨겁다!’는 느낌은 손을 뗀 <b>조금 뒤에</b> 들었다.</p>
+      <p class="mt">손을 떼라는 명령은 어디에서 나왔을까?</p>
+    </div>
+    <div class="card yel">
+      <h3>여러분의 추리는?</h3>
+      <div class="opts">
+        <div class="opt">㉠ 대뇌가 뜨겁다고 판단해서 명령했다</div>
+        <div class="opt">㉡ 대뇌까지 가지 않고 척수에서 바로 명령했다</div>
+        <div class="opt">㉢ 손의 근육이 스스로 판단했다</div>
+      </div>
+      <p class="small mt" data-step="1">하나를 고르고, 고른 까닭을 한 문장으로 말해 보세요. 답은 오늘 수업 뒤쪽에서 확인합니다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>첫 추리 질문입니다. 손을 떼는 반응과 뜨겁다고 느끼는 것, 어느 쪽이 먼저였는지 단서를 줍니다.</p>
+    <p data-at="1">손을 들어 고르게 하고 두세 명에게 까닭을 묻습니다. 답은 주지 않고 다음 장면으로 넘어갑니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="n2-key" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 네 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(4,1fr)">
+    <div class="card"><b>중추 신경계</b><span>정보를 모아 판단하고 명령하는 뇌와 척수</span></div>
+    <div class="card"><b>말초 신경계</b><span>중추와 온몸을 잇는 신경</span></div>
+    <div class="card"><b>자율 신경</b><span>내장 기관을 의지와 관계없이 조절</span></div>
+    <div class="card"><b>무조건 반사</b><span>대뇌를 거치지 않는 빠른 반응</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~14번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 네 개를 읽어 주기만 하고 설명은 하지 않습니다. 수업 끝 정리에서 다시 나옵니다.</p>
+  </aside>
+</section>
+
+<!-- 4 신경계의 구분 -->
+<section class="slide" id="n2-tree" data-title="신경계의 구분" data-part="① 신경계 지도">
+  <p class="kicker">① 신경계 지도 · 크게 두 부분</p>
+  <h2>모아서 판단하는 곳과, 잇는 길</h2>
+  <svg viewBox="0 0 1400 400" width="1400" height="400" aria-label="신경계가 뇌와 척수로 된 중추 신경계와, 체성 신경계와 자율 신경계로 된 말초 신경계로 나뉘는 가지 그림. 자율 신경계는 다시 교감 신경과 부교감 신경으로 나뉜다">
+    <g font-size="28" font-weight="900" text-anchor="middle">
+      <rect x="600" y="10" width="200" height="70" rx="16" fill="#343a40"/><text x="700" y="55" fill="#fff">신경계</text>
+      <g data-step="1"><rect x="190" y="130" width="300" height="70" rx="16" fill="#ffe3e3" stroke="#f03e3e" stroke-width="4"/><text x="340" y="175" fill="#c92a2a">중추 신경계</text>
+        <rect x="140" y="270" width="160" height="64" rx="14" fill="#fff" stroke="#f03e3e" stroke-width="3"/><text x="220" y="312" fill="#c92a2a">뇌</text>
+        <rect x="380" y="270" width="160" height="64" rx="14" fill="#fff" stroke="#f03e3e" stroke-width="3"/><text x="460" y="312" fill="#c92a2a">척수</text></g>
+      <g data-step="2"><rect x="910" y="130" width="300" height="70" rx="16" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="4"/><text x="1060" y="175" fill="#1864ab">말초 신경계</text>
+        <rect x="720" y="250" width="280" height="100" rx="14" fill="#fff" stroke="#1c7ed6" stroke-width="3"/><text x="860" y="292" fill="#1864ab">체성 신경계</text><text x="860" y="330" font-size="22" fill="#5f6b80">감각 · 운동 신경 (골격근)</text></g>
+      <g data-step="3"><rect x="1060" y="250" width="300" height="100" rx="14" fill="#e6fcf5" stroke="#0ca678" stroke-width="3"/><text x="1210" y="292" fill="#087f5b">자율 신경계</text><text x="1210" y="330" font-size="22" fill="#5f6b80">교감 · 부교감 (내장 기관)</text></g>
+    </g>
+    <g stroke="#495057" stroke-width="4" fill="none">
+      <path d="M700 80 L 700 105 L 340 105 L 340 130" data-step="1"/><path d="M340 200 L 340 235 L 220 235 L 220 270 M340 235 L 460 235 L 460 270" data-step="1"/>
+      <path d="M700 105 L 1060 105 L 1060 130" data-step="2"/><path d="M1060 200 L 1060 225 L 860 225 L 860 250" data-step="2"/><path d="M1060 225 L 1210 225 L 1210 250" data-step="3"/>
+    </g>
+    <text x="1395" y="394" font-size="18" fill="#7b8598" text-anchor="end">⚠ 고교 수준으로 줄인 분류도</text>
+  </svg>
+  <p class="center">뇌 · 척수 = <b class="blank" data-n="1" data-step="1">중추 신경계</b> <span data-step="2">· 온몸을 잇는 <b class="blank" data-n="2" data-step="2">말초 신경계</b></span><span data-step="3"> · 내장 기관 조절 <b class="blank" data-n="3" data-step="3">자율 신경계</b></span></p>
+  <aside class="script">
+    <p>신경계 전체의 지도를 그립니다. 맨 위가 신경계예요.</p>
+    <p data-at="1">빈칸 1번, 중추 신경계. 정보를 모아 판단하고 명령하는 뇌와 척수입니다.</p>
+    <p data-at="2">빈칸 2번, 말초 신경계. 중추와 온몸을 잇는 신경이에요. 감각 신경과, 의지로 골격근을 움직이는 운동 신경이 체성 신경계입니다.</p>
+    <p data-at="3">빈칸 3번, 자율 신경계. 심장이나 위처럼 내장 기관을 내 의지와 관계없이 조절해요. 뒤에서 교감과 부교감을 자세히 봅니다.</p>
+  </aside>
+</section>
+
+<!-- 5 뇌의 구조 -->
+<section class="slide" id="n2-brain" data-title="뇌의 구조와 기능" data-part="② 뇌">
+  <p class="kicker">② 뇌 · 부위마다 맡은 일</p>
+  <h2>뇌는 부위마다 하는 일이 다르다</h2>
+  <div class="brain">
+    <svg viewBox="0 0 620 440" width="620" height="440" aria-label="옆에서 자른 뇌 단면. 위쪽 큰 대뇌, 가운데 간뇌, 그 아래 중간뇌와 뇌교와 연수, 뒤쪽 아래 소뇌">
+      <path d="M50 240 C 30 120, 150 30, 320 30 C 490 30, 590 120, 570 240 C 560 290, 480 300, 430 292 L 200 292 C 120 302, 60 285, 50 240 Z" fill="#ffe3e3" stroke="#f03e3e" stroke-width="4"/>
+      <g fill="none" stroke="#f03e3e" stroke-width="2.5" opacity=".5"><path d="M120 120 q 40 30 90 0 q 50 -30 100 0 q 50 30 100 0"/><path d="M90 200 q 50 30 100 0 q 50 -30 100 0 q 50 30 120 0"/></g>
+      <ellipse cx="330" cy="245" rx="58" ry="34" fill="#fff3bf" stroke="#f08c00" stroke-width="4"/>
+      <ellipse cx="360" cy="300" rx="30" ry="22" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="4"/>
+      <ellipse cx="368" cy="342" rx="34" ry="22" fill="#f1f3f5" stroke="#868e96" stroke-width="3"/>
+      <path d="M342 360 L 394 360 L 384 430 L 352 430 Z" fill="#d0ebff" stroke="#1c7ed6" stroke-width="4"/>
+      <ellipse cx="490" cy="340" rx="80" ry="50" fill="#f3f0ff" stroke="#7048e8" stroke-width="4"/>
+      <g fill="none" stroke="#7048e8" stroke-width="2" opacity=".6"><path d="M430 330 q 60 -20 120 0"/><path d="M425 350 q 65 -20 130 0"/></g>
+      <g font-size="26" font-weight="900">
+        <text x="200" y="140" fill="#c92a2a" data-step="1">①</text>
+        <text x="500" y="355" fill="#5f3dc4" data-step="2">②</text>
+        <text x="314" y="254" fill="#e67700" data-step="3">③</text>
+        <text x="282" y="310" fill="#2b8a3e" data-step="4">④</text>
+        <line x1="306" y1="302" x2="330" y2="300" stroke="#2b8a3e" stroke-width="3" data-step="4"/>
+        <text x="282" y="415" fill="#1c7ed6" data-step="5">⑤</text>
+        <line x1="306" y1="407" x2="350" y2="400" stroke="#1c7ed6" stroke-width="3" data-step="5"/>
+      </g>
+      <text x="420" y="398" font-size="18" fill="#868e96">뇌교</text>
+      <text x="615" y="434" font-size="16" fill="#7b8598" text-anchor="end">⚠ 단순화한 단면</text>
+    </svg>
+    <div class="parts">
+      <div class="p a" data-step="1"><b class="nm">① <b class="blank" data-n="4" data-step="1">대뇌</b></b>감각 · 운동 · 기억 · 판단 같은 고등 정신 활동</div>
+      <div class="p b" data-step="2"><b class="nm">② <b class="blank" data-n="5" data-step="2">소뇌</b></b>몸의 균형을 잡고 운동을 정교하게 조절</div>
+      <div class="p c" data-step="3"><b class="nm">③ <b class="blank" data-n="6" data-step="3">간뇌</b></b>체온 · 혈당 · 삼투압 같은 항상성 조절</div>
+      <div class="p d" data-step="4"><b class="nm">④ <b class="blank" data-n="7" data-step="4">중간뇌</b></b>안구 운동, 동공 반사</div>
+      <div class="p e" data-step="5"><b class="nm">⑤ <b class="blank" data-n="8" data-step="5">연수</b></b>호흡 · 심장 박동 · 소화 운동 조절</div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>뇌를 옆에서 자른 단면입니다. 번호를 하나씩 열며 먼저 이름을 물어봅니다.</p>
+    <p data-at="1">빈칸 4번, 대뇌. 가장 큰 부분으로 감각을 느끼고, 움직임을 명령하고, 기억하고 판단합니다.</p>
+    <p data-at="2">빈칸 5번, 소뇌. 뒤쪽 아래에서 몸의 균형과 정교한 운동을 맡아요.</p>
+    <p data-at="3">빈칸 6번, 간뇌. 체온, 혈당, 몸속 물의 양 같은 항상성을 조절합니다. 다음 시간의 주인공이에요.</p>
+    <p data-at="4">빈칸 7번, 중간뇌. 눈을 움직이고, 빛에 따라 동공 크기를 조절하는 반사의 중추입니다.</p>
+    <p data-at="5">빈칸 8번, 연수. 호흡과 심장 박동, 소화 운동을 조절해 생명 유지에 꼭 필요한 곳이에요. 중간뇌와 연수 사이의 뇌교는 오늘은 이름만 알아 둡니다.</p>
+  </aside>
+</section>
+
+<!-- 6 어디가 다쳤을까 -->
+<section class="slide soft" id="n2-where" data-title="어느 부위의 문제일까" data-part="② 뇌">
+  <p class="kicker">② 뇌 · 적용해 보기</p>
+  <h2>이런 일이 생기면, 뇌의 어느 부위와 관련 있을까?</h2>
+  <table class="tb">
+    <tr><th style="width:62%">상황</th><th>관련 부위</th></tr>
+    <tr><td>눈을 감고 한 발로 서면 몸이 자꾸 기울어진다</td><td data-step="1"><b>소뇌</b> (균형)</td></tr>
+    <tr><td>더운 곳에서 땀이 나지 않아 체온이 계속 오른다</td><td data-step="2"><b>간뇌</b> (체온 조절)</td></tr>
+    <tr><td>밝은 빛을 비춰도 동공 크기가 변하지 않는다</td><td data-step="3"><b>중간뇌</b> (동공 반사)</td></tr>
+    <tr><td>숨 쉬는 리듬과 심장 박동이 불규칙해진다</td><td data-step="4"><b>연수</b> (호흡 · 심장 박동)</td></tr>
+  </table>
+  <aside class="script">
+    <p>방금 배운 다섯 부위를 적용해 봅니다. 한 줄씩 읽고 모둠별로 답을 들게 한 다음 엽니다.</p>
+    <p data-at="1">균형은 소뇌.</p>
+    <p data-at="2">체온 조절은 간뇌.</p>
+    <p data-at="3">동공 반사는 중간뇌.</p>
+    <p data-at="4">호흡과 심장 박동은 연수입니다. 실제 증상은 여러 원인이 겹칠 수 있으니, 여기서는 각 부위의 기능을 익히는 연습으로만 쓴다고 말해 줍니다.</p>
+  </aside>
+</section>
+
+<!-- 7 척수 -->
+<section class="slide" id="n2-cord" data-title="척수 — 통로이자 반사 중추" data-part="③ 척수와 반사">
+  <p class="kicker">③ 척수와 반사 · 척수가 하는 두 가지 일</p>
+  <h2>뇌와 온몸을 잇는 길, 그리고 빠른 반사의 중추</h2>
+  <div class="cols">
+    <div class="card"><h3>① 통로</h3><p>몸에서 온 감각 정보를 뇌로 올려 보내고, 뇌의 명령을 몸으로 내려보낸다.</p></div>
+    <div class="card" data-step="1"><h3>② 반사의 중추</h3><p>무릎 반사, 뜨거운 것에서 손을 떼는 회피 반사, 배변 · 배뇨 반사의 중추</p></div>
+  </div>
+  <p class="big center mt2" data-step="1">뇌와 말초 신경을 잇는 통로이자 반사 중추 = <b class="blank" data-n="9" data-step="1">척수</b></p>
+  <aside class="script">
+    <p>척수는 등뼈 속을 지나는 굵은 신경 다발이에요. 첫째, 뇌와 몸을 잇는 통로입니다.</p>
+    <p data-at="1">빈칸 9번, 척수. 둘째, 일부 반사는 뇌까지 가지 않고 척수에서 바로 명령을 내립니다. 첫 추리의 답이 여기 있어요.</p>
+  </aside>
+</section>
+
+<!-- 8 반사궁 -->
+<section class="slide" id="n2-arc" data-title="손을 떼는 반사의 경로" data-part="③ 척수와 반사">
+  <p class="kicker">③ 척수와 반사 · 자극에서 반응까지</p>
+  <h2>뜨거운 냄비 → 척수 → 팔 근육, 대뇌는 나중에 안다</h2>
+  <svg viewBox="0 0 1400 380" width="1400" height="380" aria-label="피부의 감각기에서 감각 뉴런을 거쳐 척수로, 척수에서 운동 뉴런을 거쳐 팔 근육으로 가는 반사 경로. 척수에서 대뇌로 가는 정보는 점선으로 나중에 도착한다">
+    <defs><marker id="n2-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#161b28"/></marker>
+      <marker id="n2-ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#868e96"/></marker></defs>
+    <g font-size="26" font-weight="900" text-anchor="middle">
+      <rect x="30" y="230" width="230" height="100" rx="18" fill="#fff4e6" stroke="#e8590c" stroke-width="4"/><text x="145" y="272" fill="#d9480f">피부</text><text x="145" y="308" font-size="22" fill="#d9480f">(감각기)</text>
+      <rect x="590" y="200" width="220" height="130" rx="18" fill="#ffe3e3" stroke="#f03e3e" stroke-width="4"/><text x="700" y="275" fill="#c92a2a">척수</text>
+      <g data-step="2"><rect x="1140" y="230" width="230" height="100" rx="18" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="4"/><text x="1255" y="272" fill="#1864ab">팔 근육</text><text x="1255" y="308" font-size="22" fill="#1864ab">(반응기)</text></g>
+      <g data-step="3"><rect x="590" y="20" width="220" height="80" rx="18" fill="#f1f3f5" stroke="#868e96" stroke-width="3"/><text x="700" y="70" fill="#495057">대뇌</text></g>
+    </g>
+    <g data-step="1"><line x1="265" y1="280" x2="580" y2="270" stroke="#161b28" stroke-width="6" marker-end="url(#n2-ar)"/>
+      <text x="420" y="250" font-size="24" font-weight="900" fill="#d9480f" text-anchor="middle">감각 뉴런</text></g>
+    <g data-step="2"><line x1="815" y1="270" x2="1130" y2="280" stroke="#161b28" stroke-width="6" marker-end="url(#n2-ar)"/>
+      <text x="970" y="250" font-size="24" font-weight="900" fill="#1864ab" text-anchor="middle">운동 뉴런</text>
+      <text x="1255" y="364" font-size="22" font-weight="900" fill="#1864ab" text-anchor="middle">손을 뗀다</text></g>
+    <g data-step="3"><line x1="700" y1="195" x2="700" y2="108" stroke="#868e96" stroke-width="5" stroke-dasharray="10 8" marker-end="url(#n2-ar2)"/>
+      <text x="730" y="160" font-size="22" font-weight="800" fill="#495057">‘뜨겁다!’ 느낌은 조금 뒤에</text></g>
+    <text x="1395" y="22" font-size="18" fill="#7b8598" text-anchor="end">⚠ 경로를 단순하게 줄인 흐름도</text>
+  </svg>
+  <p class="center" data-step="1">자극 → 감각기 → <b class="blank" data-n="10" data-step="1">감각 뉴런</b> → 척수<span data-step="2"> → <b class="blank" data-n="11" data-step="2">운동 뉴런</b> → 반응기</span></p>
+  <aside class="script">
+    <p>뜨거운 냄비를 잡은 순간을 경로로 그립니다. 피부의 감각기가 자극을 받아요.</p>
+    <p data-at="1">빈칸 10번, 감각 뉴런. 흥분이 감각 뉴런을 따라 척수로 갑니다.</p>
+    <p data-at="2">빈칸 11번, 운동 뉴런. 척수에서 바로 운동 뉴런으로 명령이 나가 팔 근육이 수축하고 손을 뗍니다.</p>
+    <p data-at="3">척수는 이 정보를 대뇌로도 올려 보내는데, 그 길이 더 길어서 ‘뜨겁다’는 느낌은 손을 뗀 뒤에 생겨요. 첫 추리의 답은 ㉡입니다.</p>
+  </aside>
+</section>
+
+<!-- 9 의식적 반응과 무조건 반사 -->
+<section class="slide" id="n2-reflex" data-title="의식적 반응과 무조건 반사" data-part="③ 척수와 반사">
+  <p class="kicker">③ 척수와 반사 · 모든 반응을 대뇌가 판단할까</p>
+  <h2>대뇌를 거치느냐, 거치지 않느냐</h2>
+  <table class="tb">
+    <tr><th style="width:20%"></th><th>의식적 반응</th><th>무조건 반사</th></tr>
+    <tr><th>중추</th><td>대뇌가 판단해 명령</td><td data-step="1">척수 · 연수 · 중간뇌 (대뇌를 거치지 않음)</td></tr>
+    <tr><th>빠르기</th><td>비교적 느리다</td><td data-step="1">빠르다 → 위험에서 몸을 보호</td></tr>
+    <tr><th>예</th><td>날아오는 공을 보고 받는다</td><td data-step="2">척수: 무릎 반사 · 회피 반사<br>연수: 기침 · 재채기 · 하품<br>중간뇌: 동공 반사</td></tr>
+  </table>
+  <p class="big center mt2" data-step="2">대뇌가 판단하지 않는 빠른 반응 = <b class="blank" data-n="12" data-step="2">무조건 반사</b> → ‘모든 반사는 대뇌의 판단’은 틀리다</p>
+  <aside class="script">
+    <p>공을 받는 반응은 눈으로 보고 대뇌가 판단해 명령하는 의식적 반응이에요.</p>
+    <p data-at="1">반면 대뇌를 거치지 않는 반응은 중추가 척수, 연수, 중간뇌이고 훨씬 빠릅니다.</p>
+    <p data-at="2">빈칸 12번, 무조건 반사. 기침과 재채기는 연수, 동공 반사는 중간뇌가 중추예요. 모든 반사를 대뇌가 판단한다는 생각은 틀렸습니다.</p>
+  </aside>
+</section>
+
+<!-- 10 교감과 부교감 -->
+<section class="slide" id="n2-auto" data-title="교감 신경과 부교감 신경" data-part="④ 자율 신경">
+  <p class="kicker">④ 자율 신경 · 내 의지와 관계없이</p>
+  <h2>긴장할 때와 쉴 때, 내장 기관이 다르게 일한다</h2>
+  <table class="tb">
+    <tr><th style="width:22%">기관</th><th>긴장 · 위급할 때</th><th>편히 쉴 때</th></tr>
+    <tr><th>심장 박동</th><td>빨라진다</td><td data-step="2">느려진다</td></tr>
+    <tr><th>동공</th><td>커진다</td><td data-step="2">작아진다</td></tr>
+    <tr><th>기관지</th><td>넓어진다</td><td data-step="2">좁아진다</td></tr>
+    <tr><th>소화 운동</th><td>억제된다</td><td data-step="2">촉진된다</td></tr>
+  </table>
+  <p class="center mt2"><span data-step="1">몸을 활동하기 좋게 만드는 <b class="blank" data-n="13" data-step="1">교감 신경</b></span><span data-step="2"> · 원래 상태로 되돌리는 부교감 신경</span></p>
+  <aside class="script">
+    <p>시험 직전이나 무서운 상황을 떠올려 보세요. 가슴이 두근거리고 입이 마르지요.</p>
+    <p data-at="1">빈칸 13번, 교감 신경. 심장 박동을 빠르게, 동공과 기관지를 넓게 해 위급한 상황에 대비하고, 소화는 잠시 미룹니다.</p>
+    <p data-at="2">부교감 신경은 쉴 때 반대로 작용해 심장 박동을 늦추고 소화를 돕습니다.</p>
+  </aside>
+</section>
+
+<!-- 11 길항 작용 -->
+<section class="slide" id="n2-antag" data-title="한 기관, 두 신경" data-part="④ 자율 신경">
+  <p class="kicker">④ 자율 신경 · 가속 페달과 브레이크</p>
+  <h2>한 기관에 두 신경이 반대로 작용한다</h2>
+  <svg viewBox="0 0 1400 330" width="1400" height="330" aria-label="심장 하나에 교감 신경은 박동을 빠르게, 부교감 신경은 박동을 느리게 하는 반대 방향 화살표로 작용한다">
+    <defs><marker id="n2-ar3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#f03e3e"/></marker>
+      <marker id="n2-ar4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#1c7ed6"/></marker></defs>
+    <path d="M700 290 C 560 200, 560 80, 640 70 C 680 66, 700 100, 700 120 C 700 100, 720 66, 760 70 C 840 80, 840 200, 700 290 Z" fill="#ffc9c9" stroke="#e03131" stroke-width="5"/>
+    <text x="700" y="185" font-size="30" font-weight="900" fill="#c92a2a" text-anchor="middle">심장</text>
+    <g data-step="1"><line x1="240" y1="120" x2="600" y2="150" stroke="#f03e3e" stroke-width="8" marker-end="url(#n2-ar3)"/>
+      <text x="240" y="100" font-size="28" font-weight="900" fill="#c92a2a">교감 신경: 박동 빠르게</text></g>
+    <g data-step="2"><line x1="1160" y1="220" x2="800" y2="200" stroke="#1c7ed6" stroke-width="8" marker-end="url(#n2-ar4)"/>
+      <text x="1160" y="265" font-size="28" font-weight="900" fill="#1864ab" text-anchor="end">부교감 신경: 박동 느리게</text></g>
+    <text x="1395" y="324" font-size="18" fill="#7b8598" text-anchor="end">⚠ 작용 방향만 나타낸 모식도</text>
+  </svg>
+  <p class="big center" data-step="2">한 기관에 서로 반대로 작용해 알맞게 조절 = <b class="blank" data-n="14" data-step="2">길항 작용</b></p>
+  <aside class="script">
+    <p>자동차에 가속 페달과 브레이크가 함께 있는 것처럼, 내장 기관에도 두 신경이 함께 연결돼 있어요.</p>
+    <p data-at="1">교감 신경은 심장 박동을 빠르게,</p>
+    <p data-at="2">부교감 신경은 느리게 합니다. 빈칸 14번, 길항 작용. 둘이 반대로 작용하며 상황에 맞게 조절해요. 다음 시간 호르몬에서도 같은 원리가 나옵니다.</p>
+  </aside>
+</section>
+
+<!-- 12 확인 -->
+<section class="slide" id="n2-check" data-title="확인 — 손을 떼는 명령" data-part="정리">
+  <p class="kicker">확인</p>
+  <h2>뜨거운 냄비에서 손을 떼는 반응의 중추는?</h2>
+  <div class="card">
+    <div class="opts">
+      <div class="opt wrong" data-step="1">㉠ 대뇌 — 뜨겁다고 판단한 뒤 명령한다</div>
+      <div class="opt right" data-step="1">㉡ 척수 — 대뇌를 거치지 않고 바로 명령한다</div>
+      <div class="opt wrong" data-step="1">㉢ 소뇌 — 몸의 균형을 잡으려고 명령한다</div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>첫 추리와 같은 질문입니다. 손가락으로 답을 들게 해요.</p>
+    <p data-at="1">㉡입니다. 회피 반사의 중추는 척수이고, 대뇌는 조금 뒤에 뜨겁다고 느낍니다. 처음 생각이 어떻게 바뀌었는지 한 명에게 묻습니다.</p>
+  </aside>
+</section>
+
+<!-- 13 정리 -->
+<section class="slide soft" id="n2-sum" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>신경계는 나뉘어 일한다</h2>
+  <ul class="sumlist">
+    <li data-k="1" data-step="1"><b>중추 신경계</b>(뇌 · 척수) · <b>말초 신경계</b>(체성 신경계 · 자율 신경계)</li>
+    <li data-k="2" data-step="2">대뇌 고등 정신 · 소뇌 균형 · 간뇌 항상성 · 중간뇌 안구 · 동공 · 연수 호흡 · 심장 박동</li>
+    <li data-k="3" data-step="3">척수는 통로이자 반사 중추, 감각 뉴런 → 척수 → 운동 뉴런 = <b>무조건 반사</b>(대뇌를 거치지 않음)</li>
+    <li data-k="4" data-step="4"><b>자율 신경</b>: 교감(활동 대비) · 부교감(되돌림)의 길항 작용</li>
+  </ul>
+  <aside class="script">
+    <p>학습지를 덮고 한 줄씩 말로 먼저 떠올리게 한 다음 열어 줍니다.</p>
+    <p data-at="4">표지의 질문, 신경계는 어떻게 나뉘어 일할까에 한 문장으로 답하게 하고 마칩니다.</p>
+  </aside>
+</section>
+
+<!-- 14 문제 -->
+<section class="slide" id="n2-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <h2>두 문제만 풀어 봅시다</h2>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. 밝은 빛을 비추면 동공이 작아지는 반사의 중추는?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="1">㉠ 대뇌</div>
+        <div class="opt right" data-step="1">㉡ 중간뇌</div>
+        <div class="opt wrong" data-step="1">㉢ 소뇌</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. 달리기 출발선에서 긴장할 때 교감 신경의 작용은?</p>
+      <div class="opts">
+        <div class="opt right" data-step="2">㉠ 심장 박동이 빨라지고 동공이 커진다</div>
+        <div class="opt wrong" data-step="2">㉡ 소화 운동이 촉진된다</div>
+        <div class="opt wrong" data-step="2">㉢ 심장 박동이 느려지고 동공이 작아진다</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">1번은 ㉡. 동공 반사는 중간뇌가 중추인 무조건 반사입니다.</p>
+    <p data-at="2">2번은 ㉠. ㉡과 ㉢은 부교감 신경의 작용이에요.</p>
+  </aside>
+</section>
+
+<!-- 15 교실 활동·다음 시간 -->
+<section class="slide dark" id="n2-next" data-title="교실에서 해 보기 · 다음 시간" data-part="정리">
+  <p class="kicker">교실에서 해 보기</p>
+  <h2>자 떨어뜨려 잡기로 반응 경로 그리기</h2>
+  <div class="cols">
+    <div class="card"><h3>짝 활동</h3><p>짝이 떨어뜨리는 자를 잡아 잡은 눈금을 기록하고, 이 반응이 어떤 경로(감각기 → … → 반응기)로 일어났는지 그려 보세요. 이 반응은 의식적 반응일까, 무조건 반사일까요?</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">칠판모드 목록으로 →</a></p></div>
+    <div class="card"><h3>다음 시간 · 03 항상성 유지</h3><p>추운 날 몸이 저절로 떨리는 까닭은 무엇일까요?</p></div>
+  </div>
+  <aside class="script">
+    <p>남은 시간에는 짝 활동을 합니다. 자를 보고 잡는 반응은 눈 → 감각 뉴런 → 대뇌 → 운동 뉴런 → 손으로 이어지는 의식적 반응이라는 점을 마지막에 확인해요.</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+<script src="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/video-links.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개념정리 학습지 · 생물 진화의 원리 (생명과학 Ⅲ-2 01)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<style>
+  /* 개념정리 학습지 — 칠판 강의 화면(board-01.html)의 빈칸 번호와 1:1. 주소 끝 ?key=1 이면 교사용 정답이 보인다. */
+  @import url('https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;500;700;800;900&display=swap');
+  @page { size: A4; margin: 13mm 14mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #e9edf2; font-family: "Gothic A1", "Malgun Gothic", sans-serif; color: #161b28; }
+  .paper { width: 210mm; min-height: 297mm; margin: 18px auto; background: #fff; padding: 13mm 14mm; box-shadow: 0 4px 24px rgba(0,0,0,.12); }
+  .tools { width: 210mm; margin: 18px auto 0; display: flex; gap: 10px; justify-content: flex-end; font-size: 14px; }
+  .tools a, .tools button { font: inherit; font-weight: 800; padding: 8px 14px; border-radius: 10px; border: 2px solid #c9d1dd; background: #fff; color: #161b28; text-decoration: none; cursor: pointer; }
+  .tools button.main { background: #1462d8; border-color: #1462d8; color: #fff; }
+  header { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 3px solid #161b28; padding-bottom: 8px; margin-bottom: 12px; }
+  header .k { font-size: 11.5px; font-weight: 800; color: #5f6b80; }
+  header h1 { font-size: 22px; font-weight: 900; margin: 2px 0 0; letter-spacing: -.03em; }
+  header .who { display: flex; gap: 8px; font-size: 12px; font-weight: 800; }
+  header .who span { border: 1.5px solid #9aa4b5; border-radius: 6px; padding: 6px 10px; min-width: 92px; }
+  .key-mark { display: none; color: #d9302c; font-weight: 900; font-size: 12px; }
+  .key .key-mark { display: inline; }
+  .guide { font-size: 11.5px; color: #5f6b80; margin: 0 0 10px; }
+  h2 { font-size: 15.5px; font-weight: 900; margin: 11px 0 5px; padding: 4px 10px; background: #eef2f8; border-left: 5px solid #1462d8; border-radius: 4px; }
+  p, li { font-size: 13.5px; line-height: 1.88; margin: 0; }
+  ul { margin: 0; padding-left: 18px; }
+  .blank { position: relative; display: inline-block; min-width: 4.4em; padding: 0 1.1em 0 1.7em; margin: 0 2px; border-bottom: 1.6px solid #161b28; color: transparent; line-height: 1.5; text-align: center; font-weight: 800; }
+  .blank::before { content: attr(data-n); position: absolute; left: 0; top: 50%; transform: translateY(-50%); width: 15px; height: 15px; border-radius: 50%; background: #1462d8; color: #fff; font-size: 9.5px; font-weight: 900; line-height: 15px; text-align: center; }
+  .key .blank { color: #d9302c; }
+  table { border-collapse: collapse; width: 100%; font-size: 12.5px; margin: 4px 0 2px; }
+  td, th { border: 1px solid #c9d1dd; padding: 4px 8px; text-align: left; line-height: 1.6; }
+  th { background: #f4f6fa; font-weight: 800; }
+  .q { margin-top: 6px; }
+  .q p { line-height: 1.7; }
+  .q .ans { display: none; color: #d9302c; font-weight: 900; }
+  .key .q .ans { display: inline; }
+  .write { border: 1.5px solid #9aa4b5; border-radius: 8px; height: 54px; margin-top: 4px; }
+  .foot { margin-top: 10px; font-size: 10.5px; color: #8a94a6; display: flex; justify-content: space-between; }
+  @media print {
+    body { background: #fff; }
+    .tools { display: none; }
+    .paper { margin: 0; box-shadow: none; width: auto; min-height: 0; padding: 0; }
+  }
+/* 한 쪽 맞춤 */ @media print { p, li { line-height: 1.62 !important; } h2 { margin-top: 8px !important; margin-bottom: 3px !important; } td, th { padding: 3px 7px !important; line-height: 1.45 !important; } textarea, .write, .box { min-height: 44px !important; height: 44px !important; } }
+</style>
+</head>
+<body>
+<div class="tools">
+  <a href="board-01.html">칠판 강의 화면</a>
+  <a id="keyLink" href="?key=1" hidden>교사용 정답 보기</a>
+  <button class="main" onclick="window.print()">인쇄하기</button>
+</div>
+<div class="paper">
+  <header>
+    <div>
+      <div class="k">생명과학 · Ⅲ-2 생물의 진화와 다양성 · 01 &nbsp;<span class="key-mark">[교사용 정답]</span></div>
+      <h1>개념정리 학습지 · 생물 진화의 원리</h1>
+    </div>
+    <div class="who"><span>학번</span><span>이름</span></div>
+  </header>
+  <p class="guide">칠판 화면에 번호가 열리면 같은 번호 빈칸에 받아 적으세요. (빈칸 1~13)</p>
+
+  <h2>① 진화와 자연 선택</h2>
+  <ul>
+    <li>한 개체군이 가진 대립유전자 전체 → <b class="blank" data-n="1">유전자풀</b></li>
+    <li>유전자풀에서 한 대립유전자가 차지하는 비율 → <b class="blank" data-n="2">대립유전자 빈도</b> · 10개체(대립유전자 20개) 중 A 12개 → A의 빈도 = <b class="blank" data-n="3">0.6</b></li>
+    <li>진화 = 개체군의 대립유전자 빈도가 세대를 거치며 변하는 것 (개체가 살아 있는 동안 바뀌는 것이 아님)</li>
+    <li>같은 종의 개체 사이에 나타나는 유전적 차이 → <b class="blank" data-n="4">변이</b></li>
+    <li>환경에 더 잘 적응한 개체가 더 많은 자손을 남기는 것 → <b class="blank" data-n="5">자연 선택</b></li>
+  </ul>
+
+  <h2>② 대립유전자 빈도를 바꾸는 요인</h2>
+  <table>
+    <tr><th style="width:24%">요인</th><th>내용</th></tr>
+    <tr><td><b class="blank" data-n="6">돌연변이</b></td><td>DNA가 바뀌어 새로운 대립유전자가 생긴다 — 변이의 근원</td></tr>
+    <tr><td>자연 선택</td><td>환경에 잘 맞는 대립유전자의 빈도가 커진다</td></tr>
+    <tr><td><b class="blank" data-n="7">유전적 부동</b></td><td>우연에 의해 빈도가 바뀐다 — 작은 개체군에서 크다</td></tr>
+    <tr><td><b class="blank" data-n="8">유전자 흐름</b></td><td>개체의 이주로 다른 개체군의 대립유전자가 섞인다</td></tr>
+  </table>
+  <ul>
+    <li>재해 등으로 개체 수가 크게 줄어 우연히 남은 개체의 빈도를 따르는 것 → <b class="blank" data-n="9">병목 효과</b></li>
+    <li>소수의 개체가 새 지역으로 옮겨 가 원래와 다른 빈도의 개체군을 이루는 것 → <b class="blank" data-n="10">창시자 효과</b></li>
+  </ul>
+
+  <h2>③ 종 분화와 진화의 증거</h2>
+  <ul>
+    <li>산맥·강·바다 등으로 개체군이 나뉘어 유전자 흐름이 끊김 → <b class="blank" data-n="11">지리적 격리</b></li>
+    <li>오랜 시간 각자 달라져 다시 만나도 교배하지 못하는 생식적 격리 → <b class="blank" data-n="12">종 분화</b></li>
+    <li>기원이 같아 기본 구조가 같은 기관 → <b class="blank" data-n="13">상동 기관</b> (사람 팔 · 박쥐 날개 · 고래 앞지느러미)</li>
+    <li>그 밖의 증거: 화석, 진화발생학, 분자생물학(DNA·단백질 서열) · 진화에는 정해진 방향이나 목표가 없다</li>
+  </ul>
+
+  <h2>문제로 확인하기</h2>
+  <div class="q">
+    <p>1. 50개체로 이루어진 개체군의 대립유전자 100개 가운데 a가 30개이다. a의 빈도는? <span class="ans">→ ㉡</span><br>
+      ㉠ 0.6 &nbsp; ㉡ 0.3 &nbsp; ㉢ 30</p>
+    <p>2. 작은 개체군에서 환경과 상관없이 우연히 대립유전자 빈도가 바뀌는 것은? <span class="ans">→ ㉢</span><br>
+      ㉠ 자연 선택 &nbsp; ㉡ 유전자 흐름 &nbsp; ㉢ 유전적 부동</p>
+  </div>
+  <h2>한 문장 정리</h2>
+  <p>목이 긴 기린이 많아진 과정을, 오늘 배운 낱말 두 개 이상을 넣어 한 문장으로 쓰세요.</p>
+  <div class="write"></div>
+  <div class="foot"><span>칠판 강의 화면: board-01.html · 생명과학 Ⅲ-2 01</span><span>과학 수업 도구</span></div>
+</div>
+<script>
+  if (new URLSearchParams(location.search).get("key") === "1") {
+    document.body.classList.add("key");
+    var a = document.getElementById("keyLink"); a.textContent = "학생용으로 보기"; a.href = "?"; a.hidden = false;
+  }
+</script>
+</body>
+</html>
