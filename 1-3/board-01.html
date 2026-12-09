@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 생태계의 구조와 기능 (생명과학 Ⅰ-3 01)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  .sumlist { list-style: none; padding: 0; margin: 0; }
+  .sumlist li { position: relative; padding: 18px 24px 18px 84px; margin-bottom: 16px; background: #fff; border-radius: 20px; font-size: 29px; }
+  .sumlist li::before { content: attr(data-k); position: absolute; left: 24px; top: 18px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; text-align: center; line-height: 44px; }
+  .q { font-size: 32px !important; font-weight: 800; margin-bottom: 14px !important; }
+  #n01-quiz .opt, #n01-check .opt { font-size: 27px; padding: 14px 22px; }
+  .three { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 22px; margin-top: 18px; }
+  .three .t { background: #fff; border-radius: 22px; padding: 18px 24px; border-top: 12px solid var(--line); }
+  .three .t h3 { font-size: 31px; margin: 0 0 6px; letter-spacing: -.03em; }
+  .three .t p { font-size: 27px; line-height: 1.45; margin: 0; }
+  table.ledger.plain td, table.ledger.plain th { text-align: left; }
+  table.ledger.plain td:first-child { font-weight: 900; width: 26%; }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="n01-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="태양에서 풀, 토끼, 여우로 에너지가 이어지고 각 단계에서 열이 빠져나가는 그림">
+      <defs><marker id="n01-ca" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#ffd43b"/></marker>
+        <marker id="n01-ch" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#ff8787"/></marker></defs>
+      <circle cx="200" cy="200" r="90" fill="#ffd43b"/><text x="200" y="212" font-size="34" font-weight="900" fill="#5c3c00" text-anchor="middle">태양</text>
+      <g font-size="32" font-weight="900" text-anchor="middle">
+        <rect x="440" y="150" width="220" height="100" rx="26" fill="#d3f9d8"/><text x="550" y="212" fill="#2b8a3e">풀</text>
+        <rect x="830" y="150" width="220" height="100" rx="26" fill="#fff3bf"/><text x="940" y="212" fill="#8f5c00">토끼</text>
+        <rect x="1220" y="150" width="220" height="100" rx="26" fill="#ffe8cc"/><text x="1330" y="212" fill="#d9480f">여우</text>
+      </g>
+      <g stroke="#ffd43b" stroke-width="8"><line x1="295" y1="200" x2="430" y2="200" marker-end="url(#n01-ca)"/><line x1="665" y1="200" x2="820" y2="200" marker-end="url(#n01-ca)"/><line x1="1055" y1="200" x2="1210" y2="200" marker-end="url(#n01-ca)"/></g>
+      <g stroke="#ff8787" stroke-width="6" stroke-dasharray="10 8"><line x1="550" y1="255" x2="550" y2="355" marker-end="url(#n01-ch)"/><line x1="940" y1="255" x2="940" y2="355" marker-end="url(#n01-ch)"/><line x1="1330" y1="255" x2="1330" y2="355" marker-end="url(#n01-ch)"/></g>
+      <g font-size="24" font-weight="800" fill="#ff8787" text-anchor="middle"><text x="550" y="390">열</text><text x="940" y="390">열</text><text x="1330" y="390">열</text></g>
+      <text x="1560" y="510" fill="#7b8598" font-size="18" text-anchor="end">⚠ 에너지 흐름을 단순하게 나타낸 그림</text>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">생명과학 · Ⅰ 생명 시스템의 구성 · Ⅰ-3 생태계 · 01</p>
+    <h1>생태계의 구조와 기능</h1>
+    <p class="sub" data-step="1">물질은 돌고, 에너지는 흘러간다</p>
+  </div>
+  <aside class="script">
+    <p>지금까지 한 사람의 몸 안에서 물질대사를 봤습니다. 오늘은 시야를 넓혀 생물과 환경이 이루는 생태계를 봅니다.</p>
+    <p data-at="1">학습지 빈칸 번호가 화면 번호와 같다는 것을 다시 알려 줍니다.</p>
+  </aside>
+</section>
+
+<!-- 2 도입 -->
+<section class="slide soft" id="n01-hook" data-title="첫 추리 — 뚜껑 닫은 생태병" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>뚜껑을 꼭 닫은 생태병, 무엇이 있어야 계속 살까?</h2>
+  <div class="cols w64">
+    <div class="card">
+      <p>투명한 병에 물, 모래, 수초, 작은 새우, 미생물을 넣고 뚜껑을 꼭 닫았다. 이 병은 창가에서 몇 달 동안 유지되었다.</p>
+      <p class="mt">그런데 이 병을 빛이 전혀 들지 않는 캄캄한 상자 속에 넣으면 어떻게 될까요?</p>
+    </div>
+    <div class="card yel">
+      <h3>여러분의 추리는?</h3>
+      <div class="opts">
+        <div class="opt">㉠ 물질이 병 안에서 돌고 있으니 빛이 없어도 계속 유지된다</div>
+        <div class="opt">㉡ 빛이 계속 들어와야 하므로 결국 유지되지 못한다</div>
+        <div class="opt">㉢ 먹이만 가끔 넣어 주면 빛은 필요 없다</div>
+      </div>
+      <p class="small mt" data-step="1">하나를 고르고, 고른 까닭을 한 문장으로 말해 보세요. 답은 수업 중에 확인합니다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>생태병 사진이나 실물이 있으면 함께 보여 줍니다.</p>
+    <p data-at="1">두세 명에게 까닭을 묻고, 답은 주지 않습니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="n01-key" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 다섯 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(5,1fr)">
+    <div class="card"><b>생산자</b><span>빛에너지로 유기물을 만든다</span></div>
+    <div class="card"><b>소비자</b><span>다른 생물을 먹어 유기물을 얻는다</span></div>
+    <div class="card"><b>분해자</b><span>사체와 배설물을 분해한다</span></div>
+    <div class="card"><b>물질 순환</b><span>생물과 환경 사이를 돈다</span></div>
+    <div class="card"><b>에너지 흐름</b><span>한 방향으로 흐르고 열로 빠져나간다</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~13번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 다섯 개를 읽어 주기만 합니다.</p>
+  </aside>
+</section>
+
+<!-- 4 생물적 요인 -->
+<section class="slide" id="n01-bio" data-title="생물적 요인" data-part="① 생태계의 구성">
+  <p class="kicker">① 생태계의 구성 · 생물적 요인</p>
+  <h2>생물은 하는 일에 따라 세 무리로 나뉜다</h2>
+  <div class="three">
+    <div class="t" style="border-top-color:#2b8a3e" data-step="1"><h3><b class="blank" data-n="1" data-step="1">생산자</b></h3><p>광합성으로 빛에너지를 이용해 무기물에서 유기물을 만든다<br>예: 식물, 식물 플랑크톤</p></div>
+    <div class="t" style="border-top-color:#f59f00" data-step="2"><h3><b class="blank" data-n="2" data-step="2">소비자</b></h3><p>다른 생물을 먹어 유기물을 얻는다 (1차, 2차, 3차 소비자)<br>예: 초식 동물, 육식 동물</p></div>
+    <div class="t" style="border-top-color:#868e96" data-step="3"><h3><b class="blank" data-n="3" data-step="3">분해자</b></h3><p>생물의 사체나 배설물 속 유기물을 무기물로 분해한다<br>예: 세균, 곰팡이</p></div>
+  </div>
+  <aside class="script">
+    <p>생태계는 일정한 지역에서 생물과 그 주변 환경이 서로 영향을 주고받으며 이루는 체계입니다. 먼저 생물 쪽을 봅니다.</p>
+    <p data-at="1">빈칸 1번, 생산자. 스스로 양분을 만듭니다.</p>
+    <p data-at="2">빈칸 2번, 소비자. 무엇을 먹느냐에 따라 1차, 2차, 3차 소비자로 나눕니다.</p>
+    <p data-at="3">빈칸 3번, 분해자. 분해자가 없으면 사체가 쌓이고 무기물이 환경으로 돌아가지 못합니다.</p>
+  </aside>
+</section>
+
+<!-- 5 비생물적 요인과 관계 -->
+<section class="slide" id="n01-rel" data-title="비생물적 요인과 구성 요소의 관계" data-part="① 생태계의 구성">
+  <p class="kicker">① 생태계의 구성 · 서로 주고받는 영향</p>
+  <h2>생물과 환경은 서로 영향을 주고받는다</h2>
+  <svg viewBox="0 0 1400 250" width="1400" height="250" aria-label="비생물적 요인이 생물적 요인에 영향을 주는 작용, 생물이 환경에 영향을 주는 반작용, 생물끼리의 상호작용을 나타낸 관계도">
+    <defs><marker id="n01-r1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#1c7ed6"/></marker>
+      <marker id="n01-r2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#2b8a3e"/></marker></defs>
+    <rect x="60" y="40" width="380" height="170" rx="26" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="5"/>
+    <text x="250" y="110" font-size="30" font-weight="900" fill="#1864ab" text-anchor="middle">환경</text>
+    <text x="250" y="150" font-size="22" font-weight="700" fill="#1864ab" text-anchor="middle">빛 · 온도 · 물 · 토양 · 공기</text>
+    <rect x="900" y="40" width="440" height="170" rx="26" fill="#ebfbee" stroke="#2b8a3e" stroke-width="5"/>
+    <text x="1120" y="100" font-size="30" font-weight="900" fill="#2b8a3e" text-anchor="middle">생물적 요인</text>
+    <text x="1120" y="140" font-size="22" font-weight="700" fill="#2b8a3e" text-anchor="middle">생산자 · 소비자 · 분해자</text>
+    <text x="1120" y="185" font-size="20" font-weight="800" fill="#2b8a3e" text-anchor="middle">↻ 상호작용 (생물끼리)</text>
+    <line x1="450" y1="90" x2="885" y2="90" stroke="#1c7ed6" stroke-width="8" marker-end="url(#n01-r1)"/>
+    <text x="670" y="72" font-size="26" font-weight="900" fill="#1c7ed6" text-anchor="middle">작용</text>
+    <g data-step="2"><line x1="885" y1="165" x2="450" y2="165" stroke="#2b8a3e" stroke-width="8" marker-end="url(#n01-r2)"/>
+    <text x="670" y="210" font-size="26" font-weight="900" fill="#2b8a3e" text-anchor="middle">반작용</text></g>
+    <text x="1395" y="245" font-size="18" fill="#7b8598" text-anchor="end">⚠ 관계만 나타낸 개념도</text>
+  </svg>
+  <p class="big" data-step="1">빛, 온도, 물, 토양, 공기 → <b class="blank" data-n="4" data-step="1">비생물적 요인</b> · 작용 예: 빛의 세기에 따라 잎의 두께가 달라진다</p>
+  <p class="big" data-step="2">생물이 환경에 영향을 주는 것 → <b class="blank" data-n="5" data-step="2">반작용</b> · 예: 낙엽이 쌓여 분해되면 토양이 비옥해진다</p>
+  <aside class="script">
+    <p>생물이 아닌 환경 쪽을 봅니다. 환경이 생물에 영향을 주는 것을 작용이라고 합니다.</p>
+    <p data-at="1">빈칸 4번, 비생물적 요인. 빛이 센 곳의 잎은 두껍고, 약한 곳의 잎은 얇고 넓은 예를 듭니다.</p>
+    <p data-at="2">빈칸 5번, 반작용. 거꾸로 생물이 환경을 바꾸는 것입니다. 생물끼리 주고받는 영향은 상호작용이라고 하며 다음 소단원에서 자세히 배웁니다.</p>
+  </aside>
+</section>
+
+<!-- 6 탄소 순환 -->
+<section class="slide" id="n01-carbon" data-title="탄소의 순환" data-part="② 물질 순환">
+  <p class="kicker">② 물질 순환 · 탄소</p>
+  <h2>탄소는 대기와 생물 사이를 돈다</h2>
+  <svg viewBox="0 0 1400 300" width="1400" height="300" aria-label="대기 중 이산화 탄소가 광합성으로 생산자에게 들어가 먹이를 따라 소비자로, 사체와 배설물로 분해자로 이동하고, 세포호흡과 연소로 다시 대기로 돌아가는 탄소 순환도">
+    <defs><marker id="n01-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#2b8a3e"/></marker>
+      <marker id="n01-k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#868e96"/></marker>
+      <marker id="n01-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#e8590c"/></marker></defs>
+    <g font-size="28" font-weight="900" text-anchor="middle">
+      <rect x="520" y="10" width="360" height="72" rx="22" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="4"/><text x="700" y="56" fill="#1864ab">대기 중 CO₂</text>
+      <rect x="60" y="210" width="240" height="72" rx="22" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="4"/><text x="180" y="256" fill="#2b8a3e">생산자</text>
+      <rect x="480" y="210" width="240" height="72" rx="22" fill="#fff3bf" stroke="#f59f00" stroke-width="4"/><text x="600" y="256" fill="#8f5c00">소비자</text>
+      <rect x="900" y="210" width="240" height="72" rx="22" fill="#f1f3f5" stroke="#868e96" stroke-width="4"/><text x="1020" y="256" fill="#495057">분해자</text>
+      <rect x="1170" y="100" width="220" height="64" rx="20" fill="#fff4e6" stroke="#e8590c" stroke-width="4"/><text x="1280" y="142" font-size="24" fill="#d9480f">화석 연료</text>
+    </g>
+    <g font-size="22" font-weight="800">
+      <line x1="515" y1="50" x2="150" y2="200" stroke="#2b8a3e" stroke-width="7" marker-end="url(#n01-g)"/>
+      <line x1="305" y1="246" x2="470" y2="246" stroke="#f59f00" stroke-width="6" marker-end="url(#n01-o)"/><text x="388" y="236" fill="#8f5c00" text-anchor="middle">먹이</text>
+      <line x1="725" y1="246" x2="890" y2="246" stroke="#868e96" stroke-width="6" marker-end="url(#n01-k)"/><text x="808" y="236" fill="#495057" text-anchor="middle">사체·배설물</text>
+      <g data-step="2"><line x1="240" y1="205" x2="560" y2="88" stroke="#868e96" stroke-width="6" stroke-dasharray="12 8" marker-end="url(#n01-k)"/>
+        <line x1="620" y1="205" x2="680" y2="90" stroke="#868e96" stroke-width="6" stroke-dasharray="12 8" marker-end="url(#n01-k)"/>
+        <line x1="990" y1="205" x2="830" y2="88" stroke="#868e96" stroke-width="6" stroke-dasharray="12 8" marker-end="url(#n01-k)"/>
+        <line x1="1165" y1="120" x2="890" y2="60" stroke="#e8590c" stroke-width="6" stroke-dasharray="12 8" marker-end="url(#n01-o)"/><text x="1040" y="70" fill="#d9480f" text-anchor="middle">연소</text></g>
+    </g>
+    <text x="1395" y="298" font-size="18" fill="#7b8598" text-anchor="end">⚠ 회색 점선 = 세포호흡으로 CO₂를 내보냄</text>
+  </svg>
+  <p class="big" data-step="1">생산자는 <b class="blank" data-n="6" data-step="1">광합성</b>으로 대기 중 CO₂를 흡수해 유기물을 만든다 → 먹이 사슬을 따라 소비자로</p>
+  <p class="big" data-step="2">생산자·소비자·분해자는 <b class="blank" data-n="7" data-step="2">세포호흡</b>으로 유기물을 분해해 CO₂를 대기로 돌려보낸다</p>
+  <aside class="script">
+    <p>탄소는 생물 몸을 이루는 유기물의 뼈대입니다. 대기에서는 이산화 탄소 형태로 있습니다.</p>
+    <p data-at="1">빈칸 6번, 광합성. 초록 화살표처럼 대기의 탄소가 생산자 몸으로 들어오고, 먹이를 따라 소비자로, 사체와 배설물로 분해자에게 갑니다.</p>
+    <p data-at="2">빈칸 7번, 세포호흡. Ⅰ-2에서 배운 세포호흡이 탄소를 대기로 돌려보냅니다. 화석 연료를 태우는 연소도 CO₂를 늘립니다.</p>
+  </aside>
+</section>
+
+<!-- 7 질소 순환 -->
+<section class="slide" id="n01-nitro" data-title="질소의 순환" data-part="② 물질 순환">
+  <p class="kicker">② 물질 순환 · 질소</p>
+  <h2>대기의 질소는 세균의 도움으로 생물에게 들어온다</h2>
+  <table class="ledger plain">
+    <tr><th>과정</th><th>무엇이 일어나나</th></tr>
+    <tr data-step="1"><td><b class="blank" data-n="8" data-step="1">질소 고정</b></td><td>뿌리혹박테리아 같은 질소 고정 세균이 대기 중 질소(N₂)를 암모늄 이온(NH₄⁺)으로 바꾼다</td></tr>
+    <tr data-step="2"><td>질산화 작용</td><td>질산화 세균이 암모늄 이온을 질산 이온(NO₃⁻)으로 바꾼다</td></tr>
+    <tr data-step="2"><td>질소 동화 작용</td><td>식물이 암모늄 이온, 질산 이온을 흡수해 단백질, 핵산 같은 질소 화합물을 만든다 → 먹이 사슬로 이동</td></tr>
+    <tr data-step="3"><td>분해 · 탈질산화</td><td>분해자가 사체·배설물을 분해해 암모늄 이온으로 돌려놓고, 탈질산화 세균이 질산 이온 일부를 N₂로 바꿔 대기로 돌려보낸다</td></tr>
+  </table>
+  <aside class="script">
+    <p>공기의 약 78 %가 질소지만 대부분의 생물은 질소 기체를 직접 쓰지 못합니다.</p>
+    <p data-at="1">빈칸 8번, 질소 고정. 콩과 식물 뿌리의 뿌리혹박테리아가 대표적입니다.</p>
+    <p data-at="2">질산화 세균이 질산 이온으로 바꾸고, 식물이 흡수해 단백질과 핵산을 만듭니다. 동물은 이를 먹어서 얻습니다.</p>
+    <p data-at="3">사체와 배설물은 분해자가 다시 무기물로 돌려놓고, 일부는 탈질산화 세균이 대기로 돌려보냅니다. 탄소처럼 질소도 순환합니다.</p>
+  </aside>
+</section>
+
+<!-- 8 에너지 흐름 -->
+<section class="slide" id="n01-flow" data-title="에너지의 흐름" data-part="③ 에너지 흐름">
+  <p class="kicker">③ 에너지 흐름 · 따라가 보기</p>
+  <h2>에너지는 먹이 사슬을 따라 흘러가며 빠져나간다</h2>
+  <svg viewBox="0 0 1400 260" width="1400" height="260" aria-label="태양의 빛에너지가 생산자, 1차 소비자, 2차 소비자로 화학 에너지 형태로 전달되고 각 단계에서 열에너지가 생태계 밖으로 빠져나가는 그림">
+    <defs><marker id="n01-y" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#f59f00"/></marker>
+      <marker id="n01-h" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#e03131"/></marker></defs>
+    <circle cx="110" cy="90" r="70" fill="#ffd43b"/><text x="110" y="100" font-size="28" font-weight="900" fill="#5c3c00" text-anchor="middle">태양</text>
+    <g font-size="27" font-weight="900" text-anchor="middle">
+      <rect x="300" y="50" width="240" height="80" rx="22" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="4"/><text x="420" y="100" fill="#2b8a3e">생산자</text>
+      <rect x="680" y="50" width="240" height="80" rx="22" fill="#fff3bf" stroke="#f59f00" stroke-width="4"/><text x="800" y="100" fill="#8f5c00">1차 소비자</text>
+      <rect x="1060" y="50" width="240" height="80" rx="22" fill="#ffe8cc" stroke="#e8590c" stroke-width="4"/><text x="1180" y="100" fill="#d9480f">2차 소비자</text>
+    </g>
+    <g stroke="#f59f00" stroke-width="8"><line x1="185" y1="90" x2="290" y2="90" marker-end="url(#n01-y)"/><line x1="545" y1="90" x2="670" y2="90" marker-end="url(#n01-y)"/><line x1="925" y1="90" x2="1050" y2="90" marker-end="url(#n01-y)"/></g>
+    <g font-size="20" font-weight="800" fill="#8f5c00" text-anchor="middle"><text x="237" y="160">빛에너지</text><text x="607" y="160">화학 에너지</text><text x="987" y="160">화학 에너지</text></g>
+    <g data-step="1" stroke="#e03131" stroke-width="6" stroke-dasharray="10 8"><line x1="420" y1="135" x2="420" y2="215" marker-end="url(#n01-h)"/><line x1="800" y1="135" x2="800" y2="215" marker-end="url(#n01-h)"/><line x1="1180" y1="135" x2="1180" y2="215" marker-end="url(#n01-h)"/></g>
+    <g data-step="1" font-size="22" font-weight="900" fill="#e03131" text-anchor="middle"><text x="420" y="248">열 (세포호흡)</text><text x="800" y="248">열 (세포호흡)</text><text x="1180" y="248">열 (세포호흡)</text></g>
+    <text x="1395" y="20" font-size="18" fill="#7b8598" text-anchor="end">⚠ 분해자로 가는 흐름은 생략한 모식도</text>
+  </svg>
+  <p class="big" data-step="1">각 단계에서 세포호흡 등으로 쓰인 에너지는 결국 <b class="blank" data-n="9" data-step="1">열</b>에너지로 생태계 밖으로 빠져나간다</p>
+  <p class="big" data-step="2">에너지는 태양 → 생산자 → 소비자로 <b class="blank" data-n="10" data-step="2">한 방향</b>으로만 흐른다</p>
+  <aside class="script">
+    <p>생산자는 빛에너지를 유기물 속 화학 에너지로 바꿉니다. 이 화학 에너지가 먹이를 따라 소비자에게 넘어갑니다.</p>
+    <p data-at="1">빈칸 9번, 열. 각 생물이 세포호흡으로 에너지를 쓰면 일부는 열로 바뀌어 빠져나가고, 열은 다시 생산자가 쓸 수 없습니다.</p>
+    <p data-at="2">빈칸 10번, 한 방향. 물질과 가장 다른 점입니다.</p>
+  </aside>
+</section>
+
+<!-- 9 오개념 + 첫 추리 답 -->
+<section class="slide soft" id="n01-myth" data-title="에너지도 순환할까" data-part="③ 에너지 흐름">
+  <p class="kicker">③ 에너지 흐름 · 흔한 착각 · 첫 추리의 답</p>
+  <h2>“에너지도 물질처럼 생태계 안에서 돈다”?</h2>
+  <div class="cols">
+    <div class="card"><h3>× 착각</h3><p>분해자가 사체를 분해하면 에너지도 무기물처럼 생산자에게 다시 돌아간다.</p></div>
+    <div class="card yel" data-step="1"><h3>○ 바른 생각</h3><p>물질은 순환하지만 에너지는 열로 빠져나가 순환하지 않는다. 그래서 생태계가 유지되려면 <b class="blank" data-n="11" data-step="1">태양</b>의 빛에너지가 끊임없이 들어와야 한다.</p></div>
+  </div>
+  <p class="big center mt2" data-step="2">첫 추리의 답은 ㉡ — 캄캄한 상자 속 생태병은 결국 유지되지 못한다</p>
+  <aside class="script">
+    <p>분해자가 물질을 돌려놓으니 에너지도 돌아온다고 생각하기 쉽습니다.</p>
+    <p data-at="1">빈칸 11번, 태양. 분해자도 세포호흡으로 에너지를 열로 내보냅니다.</p>
+    <p data-at="2">생태병은 물질은 병 안에서 돌지만 에너지는 빛으로 계속 들어와야 합니다. 빛이 없으면 수초가 광합성을 못 해 결국 무너집니다.</p>
+  </aside>
+</section>
+
+<!-- 10 생태 피라미드 -->
+<section class="slide" id="n01-pyr" data-title="생태 피라미드" data-part="③ 에너지 흐름">
+  <p class="kicker">③ 에너지 흐름 · 쌓아 보기</p>
+  <h2>위 단계로 갈수록 에너지양이 줄어든다</h2>
+  <svg viewBox="0 0 1400 300" width="1400" height="300" aria-label="생산자 1000, 1차 소비자 100, 2차 소비자 15, 3차 소비자 3의 에너지양을 아래에서 위로 좁아지게 쌓은 피라미드">
+    <g font-size="26" font-weight="900" text-anchor="middle">
+      <rect x="250" y="220" width="900" height="64" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="4"/><text x="700" y="262" fill="#2b8a3e">생산자 1000</text>
+      <rect x="400" y="150" width="600" height="64" fill="#fff3bf" stroke="#f59f00" stroke-width="4" data-step="1"/><text x="700" y="192" fill="#8f5c00" data-step="1">1차 소비자 100</text>
+      <rect x="540" y="80" width="320" height="64" fill="#ffe8cc" stroke="#e8590c" stroke-width="4" data-step="1"/><text x="700" y="122" fill="#d9480f" data-step="1">2차 소비자 15</text>
+      <rect x="620" y="10" width="160" height="64" fill="#ffe3e3" stroke="#e03131" stroke-width="4" data-step="1"/><text x="700" y="52" font-size="22" fill="#c92a2a" data-step="1">3차 3</text>
+    </g>
+    <text x="1395" y="298" font-size="18" fill="#7b8598" text-anchor="end">⚠ 가상의 에너지양(상댓값)</text>
+  </svg>
+  <p class="big" data-step="2">영양 단계별 에너지양(또는 개체 수, 생물량)을 아래에서 위로 쌓은 모양 → <b class="blank" data-n="12" data-step="2">생태 피라미드</b></p>
+  <aside class="script">
+    <p>생산자가 가진 에너지를 1000이라고 해 봅니다.</p>
+    <p data-at="1">1차 소비자는 100, 2차는 15, 3차는 3. 각 단계에서 세포호흡으로 열이 빠져나가고, 먹히지 않거나 소화되지 않는 부분도 있어서 위로 전달되는 양이 줄어듭니다.</p>
+    <p data-at="2">빈칸 12번, 생태 피라미드. 그래서 최종 소비자는 수가 적고 넓은 서식 공간이 필요합니다.</p>
+  </aside>
+</section>
+
+<!-- 11 에너지 효율 -->
+<section class="slide soft" id="n01-eff" data-title="에너지 효율 계산" data-part="③ 에너지 흐름">
+  <p class="kicker">③ 에너지 흐름 · 계산해 보기</p>
+  <h2>전 단계 에너지 중 몇 %가 다음 단계로 갔을까?</h2>
+  <div class="card blue"><p class="big" style="margin:0"><b class="blank" data-n="13" data-step="1">에너지 효율</b>(%) = 현 영양 단계의 에너지 총량 ÷ 전 영양 단계의 에너지 총량 × 100</p></div>
+  <table class="ledger plain mt2" data-step="2">
+    <tr><th>단계</th><th>계산 (앞 장의 값)</th><th>에너지 효율</th></tr>
+    <tr><td>1차 소비자</td><td>100 ÷ 1000 × 100</td><td><b>10 %</b></td></tr>
+    <tr data-step="3"><td>2차 소비자</td><td>15 ÷ 100 × 100</td><td><b>15 %</b></td></tr>
+    <tr data-step="3"><td>3차 소비자</td><td>3 ÷ 15 × 100</td><td><b>20 %</b></td></tr>
+  </table>
+  <p class="small mt" data-step="3">이 예에서는 위 단계로 갈수록 에너지 효율이 높아지지만, 에너지양은 줄어든다 — 두 가지를 헷갈리지 말자</p>
+  <aside class="script">
+    <p>앞 장의 피라미드 값으로 몇 %가 전달되었는지 계산해 봅니다.</p>
+    <p data-at="1">빈칸 13번, 에너지 효율. 분모는 바로 아래 단계라는 점을 강조합니다.</p>
+    <p data-at="2">1차 소비자부터 같이 계산합니다. 100을 1000으로 나누면 10 %.</p>
+    <p data-at="3">2차, 3차는 학생이 먼저 계산하게 합니다. 효율이 커져도 에너지양 자체는 줄어든다는 점을 짚습니다.</p>
+  </aside>
+</section>
+
+<!-- 12 확인 -->
+<section class="slide" id="n01-check" data-title="확인 — 물질과 에너지" data-part="정리">
+  <p class="kicker">확인 · 보기 고르기</p>
+  <h2>생태계의 물질과 에너지에 대한 설명으로 옳은 것은?</h2>
+  <div class="opts" style="max-width:1200px">
+    <div class="opt wrong" data-step="1">㉠ 물질과 에너지 모두 생태계 안에서 순환한다</div>
+    <div class="opt right" data-step="1">㉡ 물질은 순환하고, 에너지는 한 방향으로 흐르다 열로 빠져나간다</div>
+    <div class="opt wrong" data-step="1">㉢ 에너지는 순환하고, 물질은 생태계 밖으로 빠져나간다</div>
+  </div>
+  <aside class="script">
+    <p>손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">㉡입니다. 오늘 수업 전체를 한 문장으로 줄인 것입니다.</p>
+  </aside>
+</section>
+
+<!-- 13 정리 -->
+<section class="slide soft" id="n01-sum" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>물질은 돌고, 에너지는 흘러간다</h2>
+  <ul class="sumlist">
+    <li data-k="1" data-step="1">생물적 요인: <b>생산자</b>, <b>소비자</b>, <b>분해자</b> · <b>비생물적 요인</b>: 빛, 온도, 물, 토양, 공기 · 작용과 <b>반작용</b></li>
+    <li data-k="2" data-step="2">탄소: <b>광합성</b>으로 생물에 들어오고 <b>세포호흡</b>·연소로 대기로 · 질소: <b>질소 고정</b> → 질산화 → 동화 → 분해 · 탈질산화</li>
+    <li data-k="3" data-step="3">에너지는 <b>한 방향</b>으로 흐르고 <b>열</b>로 빠져나가 순환하지 않는다 → <b>태양</b> 에너지가 계속 들어와야 한다</li>
+    <li data-k="4" data-step="4"><b>생태 피라미드</b>: 위로 갈수록 에너지양 감소 · <b>에너지 효율</b> = 현 단계 ÷ 전 단계 × 100</li>
+  </ul>
+  <aside class="script">
+    <p>학습지를 덮고 한 줄씩 말로 먼저 떠올리게 한 다음 열어 줍니다.</p>
+  </aside>
+</section>
+
+<!-- 14 문제 -->
+<section class="slide" id="n01-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <h2>두 문제만 풀어 봅시다</h2>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. 사체와 배설물 속 유기물을 무기물로 분해하는 생물은?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="1">㉠ 생산자</div>
+        <div class="opt wrong" data-step="1">㉡ 1차 소비자</div>
+        <div class="opt right" data-step="1">㉢ 분해자</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. 생산자 2000, 1차 소비자 200일 때 1차 소비자의 에너지 효율은?</p>
+      <div class="opts">
+        <div class="opt right" data-step="2">㉠ 10 %</div>
+        <div class="opt wrong" data-step="2">㉡ 20 %</div>
+        <div class="opt wrong" data-step="2">㉢ 1000 %</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">1번은 ㉢. 세균과 곰팡이가 대표적입니다.</p>
+    <p data-at="2">2번은 ㉠. 200 ÷ 2000 × 100 = 10 %. 분모와 분자를 바꾸면 ㉢처럼 됩니다.</p>
+  </aside>
+</section>
+
+<!-- 15 교실에서 해 보기 · 다음 시간 -->
+<section class="slide dark" id="n01-next" data-title="교실에서 해 보기 · 다음 시간" data-part="정리">
+  <p class="kicker">교실에서 해 보기</p>
+  <h2>학교 화단 생태계 지도 그리기</h2>
+  <div class="cols">
+    <div class="card"><h3>모둠 활동</h3><p>학교 화단이나 운동장 가장자리에서 볼 수 있는 생물과 비생물적 요인을 찾아 생산자·소비자·분해자로 나누고, 탄소가 이들 사이를 어떻게 이동하는지 화살표로 그려 보자.</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">칠판모드 목록으로 →</a></p></div>
+    <div class="card"><h3>다음 시간 · 02 개체군과 군집의 특성</h3><p>같은 종끼리, 다른 종끼리는 어떤 영향을 주고받을까요? 개체 수는 끝없이 늘어날 수 있을까요?</p></div>
+  </div>
+  <aside class="script">
+    <p>지렁이, 버섯, 이끼처럼 놓치기 쉬운 분해자와 생산자를 찾아보도록 이끌고, 다음 시간 개체군과 군집으로 잇습니다.</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+<script src="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/video-links.js" defer></script>
+</body>
+</html>

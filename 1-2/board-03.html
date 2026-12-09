@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 대사성 질환 (생명과학 Ⅰ-2 03)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  .sumlist { list-style: none; padding: 0; margin: 0; }
+  .sumlist li { position: relative; padding: 18px 24px 18px 84px; margin-bottom: 16px; background: #fff; border-radius: 20px; font-size: 29px; }
+  .sumlist li::before { content: attr(data-k); position: absolute; left: 24px; top: 18px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; text-align: center; line-height: 44px; }
+  .q { font-size: 32px !important; font-weight: 800; margin-bottom: 14px !important; }
+  #m03-quiz .opt, #m03-check .opt { font-size: 27px; padding: 14px 22px; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 18px; }
+  .three { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 22px; margin-top: 18px; }
+  .two .t, .three .t { background: #fff; border-radius: 22px; padding: 18px 24px; border-top: 12px solid var(--line); }
+  .two .t h3, .three .t h3 { font-size: 31px; margin: 0 0 6px; letter-spacing: -.03em; }
+  .two .t p, .three .t p { font-size: 27px; line-height: 1.45; margin: 0; }
+  table.ledger.plain td, table.ledger.plain th { text-align: left; }
+  table.ledger.plain td:first-child { font-weight: 900; width: 26%; }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="m03-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="섭취 에너지와 소비 에너지를 올려놓은 저울이 섭취 쪽으로 기운 그림">
+      <polygon points="800,120 770,420 830,420" fill="#adb5bd"/>
+      <rect x="700" y="420" width="200" height="22" rx="10" fill="#868e96"/>
+      <g transform="rotate(-8 800 120)">
+        <line x1="440" y1="120" x2="1160" y2="120" stroke="#dee2e6" stroke-width="12" stroke-linecap="round"/>
+        <line x1="480" y1="120" x2="480" y2="250" stroke="#adb5bd" stroke-width="4"/><line x1="1120" y1="120" x2="1120" y2="250" stroke="#adb5bd" stroke-width="4"/>
+        <rect x="380" y="250" width="200" height="26" rx="12" fill="#ffd8a8"/><rect x="1020" y="250" width="200" height="26" rx="12" fill="#a5d8ff"/>
+      </g>
+      <g font-size="30" font-weight="900" text-anchor="middle">
+        <text x="490" y="375" fill="#ffa94d">섭취 에너지</text>
+        <text x="1135" y="275" fill="#74c0fc">소비 에너지</text>
+      </g>
+      <text x="1560" y="510" fill="#7b8598" font-size="18" text-anchor="end">⚠ 에너지 균형을 단순하게 나타낸 그림</text>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">생명과학 · Ⅰ 생명 시스템의 구성 · Ⅰ-2 물질대사 · 03</p>
+    <h1>대사성 질환</h1>
+    <p class="sub" data-step="1">에너지 균형이 무너지면 몸에서 무슨 일이 생길까</p>
+  </div>
+  <aside class="script">
+    <p>지난 시간 네 기관계가 함께 세포호흡을 돕는다는 것을 배웠습니다. 오늘은 물질대사에 이상이 생기면 어떤 질환이 나타나고 어떻게 예방하는지 봅니다.</p>
+    <p data-at="1">학습지 빈칸 번호가 화면 번호와 같다는 것을 다시 알려 줍니다.</p>
+  </aside>
+</section>
+
+<!-- 2 도입 -->
+<section class="slide soft" id="m03-hook" data-title="첫 추리 — 누가 더 위험할까" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>누가 대사성 질환에 더 조심해야 할까?</h2>
+  <div class="cols w64">
+    <div class="card">
+      <p><b>가</b>: 몸이 말랐다. 단 음료를 하루에 여러 병 마시고, 운동은 거의 하지 않으며 밤늦게 잔다.</p>
+      <p class="mt"><b>나</b>: 체중이 조금 많이 나간다. 매일 30분 이상 걷고, 채소를 챙겨 먹으며 일찍 잔다.</p>
+    </div>
+    <div class="card yel">
+      <h3>여러분의 추리는?</h3>
+      <div class="opts">
+        <div class="opt">㉠ 가는 말랐으니 걱정할 필요가 없다</div>
+        <div class="opt">㉡ 체중만 보고는 알 수 없다, 생활 습관도 따져야 한다</div>
+        <div class="opt">㉢ 체중이 더 나가는 나만 위험하다</div>
+      </div>
+      <p class="small mt" data-step="1">하나를 고르고, 고른 까닭을 한 문장으로 말해 보세요. 답은 수업 중에 확인합니다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>두 사람의 생활을 읽어 주고 손을 들게 합니다.</p>
+    <p data-at="1">두세 명에게 까닭을 묻고, 답은 주지 않습니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="m03-key" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 다섯 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(5,1fr)">
+    <div class="card"><b>대사성 질환</b><span>물질대사 이상으로 생기는 질환</span></div>
+    <div class="card"><b>당뇨병</b><span>혈액 속 포도당 농도가 높다</span></div>
+    <div class="card"><b>고지혈증</b><span>혈액 속 지질이 지나치게 많다</span></div>
+    <div class="card"><b>에너지 균형</b><span>섭취와 소비가 맞는 상태</span></div>
+    <div class="card"><b>기초 대사량</b><span>생명 유지에 필요한 최소 에너지</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~13번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 다섯 개를 읽어 주기만 합니다.</p>
+  </aside>
+</section>
+
+<!-- 4 정의 -->
+<section class="slide" id="m03-def" data-title="대사성 질환이란" data-part="① 대사성 질환">
+  <p class="kicker">① 대사성 질환 · 뜻</p>
+  <h2>물질대사가 제대로 되지 않아 생기는 병</h2>
+  <div class="cols">
+    <div class="card"><h3>정상일 때</h3><p>몸은 영양소를 분해하고 합성하는 물질대사를 조절해 혈액 속 포도당, 지질 같은 물질의 양을 알맞게 유지한다.</p></div>
+    <div class="card yel" data-step="1"><h3>이상이 생기면</h3><p>혈액 속 물질의 양이 정상 범위를 벗어난 상태가 이어진다 → 몸의 여러 기관에 부담이 된다.</p></div>
+  </div>
+  <p class="big center mt2" data-step="2">대사성 질환: <b class="blank" data-n="1" data-step="2">물질대사</b>에 이상이 생겨 나타나는 질환</p>
+  <aside class="script">
+    <p>지난 두 시간 동안 물질대사와 기관계를 배웠습니다. 몸은 혈액 속 물질의 양을 알맞게 맞춥니다.</p>
+    <p data-at="1">이 조절이 어긋난 상태가 오래 이어지면 문제가 생깁니다.</p>
+    <p data-at="2">빈칸 1번, 물질대사. 이런 질환을 묶어 대사성 질환이라고 합니다.</p>
+  </aside>
+</section>
+
+<!-- 5 대표 질환 -->
+<section class="slide" id="m03-kinds" data-title="대표적인 대사성 질환" data-part="① 대사성 질환">
+  <p class="kicker">① 대사성 질환 · 대표 질환</p>
+  <h2>대표적인 대사성 질환 세 가지</h2>
+  <table class="ledger plain">
+    <tr><th>질환</th><th>어떤 상태인가</th></tr>
+    <tr data-step="1"><td><b class="blank" data-n="2" data-step="1">당뇨병</b></td><td>혈액 속 포도당 농도(혈당량)가 정상보다 높은 상태가 이어지고, 오줌에 포도당이 섞여 나오기도 한다</td></tr>
+    <tr data-step="2"><td><b class="blank" data-n="3" data-step="2">고혈압</b></td><td>혈관 벽이 받는 압력(혈압)이 정상보다 높은 상태가 이어진다</td></tr>
+    <tr data-step="3"><td><b class="blank" data-n="4" data-step="3">고지혈증</b></td><td>혈액 속에 콜레스테롤, 중성 지방 같은 지질이 정상보다 많다 (이상지질혈증)</td></tr>
+  </table>
+  <aside class="script">
+    <p>대표 질환 세 가지를 하나씩 엽니다.</p>
+    <p data-at="1">빈칸 2번, 당뇨병. 혈액 속 포도당 농도가 높은 상태가 계속됩니다.</p>
+    <p data-at="2">빈칸 3번, 고혈압. 혈관이 늘 높은 압력을 받습니다.</p>
+    <p data-at="3">빈칸 4번, 고지혈증. 요즘은 이상지질혈증이라고도 부릅니다.</p>
+  </aside>
+</section>
+
+<!-- 6 왜 위험한가 -->
+<section class="slide soft" id="m03-risk" data-title="대사성 질환이 위험한 까닭" data-part="① 대사성 질환">
+  <p class="kicker">① 대사성 질환 · 왜 조심할까</p>
+  <h2>처음엔 아프지 않아서 더 위험하다</h2>
+  <div class="three">
+    <div class="t" style="border-top-color:#f59f00"><h3>늦게 알아챈다</h3><p>초기에는 뚜렷한 증상이 없는 경우가 많아 모르는 채로 지내기 쉽다</p></div>
+    <div class="t" style="border-top-color:#e03131" data-step="1"><h3>함께 나타난다</h3><p>당뇨병, 고혈압, 고지혈증이 한 사람에게 겹쳐 나타나는 일이 많다</p></div>
+    <div class="t" style="border-top-color:#1c7ed6" data-step="2"><h3>다른 병으로 이어진다</h3><p>혈관이 손상되어 심장병, 뇌졸중 같은 심혈관 질환의 위험이 커진다</p></div>
+  </div>
+  <aside class="script">
+    <p>대사성 질환은 아프지 않은 상태로 오래 진행되는 경우가 많습니다. 그래서 정기 검진이 중요합니다.</p>
+    <p data-at="1">세 질환은 원인이 겹쳐 함께 나타나기 쉽습니다.</p>
+    <p data-at="2">결국 혈관이 상해 심장과 뇌의 질환으로 이어질 수 있습니다.</p>
+  </aside>
+</section>
+
+<!-- 7 에너지 저울 -->
+<section class="slide" id="m03-scale" data-title="에너지 섭취와 소비" data-part="② 에너지 균형">
+  <p class="kicker">② 에너지 균형 · 저울로 보기</p>
+  <h2>먹은 에너지가 쓴 에너지보다 많으면?</h2>
+  <svg viewBox="0 0 1400 300" width="1400" height="300" aria-label="섭취 에너지가 소비 에너지보다 커서 저울이 섭취 쪽으로 기울고, 남는 에너지가 지방으로 저장되는 그림">
+    <defs><marker id="m03-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#e8590c"/></marker></defs>
+    <polygon points="420,60 395,270 445,270" fill="#adb5bd"/>
+    <rect x="340" y="270" width="160" height="18" rx="8" fill="#868e96"/>
+    <g transform="rotate(-10 420 60)">
+      <line x1="140" y1="60" x2="700" y2="60" stroke="#495057" stroke-width="10" stroke-linecap="round"/>
+      <line x1="180" y1="60" x2="180" y2="160" stroke="#868e96" stroke-width="4"/><line x1="660" y1="60" x2="660" y2="160" stroke="#868e96" stroke-width="4"/>
+      <rect x="90" y="160" width="180" height="24" rx="10" fill="#ffd8a8"/><rect x="570" y="160" width="180" height="24" rx="10" fill="#a5d8ff"/>
+    </g>
+    <g font-size="26" font-weight="900" text-anchor="middle">
+      <text x="190" y="255" fill="#d9480f">섭취 에너지</text><text x="190" y="285" font-size="20" fill="#7b8598">음식으로 얻음</text>
+      <text x="700" y="60" fill="#1864ab" text-anchor="start">소비 에너지</text><text x="700" y="88" font-size="20" fill="#7b8598" text-anchor="start">생명 활동에 씀</text>
+    </g>
+    <g data-step="1">
+      <line x1="790" y1="150" x2="960" y2="150" stroke="#e8590c" stroke-width="8" marker-end="url(#m03-a)"/>
+      <text x="875" y="130" font-size="22" font-weight="800" fill="#e8590c" text-anchor="middle">남는 에너지</text>
+      <ellipse cx="1120" cy="150" rx="140" ry="85" fill="#fff3bf" stroke="#f59f00" stroke-width="5"/>
+      <text x="1120" y="160" font-size="28" font-weight="900" fill="#5c3c00" text-anchor="middle">몸에 저장</text>
+    </g>
+    <text x="1395" y="295" font-size="18" fill="#7b8598" text-anchor="end">⚠ 에너지 출입을 저울에 빗댄 모식도</text>
+  </svg>
+  <p class="big" data-step="1">섭취 에너지 &gt; 소비 에너지 → 남는 에너지는 주로 <b class="blank" data-n="5" data-step="1">지방</b>으로 바뀌어 저장된다</p>
+  <p class="big" data-step="2">이 상태가 오래 이어져 체지방이 지나치게 쌓인 상태 → <b class="blank" data-n="6" data-step="2">비만</b> (대사성 질환의 위험이 커진다)</p>
+  <aside class="script">
+    <p>음식으로 얻는 에너지와 생명 활동에 쓰는 에너지를 저울에 올려 봅니다.</p>
+    <p data-at="1">먹은 쪽이 더 무거우면 남는 에너지가 생기고, 빈칸 5번, 지방으로 저장됩니다.</p>
+    <p data-at="2">빈칸 6번, 비만. 비만은 당뇨병, 고혈압, 고지혈증의 위험을 높입니다.</p>
+  </aside>
+</section>
+
+<!-- 8 세 경우 -->
+<section class="slide" id="m03-bal" data-title="섭취와 소비의 세 경우" data-part="② 에너지 균형">
+  <p class="kicker">② 에너지 균형 · 세 경우</p>
+  <h2>섭취와 소비를 비교하면 체중 변화가 보인다</h2>
+  <table class="ledger plain">
+    <tr><th>비교</th><th>몸의 변화</th></tr>
+    <tr><td>섭취 = 소비</td><td>체중이 거의 그대로 유지된다 → <b class="blank" data-n="7" data-step="1">에너지 균형</b> 상태</td></tr>
+    <tr data-step="2"><td>섭취 &gt; 소비</td><td>남는 에너지가 지방으로 저장되어 체중이 늘어난다</td></tr>
+    <tr data-step="3"><td>섭취 &lt; 소비</td><td>모자라는 에너지를 저장된 지방 등을 분해해 채우므로 체중이 줄어든다 (지나치면 영양 결핍)</td></tr>
+  </table>
+  <p class="big center mt2" data-step="3">건강한 몸 = 오랜 기간에 걸쳐 섭취와 소비를 맞추는 것</p>
+  <aside class="script">
+    <p>저울이 수평이면 체중이 유지됩니다.</p>
+    <p data-at="1">빈칸 7번, 에너지 균형.</p>
+    <p data-at="2">먹은 쪽이 더 많으면 체중이 늘고,</p>
+    <p data-at="3">쓴 쪽이 더 많으면 저장된 에너지를 꺼내 쓰므로 체중이 줄어듭니다. 지나치게 적게 먹는 것도 문제라는 점을 짚습니다.</p>
+  </aside>
+</section>
+
+<!-- 9 1일 에너지 소비량 -->
+<section class="slide" id="m03-use" data-title="1일 에너지 소비량" data-part="② 에너지 균형">
+  <p class="kicker">② 에너지 균형 · 하루에 쓰는 에너지</p>
+  <h2>하루에 쓰는 에너지는 세 부분으로 나뉜다</h2>
+  <svg viewBox="0 0 1400 170" width="1400" height="170" aria-label="1일 에너지 소비량을 기초 대사량, 활동 대사량, 음식물 소화와 흡수에 쓰는 에너지로 나눈 막대">
+    <rect x="20" y="30" width="800" height="90" rx="14" fill="#d0ebff" stroke="#1c7ed6" stroke-width="4"/>
+    <rect x="820" y="30" width="400" height="90" fill="#ffe8cc" stroke="#e8590c" stroke-width="4" data-step="2"/>
+    <rect x="1220" y="30" width="160" height="90" rx="14" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="4" data-step="3"/>
+    <g font-size="26" font-weight="900" text-anchor="middle">
+      <text x="420" y="85" fill="#1864ab">가장 큰 부분</text>
+      <text x="1020" y="85" fill="#d9480f" data-step="2">움직임</text>
+      <text x="1300" y="85" fill="#2b8a3e" data-step="3">소화</text>
+    </g>
+    <text x="1380" y="160" font-size="18" fill="#7b8598" text-anchor="end">⚠ 비율은 사람과 생활에 따라 다르다 (대략의 모습)</text>
+  </svg>
+  <table class="ledger plain">
+    <tr data-step="1"><td><b class="blank" data-n="8" data-step="1">기초 대사량</b></td><td>심장 박동, 호흡, 체온 유지처럼 살아 있는 데 필요한 최소한의 에너지 양</td></tr>
+    <tr data-step="2"><td><b class="blank" data-n="9" data-step="2">활동 대사량</b></td><td>걷기, 공부, 운동 등 몸을 움직이는 활동에 쓰는 에너지 양</td></tr>
+    <tr data-step="3"><td>소화·흡수 에너지</td><td>음식물을 소화하고 흡수하는 데 쓰는 에너지 양</td></tr>
+  </table>
+  <aside class="script">
+    <p>가만히 누워 있어도 에너지를 씁니다. 심장이 뛰고 숨을 쉬고 체온을 유지해야 하니까요.</p>
+    <p data-at="1">빈칸 8번, 기초 대사량. 보통 하루 소비량에서 가장 큰 부분을 차지합니다.</p>
+    <p data-at="2">빈칸 9번, 활동 대사량. 많이 움직일수록 커지는 부분입니다.</p>
+    <p data-at="3">음식을 소화하고 흡수하는 데에도 에너지가 조금 듭니다. 세 가지를 더한 것이 1일 에너지 소비량입니다.</p>
+  </aside>
+</section>
+
+<!-- 10 계산 사례 -->
+<section class="slide soft" id="m03-calc" data-title="계산해 보기" data-part="② 에너지 균형">
+  <p class="kicker">② 에너지 균형 · 계산해 보기</p>
+  <h2>하루 150 kcal가 남으면 한 달 뒤에는?</h2>
+  <div class="two">
+    <div class="t" style="border-top-color:#1c7ed6"><h3>어떤 학생의 하루 (가상)</h3><p>기초 대사량 1500 kcal + 활동 대사량 600 kcal + 소화·흡수 250 kcal<br>= 소비 <b>2350 kcal</b> · 섭취 <b>2500 kcal</b></p></div>
+    <div class="t" style="border-top-color:#e8590c" data-step="1"><h3>남는 에너지</h3><p>하루 2500 − 2350 = <b>150 kcal</b><br>30일이면 150 × 30 = <b>4500 kcal</b></p></div>
+  </div>
+  <p class="big center mt2" data-step="2">작은 차이도 쌓이면 지방으로 저장된다 → 활동 대사량을 늘리는 것이 한 가지 방법</p>
+  <aside class="script">
+    <p>가상의 학생 자료입니다. 세 부분을 더해 하루 소비량을 구하게 합니다.</p>
+    <p data-at="1">하루 150 kcal는 과자 한 봉지보다 적지만, 한 달이면 4500 kcal가 됩니다.</p>
+    <p data-at="2">조금씩 더 걷거나 운동하면 활동 대사량이 늘어 균형을 맞출 수 있습니다.</p>
+  </aside>
+</section>
+
+<!-- 11 오개념 -->
+<section class="slide soft" id="m03-myth" data-title="마른 사람은 괜찮다?" data-part="③ 예방">
+  <p class="kicker">③ 예방 · 흔한 착각 · 첫 추리의 답</p>
+  <h2>“마른 사람은 대사성 질환에 걸리지 않는다”?</h2>
+  <div class="cols">
+    <div class="card"><h3>× 착각</h3><p>대사성 질환은 살찐 사람만 걸린다. 마르면 단 음식을 많이 먹어도 괜찮다.</p></div>
+    <div class="card yel" data-step="1"><h3>○ 바른 생각</h3><p>비만은 중요한 위험 요인이지만 전부가 아니다. 부모에게서 물려받은 <b class="blank" data-n="10" data-step="1">유전</b> 요인과 식습관, 운동 부족, 수면 부족, 흡연 같은 생활 습관도 함께 작용한다.</p></div>
+  </div>
+  <p class="big center mt2" data-step="2">첫 추리의 답은 ㉡ — 체중만 보고는 알 수 없다</p>
+  <aside class="script">
+    <p>마른 사람은 괜찮다고 생각하기 쉽습니다.</p>
+    <p data-at="1">빈칸 10번, 유전. 가족 중에 당뇨병 환자가 있으면 위험이 커지는 것처럼 유전 요인도 있고, 생활 습관도 중요합니다.</p>
+    <p data-at="2">도입의 가는 말랐지만 단 음료와 운동 부족, 늦은 수면이라는 위험 요인이 있습니다. 답은 ㉡.</p>
+  </aside>
+</section>
+
+<!-- 12 예방 -->
+<section class="slide" id="m03-prev" data-title="예방하는 생활 습관" data-part="③ 예방">
+  <p class="kicker">③ 예방 · 생활 습관</p>
+  <h2>생활 습관으로 위험을 줄일 수 있다</h2>
+  <div class="three">
+    <div class="t" style="border-top-color:#2b8a3e" data-step="1"><h3>규칙적인 <b class="blank" data-n="11" data-step="1">운동</b></h3><p>활동 대사량이 늘어 에너지 균형을 맞추기 쉽고, 체지방을 줄이는 데 도움이 된다</p></div>
+    <div class="t" style="border-top-color:#f59f00" data-step="2"><h3>균형 잡힌 <b class="blank" data-n="12" data-step="2">식사</b></h3><p>알맞은 양을 골고루 먹고, 당분과 지방, 소금이 많은 음식을 줄인다</p></div>
+    <div class="t" style="border-top-color:#1c7ed6" data-step="3"><h3>충분한 <b class="blank" data-n="13" data-step="3">수면</b></h3><p>잠이 부족하면 식욕과 물질대사 조절이 흐트러지기 쉽다</p></div>
+  </div>
+  <p class="big center mt2" data-step="4">+ 금연, 정기적인 건강 검진으로 일찍 알아채기</p>
+  <aside class="script">
+    <p>유전 요인은 바꿀 수 없지만 생활 습관은 바꿀 수 있습니다.</p>
+    <p data-at="1">빈칸 11번, 운동.</p>
+    <p data-at="2">빈칸 12번, 식사. 단 음료가 특히 문제라는 점을 짚습니다.</p>
+    <p data-at="3">빈칸 13번, 수면.</p>
+    <p data-at="4">초기에 증상이 없으니 검진으로 일찍 찾는 것도 예방입니다.</p>
+  </aside>
+</section>
+
+<!-- 13 확인 -->
+<section class="slide" id="m03-check" data-title="확인 — 에너지 균형" data-part="정리">
+  <p class="kicker">확인 · 보기 고르기</p>
+  <h2>섭취 에너지가 소비 에너지보다 많은 상태가 오래 이어질 때 일어나는 일은?</h2>
+  <div class="opts" style="max-width:1200px">
+    <div class="opt wrong" data-step="1">㉠ 저장된 지방이 분해되어 체중이 줄어든다</div>
+    <div class="opt right" data-step="1">㉡ 남는 에너지가 지방으로 저장되어 비만과 대사성 질환의 위험이 커진다</div>
+    <div class="opt wrong" data-step="1">㉢ 기초 대사량이 0이 되어 에너지를 쓰지 않는다</div>
+  </div>
+  <aside class="script">
+    <p>손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">㉡입니다. ㉠은 섭취가 소비보다 적을 때, ㉢은 살아 있는 한 일어날 수 없습니다.</p>
+  </aside>
+</section>
+
+<!-- 14 정리 -->
+<section class="slide soft" id="m03-sum" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>에너지 균형과 생활 습관이 대사성 질환을 막는다</h2>
+  <ul class="sumlist">
+    <li data-k="1" data-step="1">대사성 질환: <b>물질대사</b> 이상으로 생기는 질환 · <b>당뇨병</b>, <b>고혈압</b>, <b>고지혈증</b></li>
+    <li data-k="2" data-step="2">섭취 &gt; 소비 → 남는 에너지가 <b>지방</b>으로 저장 → <b>비만</b> · 섭취 = 소비 → <b>에너지 균형</b></li>
+    <li data-k="3" data-step="3">1일 에너지 소비량 = <b>기초 대사량</b> + <b>활동 대사량</b> + 소화·흡수 에너지</li>
+    <li data-k="4" data-step="4">마른 사람도 <b>유전</b>·생활 습관 때문에 걸릴 수 있다 · 예방: 규칙적인 <b>운동</b>, 균형 잡힌 <b>식사</b>, 충분한 <b>수면</b></li>
+  </ul>
+  <aside class="script">
+    <p>학습지를 덮고 한 줄씩 말로 먼저 떠올리게 한 다음 열어 줍니다.</p>
+  </aside>
+</section>
+
+<!-- 15 문제 -->
+<section class="slide" id="m03-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <h2>두 문제만 풀어 봅시다</h2>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. 혈액 속 포도당 농도가 정상보다 높은 상태가 이어지는 질환은?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="1">㉠ 고혈압</div>
+        <div class="opt right" data-step="1">㉡ 당뇨병</div>
+        <div class="opt wrong" data-step="1">㉢ 고지혈증</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. 심장 박동, 호흡, 체온 유지처럼 살아 있는 데 필요한 최소한의 에너지 양은?</p>
+      <div class="opts">
+        <div class="opt right" data-step="2">㉠ 기초 대사량</div>
+        <div class="opt wrong" data-step="2">㉡ 활동 대사량</div>
+        <div class="opt wrong" data-step="2">㉢ 섭취 에너지</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">1번은 ㉡. 고지혈증은 혈액 속 지질이 많은 상태입니다.</p>
+    <p data-at="2">2번은 ㉠. 활동 대사량은 움직이는 데 쓰는 에너지입니다.</p>
+  </aside>
+</section>
+
+<!-- 16 교실에서 해 보기 · 다음 시간 -->
+<section class="slide dark" id="m03-next" data-title="교실에서 해 보기 · 다음 시간" data-part="정리">
+  <p class="kicker">교실에서 해 보기</p>
+  <h2>우리 반 생활 습관 점검표 만들기</h2>
+  <div class="cols">
+    <div class="card"><h3>모둠 활동</h3><p>모둠마다 대사성 질환 하나를 맡아 믿을 만한 자료(공공 보건 기관 등)로 원인과 예방법을 조사하고, 이를 바탕으로 우리가 실천할 생활 습관 점검표를 만들어 서로 발표해 보자.</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">칠판모드 목록으로 →</a></p></div>
+    <div class="card"><h3>다음 시간 · Ⅰ-3 생태계</h3><p>01 생태계의 구조와 기능 — 생물과 환경은 서로 어떤 영향을 주고받을까요?</p></div>
+  </div>
+  <aside class="script">
+    <p>조사 출처를 꼭 쓰게 하고, 점검표 항목은 운동, 식사, 수면 세 갈래로 나누게 합니다. 친구의 체형을 평가하는 활동이 되지 않도록 미리 짚어 줍니다.</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+<script src="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/video-links.js" defer></script>
+</body>
+</html>
