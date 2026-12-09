@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개념정리 학습지 · 생물의 계통과 분류 (생명과학 Ⅲ-2 02)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<style>
+  /* 개념정리 학습지 — 칠판 강의 화면(board-01.html)의 빈칸 번호와 1:1. 주소 끝 ?key=1 이면 교사용 정답이 보인다. */
+  @import url('https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;500;700;800;900&display=swap');
+  @page { size: A4; margin: 13mm 14mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #e9edf2; font-family: "Gothic A1", "Malgun Gothic", sans-serif; color: #161b28; }
+  .paper { width: 210mm; min-height: 297mm; margin: 18px auto; background: #fff; padding: 13mm 14mm; box-shadow: 0 4px 24px rgba(0,0,0,.12); }
+  .tools { width: 210mm; margin: 18px auto 0; display: flex; gap: 10px; justify-content: flex-end; font-size: 14px; }
+  .tools a, .tools button { font: inherit; font-weight: 800; padding: 8px 14px; border-radius: 10px; border: 2px solid #c9d1dd; background: #fff; color: #161b28; text-decoration: none; cursor: pointer; }
+  .tools button.main { background: #1462d8; border-color: #1462d8; color: #fff; }
+  header { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 3px solid #161b28; padding-bottom: 8px; margin-bottom: 12px; }
+  header .k { font-size: 11.5px; font-weight: 800; color: #5f6b80; }
+  header h1 { font-size: 22px; font-weight: 900; margin: 2px 0 0; letter-spacing: -.03em; }
+  header .who { display: flex; gap: 8px; font-size: 12px; font-weight: 800; }
+  header .who span { border: 1.5px solid #9aa4b5; border-radius: 6px; padding: 6px 10px; min-width: 92px; }
+  .key-mark { display: none; color: #d9302c; font-weight: 900; font-size: 12px; }
+  .key .key-mark { display: inline; }
+  .guide { font-size: 11.5px; color: #5f6b80; margin: 0 0 10px; }
+  h2 { font-size: 15.5px; font-weight: 900; margin: 11px 0 5px; padding: 4px 10px; background: #eef2f8; border-left: 5px solid #1462d8; border-radius: 4px; }
+  p, li { font-size: 13.5px; line-height: 1.88; margin: 0; }
+  ul { margin: 0; padding-left: 18px; }
+  .blank { position: relative; display: inline-block; min-width: 4.4em; padding: 0 1.1em 0 1.7em; margin: 0 2px; border-bottom: 1.6px solid #161b28; color: transparent; line-height: 1.5; text-align: center; font-weight: 800; }
+  .blank::before { content: attr(data-n); position: absolute; left: 0; top: 50%; transform: translateY(-50%); width: 15px; height: 15px; border-radius: 50%; background: #1462d8; color: #fff; font-size: 9.5px; font-weight: 900; line-height: 15px; text-align: center; }
+  .key .blank { color: #d9302c; }
+  table { border-collapse: collapse; width: 100%; font-size: 12.5px; margin: 4px 0 2px; }
+  td, th { border: 1px solid #c9d1dd; padding: 4px 8px; text-align: left; line-height: 1.6; }
+  th { background: #f4f6fa; font-weight: 800; }
+  .q { margin-top: 6px; }
+  .q p { line-height: 1.7; }
+  .q .ans { display: none; color: #d9302c; font-weight: 900; }
+  .key .q .ans { display: inline; }
+  .write { border: 1.5px solid #9aa4b5; border-radius: 8px; height: 54px; margin-top: 4px; }
+  .foot { margin-top: 10px; font-size: 10.5px; color: #8a94a6; display: flex; justify-content: space-between; }
+  @media print {
+    body { background: #fff; }
+    .tools { display: none; }
+    .paper { margin: 0; box-shadow: none; width: auto; min-height: 0; padding: 0; }
+  }
+/* 한 쪽 맞춤 */ @media print { p, li { line-height: 1.62 !important; } h2 { margin-top: 8px !important; margin-bottom: 3px !important; } td, th { padding: 3px 7px !important; line-height: 1.45 !important; } textarea, .write, .box { min-height: 44px !important; height: 44px !important; } }
+</style>
+</head>
+<body>
+<div class="tools">
+  <a href="board-01.html">칠판 강의 화면</a>
+  <a id="keyLink" href="?key=1" hidden>교사용 정답 보기</a>
+  <button class="main" onclick="window.print()">인쇄하기</button>
+</div>
+<div class="paper">
+  <header>
+    <div>
+      <div class="k">생명과학 · Ⅲ-2 생물의 진화와 다양성 · 02 &nbsp;<span class="key-mark">[교사용 정답]</span></div>
+      <h1>개념정리 학습지 · 생물의 계통과 분류</h1>
+    </div>
+    <div class="who"><span>학번</span><span>이름</span></div>
+  </header>
+  <p class="guide">칠판 화면에 번호가 열리면 같은 번호 빈칸에 받아 적으세요. (빈칸 1~13)</p>
+
+  <h2>① 분류 단계와 종</h2>
+  <ul>
+    <li>분류 단계(큰 것부터): <b class="blank" data-n="1">역</b> &gt; 계 &gt; 문 &gt; 강 &gt; 목 &gt; 과 &gt; 속 &gt; <b class="blank" data-n="2">종</b> (가장 작은 기본 단위)</li>
+    <li>사람: 진핵생물역 · 동물계 · 척삭동물문 · 포유강 · 영장목 · 사람과 · 사람속 · 사람 — 아래 단계일수록 공통점이 많다</li>
+    <li>종 = 자연 상태에서 교배하여 <b class="blank" data-n="3">생식 능력</b>이 있는 자손을 낳을 수 있는 무리</li>
+    <li>말 × 당나귀 → 노새(생식 능력 없음) → 말과 당나귀는 서로 다른 종</li>
+  </ul>
+
+  <h2>② 학명</h2>
+  <ul>
+    <li>속명과 종소명을 나란히 써서 종을 나타내는 방법 → <b class="blank" data-n="4">이명법</b></li>
+    <li><i>Panthera tigris</i>(호랑이): 앞 = <b class="blank" data-n="5">속명</b>(대문자로 시작) · 뒤 = <b class="blank" data-n="6">종소명</b>(소문자) · 라틴어, 기울임꼴(손글씨는 밑줄)</li>
+    <li>사자 <i>Panthera leo</i>와 호랑이는 속명이 같으므로 같은 속이다 · 사람 <i>Homo sapiens</i></li>
+  </ul>
+
+  <h2>③ 3역 6계와 계통수</h2>
+  <table>
+    <tr><th style="width:22%">역</th><th>특징</th><th style="width:34%">계</th></tr>
+    <tr><td><b class="blank" data-n="7">세균역</b></td><td>핵막 없는 원핵생물 (대장균, 젖산균)</td><td>진정세균계</td></tr>
+    <tr><td><b class="blank" data-n="8">고세균역</b></td><td>핵막 없는 원핵생물 · 극한 환경에 사는 것이 많음</td><td>고세균계</td></tr>
+    <tr><td><b class="blank" data-n="9">진핵생물역</b></td><td>핵막이 있는 진핵세포로 된 생물</td><td>원생생물계 · 식물계 · 균계 · 동물계</td></tr>
+  </table>
+  <ul>
+    <li>생물이 공통 조상에서 갈라져 나온 순서를 나뭇가지 모양으로 나타낸 그림 → <b class="blank" data-n="10">계통수</b> · 고세균역은 세균역보다 진핵생물역과 더 가깝다</li>
+    <li>가지가 갈라지는 지점 = 두 무리의 <b class="blank" data-n="11">공통 조상</b></li>
+    <li>공통 조상에서 최근에 갈라졌을수록 <b class="blank" data-n="12">유연관계</b>가 가깝다 (고양이는 개보다 호랑이와 가깝다)</li>
+    <li>DNA <b class="blank" data-n="13">염기 서열</b> 차이가 적을수록 유연관계가 가깝다 (형태·발생 자료도 함께 쓴다)</li>
+  </ul>
+
+  <h2>문제로 확인하기</h2>
+  <div class="q">
+    <p>1. 사자의 학명 <i>Panthera leo</i>에서 종소명은? <span class="ans">→ ㉡</span><br>
+      ㉠ Panthera &nbsp; ㉡ leo &nbsp; ㉢ 사자</p>
+    <p>2. 핵막이 없고 극한 환경에 사는 것이 많으며, 진핵생물과 더 가까운 역은? <span class="ans">→ ㉢</span><br>
+      ㉠ 세균역 &nbsp; ㉡ 진핵생물역 &nbsp; ㉢ 고세균역</p>
+  </div>
+  <h2>한 문장 정리</h2>
+  <p>말과 당나귀가 서로 다른 종인 까닭을 ‘종’의 뜻을 넣어 한 문장으로 쓰세요.</p>
+  <div class="write"></div>
+  <div class="foot"><span>칠판 강의 화면: board-02.html · 생명과학 Ⅲ-2 02</span><span>과학 수업 도구</span></div>
+</div>
+<script>
+  if (new URLSearchParams(location.search).get("key") === "1") {
+    document.body.classList.add("key");
+    var a = document.getElementById("keyLink"); a.textContent = "학생용으로 보기"; a.href = "?"; a.hidden = false;
+  }
+</script>
+</body>
+</html>

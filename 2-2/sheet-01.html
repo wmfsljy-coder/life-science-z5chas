@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개념정리 학습지 · 병원체와 방어 작용 (생명과학 Ⅱ-2 01)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<style>
+  /* 개념정리 학습지 — 칠판 강의 화면(board-01.html)의 빈칸 번호와 1:1. 주소 끝 ?key=1 이면 교사용 정답이 보인다. */
+  @import url('https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;500;700;800;900&display=swap');
+  @page { size: A4; margin: 13mm 14mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #e9edf2; font-family: "Gothic A1", "Malgun Gothic", sans-serif; color: #161b28; }
+  .paper { width: 210mm; min-height: 297mm; margin: 18px auto; background: #fff; padding: 13mm 14mm; box-shadow: 0 4px 24px rgba(0,0,0,.12); }
+  .tools { width: 210mm; margin: 18px auto 0; display: flex; gap: 10px; justify-content: flex-end; font-size: 14px; }
+  .tools a, .tools button { font: inherit; font-weight: 800; padding: 8px 14px; border-radius: 10px; border: 2px solid #c9d1dd; background: #fff; color: #161b28; text-decoration: none; cursor: pointer; }
+  .tools button.main { background: #1462d8; border-color: #1462d8; color: #fff; }
+  header { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 3px solid #161b28; padding-bottom: 8px; margin-bottom: 12px; }
+  header .k { font-size: 11.5px; font-weight: 800; color: #5f6b80; }
+  header h1 { font-size: 22px; font-weight: 900; margin: 2px 0 0; letter-spacing: -.03em; }
+  header .who { display: flex; gap: 8px; font-size: 12px; font-weight: 800; }
+  header .who span { border: 1.5px solid #9aa4b5; border-radius: 6px; padding: 6px 10px; min-width: 92px; }
+  .key-mark { display: none; color: #d9302c; font-weight: 900; font-size: 12px; }
+  .key .key-mark { display: inline; }
+  .guide { font-size: 11.5px; color: #5f6b80; margin: 0 0 10px; }
+  h2 { font-size: 15.5px; font-weight: 900; margin: 11px 0 5px; padding: 4px 10px; background: #eef2f8; border-left: 5px solid #1462d8; border-radius: 4px; }
+  p, li { font-size: 13.5px; line-height: 1.88; margin: 0; }
+  ul { margin: 0; padding-left: 18px; }
+  .blank { position: relative; display: inline-block; min-width: 4.4em; padding: 0 1.1em 0 1.7em; margin: 0 2px; border-bottom: 1.6px solid #161b28; color: transparent; line-height: 1.5; text-align: center; font-weight: 800; }
+  .blank::before { content: attr(data-n); position: absolute; left: 0; top: 50%; transform: translateY(-50%); width: 15px; height: 15px; border-radius: 50%; background: #1462d8; color: #fff; font-size: 9.5px; font-weight: 900; line-height: 15px; text-align: center; }
+  .key .blank { color: #d9302c; }
+  table { border-collapse: collapse; width: 100%; font-size: 12.5px; margin: 4px 0 2px; }
+  td, th { border: 1px solid #c9d1dd; padding: 4px 8px; text-align: left; line-height: 1.6; }
+  th { background: #f4f6fa; font-weight: 800; }
+  .formula { font-weight: 800; background: #f8fafc; border: 1px dashed #c9d1dd; border-radius: 6px; padding: 2px 10px; display: inline-block; }
+  .q { margin-top: 6px; }
+  .q p { line-height: 1.7; }
+  .q .ans { display: none; color: #d9302c; font-weight: 900; }
+  .key .q .ans { display: inline; }
+  .write { border: 1.5px solid #9aa4b5; border-radius: 8px; height: 54px; margin-top: 4px; }
+  .foot { margin-top: 10px; font-size: 10.5px; color: #8a94a6; display: flex; justify-content: space-between; }
+  @media print {
+    body { background: #fff; }
+    .tools { display: none; }
+    .paper { margin: 0; box-shadow: none; width: auto; min-height: 0; padding: 0; }
+  }
+/* 한 쪽 맞춤 */ @media print { p, li { line-height: 1.62 !important; } h2 { margin-top: 8px !important; margin-bottom: 3px !important; } td, th { padding: 3px 7px !important; line-height: 1.45 !important; } textarea, .write, .box { min-height: 44px !important; height: 44px !important; } }
+</style>
+</head>
+<body>
+<div class="tools">
+  <a href="board-01.html">칠판 강의 화면</a>
+  <a id="keyLink" href="?key=1" hidden>교사용 정답 보기</a>
+  <button class="main" onclick="window.print()">인쇄하기</button>
+</div>
+<div class="paper">
+  <header>
+    <div>
+      <div class="k">생명과학 · Ⅱ-2 인체의 면역 반응 · 01 &nbsp;<span class="key-mark">[교사용 정답]</span></div>
+      <h1>개념정리 학습지 · 병원체와 방어 작용</h1>
+    </div>
+    <div class="who"><span>학번</span><span>이름</span></div>
+  </header>
+  <p class="guide">칠판 화면에 번호가 열리면 같은 번호 빈칸에 받아 적으세요. (빈칸 1~14)</p>
+
+  <h2>① 병원체</h2>
+  <ul>
+    <li><b class="blank" data-n="1">세균</b>: 세포로 되어 있고 스스로 분열해 늘어난다 (결핵 · 콜레라 · 파상풍)</li>
+    <li><b class="blank" data-n="2">바이러스</b>: 세포 구조가 없고 살아 있는 세포 안에서만 늘어난다, 세균보다 훨씬 작다 (감기 · 독감 · 홍역)</li>
+    <li>그 밖에: 원생생물(말라리아) · 균류(무좀) · 변형 프라이온(크로이츠펠트 · 야코프병)</li>
+  </ul>
+  <table>
+    <tr><th style="width:22%"></th><th>세균</th><th>바이러스</th></tr>
+    <tr><td>구조</td><td>세포(세포벽 · 세포막 등)</td><td>단백질 껍질 + 유전 물질</td></tr>
+    <tr><td>스스로 증식</td><td>할 수 있다</td><td>숙주 세포 안에서만</td></tr>
+    <tr><td>치료제</td><td><b class="blank" data-n="3">항생제</b></td><td><b class="blank" data-n="4">항바이러스제</b></td></tr>
+  </table>
+  <ul><li>감기는 주로 바이러스가 원인이라 항생제가 듣지 않는다. 필요 없이 먹은 항생제는 내성 세균이 늘어나는 원인이 될 수 있다.</li></ul>
+
+  <h2>② 선천적 면역</h2>
+  <ul>
+    <li>병원체 종류를 가리지 않고 빠르게 막는 <b class="blank" data-n="5">선천적 면역</b>(비특이적) ↔ 특정 항원만 골라 공격하는 <b class="blank" data-n="6">후천적 면역</b>(특이적)</li>
+    <li>1차 방어: 피부(각질층) · <b class="blank" data-n="7">점막</b>(점액), 눈물 · 침의 <b class="blank" data-n="8">라이소자임</b>(세균의 세포벽 분해), 위산</li>
+    <li>2차 방어 <b class="blank" data-n="9">염증 반응</b>: 상처로 병원체 침입 → 비만세포가 <b class="blank" data-n="10">히스타민</b> 분비 → 모세 혈관 확장 · 혈관벽 투과성 ↑ → 백혈구가 나와 병원체를 삼켜 분해(<b class="blank" data-n="11">식세포 작용</b>) · 붉어짐 · 열 · 부어오름 · 통증</li>
+  </ul>
+
+  <h2>③ 후천적 면역</h2>
+  <ul>
+    <li>림프구는 골수에서 만들어지고, T 림프구는 가슴샘에서, B 림프구는 골수에서 성숙한다.</li>
+    <li>대식세포가 항원 제시 → <b class="blank" data-n="12">보조 T 림프구</b> 활성화 → 세포독성 T 림프구가 감염된 세포를 직접 파괴 : <b class="blank" data-n="13">세포성 면역</b></li>
+    <li>보조 T 림프구의 도움 → B 림프구가 형질 세포 · 기억 세포로 분화 → 형질 세포가 만든 <b class="blank" data-n="14">항체</b>가 항원과 결합 : 체액성 면역</li>
+  </ul>
+
+  <h2>문제로 확인하기</h2>
+  <div class="q">
+    <p>1. 결핵처럼 세균이 일으키는 병의 치료에 쓰는 약은? <span class="ans">→ ㉠</span><br>
+      ㉠ 항생제 &nbsp; ㉡ 항바이러스제 &nbsp; ㉢ 히스타민</p>
+    <p>2. 바이러스에 감염된 세포를 직접 파괴하는 세포는? <span class="ans">→ ㉡</span><br>
+      ㉠ B 림프구 &nbsp; ㉡ 세포독성 T 림프구 &nbsp; ㉢ 형질 세포</p>
+  </div>
+  <h2>한 문장 정리</h2>
+  <p>감기에 걸렸을 때 항생제를 먹어도 소용없는 까닭을 오늘 배운 낱말 두 개 이상을 넣어 한 문장으로 쓰세요.</p>
+  <div class="write"></div>
+  <div class="foot"><span>칠판 강의 화면: board-01.html · 생명과학 Ⅱ-2 01</span><span>과학 수업 도구</span></div>
+</div>
+<script>
+  if (new URLSearchParams(location.search).get("key") === "1") {
+    document.body.classList.add("key");
+    var a = document.getElementById("keyLink"); a.textContent = "학생용으로 보기"; a.href = "?"; a.hidden = false;
+  }
+</script>
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개념정리 학습지 · 기관계의 통합적 작용 (생명과학 Ⅰ-2 02)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<style>
+  /* 개념정리 학습지 — 칠판 강의 화면(board-01.html)의 빈칸 번호와 1:1. 주소 끝 ?key=1 이면 교사용 정답이 보인다. */
+  @import url('https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;500;700;800;900&display=swap');
+  @page { size: A4; margin: 13mm 14mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #e9edf2; font-family: "Gothic A1", "Malgun Gothic", sans-serif; color: #161b28; }
+  .paper { width: 210mm; min-height: 297mm; margin: 18px auto; background: #fff; padding: 13mm 14mm; box-shadow: 0 4px 24px rgba(0,0,0,.12); }
+  .tools { width: 210mm; margin: 18px auto 0; display: flex; gap: 10px; justify-content: flex-end; font-size: 14px; }
+  .tools a, .tools button { font: inherit; font-weight: 800; padding: 8px 14px; border-radius: 10px; border: 2px solid #c9d1dd; background: #fff; color: #161b28; text-decoration: none; cursor: pointer; }
+  .tools button.main { background: #1462d8; border-color: #1462d8; color: #fff; }
+  header { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 3px solid #161b28; padding-bottom: 8px; margin-bottom: 12px; }
+  header .k { font-size: 11.5px; font-weight: 800; color: #5f6b80; }
+  header h1 { font-size: 22px; font-weight: 900; margin: 2px 0 0; letter-spacing: -.03em; }
+  header .who { display: flex; gap: 8px; font-size: 12px; font-weight: 800; }
+  header .who span { border: 1.5px solid #9aa4b5; border-radius: 6px; padding: 6px 10px; min-width: 92px; }
+  .key-mark { display: none; color: #d9302c; font-weight: 900; font-size: 12px; }
+  .key .key-mark { display: inline; }
+  .guide { font-size: 11.5px; color: #5f6b80; margin: 0 0 10px; }
+  h2 { font-size: 15.5px; font-weight: 900; margin: 11px 0 5px; padding: 4px 10px; background: #eef2f8; border-left: 5px solid #1462d8; border-radius: 4px; }
+  p, li { font-size: 13.5px; line-height: 1.88; margin: 0; }
+  ul { margin: 0; padding-left: 18px; }
+  .blank { position: relative; display: inline-block; min-width: 4.4em; padding: 0 1.1em 0 1.7em; margin: 0 2px; border-bottom: 1.6px solid #161b28; color: transparent; line-height: 1.5; text-align: center; font-weight: 800; }
+  .blank::before { content: attr(data-n); position: absolute; left: 0; top: 50%; transform: translateY(-50%); width: 15px; height: 15px; border-radius: 50%; background: #1462d8; color: #fff; font-size: 9.5px; font-weight: 900; line-height: 15px; text-align: center; }
+  .key .blank { color: #d9302c; }
+  table { border-collapse: collapse; width: 100%; font-size: 12.5px; margin: 4px 0 2px; }
+  td, th { border: 1px solid #c9d1dd; padding: 4px 8px; text-align: left; line-height: 1.6; }
+  th { background: #f4f6fa; font-weight: 800; }
+  .formula { font-weight: 800; background: #f8fafc; border: 1px dashed #c9d1dd; border-radius: 6px; padding: 2px 10px; display: inline-block; }
+  .q { margin-top: 6px; }
+  .q p { line-height: 1.7; }
+  .q .ans { display: none; color: #d9302c; font-weight: 900; }
+  .key .q .ans { display: inline; }
+  .write { border: 1.5px solid #9aa4b5; border-radius: 8px; height: 54px; margin-top: 4px; }
+  .foot { margin-top: 10px; font-size: 10.5px; color: #8a94a6; display: flex; justify-content: space-between; }
+  @media print {
+    body { background: #fff; }
+    .tools { display: none; }
+    .paper { margin: 0; box-shadow: none; width: auto; min-height: 0; padding: 0; }
+  }
+/* 한 쪽 맞춤 */ @media print { p, li { line-height: 1.62 !important; } h2 { margin-top: 8px !important; margin-bottom: 3px !important; } td, th { padding: 3px 7px !important; line-height: 1.45 !important; } textarea, .write, .box { min-height: 44px !important; height: 44px !important; } }
+</style>
+</head>
+<body>
+<div class="tools">
+  <a href="board-02.html">칠판 강의 화면</a>
+  <a id="keyLink" href="?key=1" hidden>교사용 정답 보기</a>
+  <button class="main" onclick="window.print()">인쇄하기</button>
+</div>
+<div class="paper">
+  <header>
+    <div>
+      <div class="k">생명과학 · Ⅰ-2 물질대사 · 02 &nbsp;<span class="key-mark">[교사용 정답]</span></div>
+      <h1>개념정리 학습지 · 기관계의 통합적 작용</h1>
+    </div>
+    <div class="who"><span>학번</span><span>이름</span></div>
+  </header>
+  <p class="guide">칠판 화면에 번호가 열리면 같은 번호 빈칸에 받아 적으세요. (빈칸 1~13)</p>
+
+  <h2>① 물질을 받아들이기</h2>
+  <table>
+    <tr><th>영양소</th><th>소화되어 바뀌는 작은 단위</th></tr>
+    <tr><td>녹말 (탄수화물)</td><td><b class="blank" data-n="1">포도당</b></td></tr>
+    <tr><td>단백질</td><td><b class="blank" data-n="2">아미노산</b></td></tr>
+    <tr><td>지방</td><td>지방산, 모노글리세리드</td></tr>
+  </table>
+  <ul>
+    <li>분해된 영양소는 주로 <b class="blank" data-n="3">소장</b> 안쪽 벽의 융털로 흡수된다.</li>
+    <li>호흡계: 폐 속 작은 공기주머니인 <b class="blank" data-n="4">폐포</b>에서 산소는 혈액으로, 이산화 탄소는 폐포로 확산한다.</li>
+  </ul>
+
+  <h2>② 운반하기</h2>
+  <ul>
+    <li>세포로 가져다주는 것: 영양소(포도당 등), <b class="blank" data-n="5">산소</b> · 세포에서 받아 오는 것: 이산화 탄소, 물, 질소 노폐물</li>
+    <li>혈액을 온몸으로 순환시키는 기관계 → <b class="blank" data-n="6">순환계</b> (심장, 혈관, 혈액)</li>
+    <li>소화계는 흡수까지만 한다. 흡수된 영양소를 세포까지 실어 가는 일은 <b class="blank" data-n="7">순환계</b>가 맡는다.</li>
+  </ul>
+
+  <h2>③ 내보내기</h2>
+  <ul>
+    <li>탄수화물·지방 → 이산화 탄소, 물 · 단백질 → 이산화 탄소, 물, <b class="blank" data-n="8">암모니아</b></li>
+    <li>독성이 강한 암모니아는 <b class="blank" data-n="9">간</b>에서 독성이 약한 <b class="blank" data-n="10">요소</b>로 바뀐다.</li>
+  </ul>
+  <table>
+    <tr><th>노폐물</th><th>나가는 기관계 · 기관</th><th>나가는 형태</th></tr>
+    <tr><td>이산화 탄소</td><td>호흡계 · 폐</td><td>날숨</td></tr>
+    <tr><td>물</td><td>호흡계 · 폐 / 배설계 · 콩팥</td><td>날숨 / 오줌 (일부는 땀)</td></tr>
+    <tr><td>요소</td><td>배설계 · <b class="blank" data-n="11">콩팥</b></td><td><b class="blank" data-n="12">오줌</b> (일부는 땀)</td></tr>
+  </table>
+
+  <h2>④ 함께 일하기</h2>
+  <ul>
+    <li>세포호흡에 필요한 물질 공급과 노폐물 제거는 소화계·호흡계·순환계·배설계의 <b class="blank" data-n="13">통합적</b> 작용으로 이루어진다.</li>
+    <li>운동할 때: 근육 세포의 ATP 사용 증가 → 세포호흡 증가 → 호흡이 빨라지고 심장 박동도 빨라진다.</li>
+  </ul>
+
+  <h2>문제로 확인하기</h2>
+  <div class="q">
+    <p>1. 폐포에서 혈액으로 이동하는 기체는? <span class="ans">→ ㉠ 산소</span> &nbsp; ㉠ 산소 &nbsp; ㉡ 이산화 탄소 &nbsp; ㉢ 암모니아</p>
+    <p>2. 소장에서 흡수한 포도당을 근육 세포까지 운반하는 기관계는? <span class="ans">→ ㉡ 순환계</span> &nbsp; ㉠ 소화계 &nbsp; ㉡ 순환계 &nbsp; ㉢ 배설계</p>
+  </div>
+  <h2>한 문장 정리</h2>
+  <p>운동할 때 숨과 맥박이 함께 빨라지는 까닭을, 오늘 배운 낱말 두 개 이상을 넣어 한 문장으로 쓰세요.</p>
+  <div class="write"></div>
+  <div class="foot"><span>칠판 강의 화면: board-02.html · 생명과학 Ⅰ-2 02 기관계의 통합적 작용</span><span>과학 수업 도구</span></div>
+</div>
+<script>
+  if (new URLSearchParams(location.search).get("key") === "1") {
+    document.body.classList.add("key");
+    var a = document.getElementById("keyLink"); a.textContent = "학생용으로 보기"; a.href = "?"; a.hidden = false;
+  }
+</script>
+</body>
+</html>

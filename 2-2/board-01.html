@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 병원체와 방어 작용 (생명과학 Ⅱ-2 01)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  table.tb { border-collapse: collapse; font-size: 28px; width: 100%; }
+  table.tb td, table.tb th { border: 2px solid var(--line); padding: 12px 18px; text-align: center; line-height: 1.4; }
+  table.tb th { background: var(--soft); }
+  .sumlist { list-style: none; padding: 0; margin: 0; }
+  .sumlist li { position: relative; padding: 18px 24px 18px 84px; margin-bottom: 16px; background: #fff; border-radius: 20px; font-size: 30px; }
+  .sumlist li::before { content: attr(data-k); position: absolute; left: 24px; top: 18px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; text-align: center; line-height: 44px; }
+  .q { font-size: 32px !important; font-weight: 800; margin-bottom: 14px !important; }
+  #i1-quiz .opt, #i1-check .opt { font-size: 27px; padding: 14px 22px; }
+  .pg .card h3 { font-size: 27px; white-space: nowrap; }
+  .pg .card p { font-size: 24px; line-height: 1.45; }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="i1-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="방패 하나와 그 둘레의 막대 모양 세균, 가시가 돋은 바이러스 모식도">
+      <path d="M800 70 L 960 130 L 960 270 C 960 370, 880 430, 800 460 C 720 430, 640 370, 640 270 L 640 130 Z" fill="#24304f" stroke="#63e6be" stroke-width="8"/>
+      <path d="M740 260 L 790 310 L 870 210" fill="none" stroke="#63e6be" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+      <g fill="#ffa94d" stroke="#ffd8a8" stroke-width="4"><rect x="330" y="160" width="150" height="60" rx="30"/><rect x="380" y="320" width="130" height="54" rx="27" transform="rotate(-20 445 347)"/></g>
+      <g stroke="#ff8787" stroke-width="5"><circle cx="1200" cy="200" r="46" fill="#c92a2a"/><line x1="1200" y1="140" x2="1200" y2="124"/><line x1="1200" y1="260" x2="1200" y2="276"/><line x1="1140" y1="200" x2="1124" y2="200"/><line x1="1260" y1="200" x2="1276" y2="200"/><line x1="1158" y1="158" x2="1146" y2="146"/><line x1="1242" y1="242" x2="1254" y2="254"/><line x1="1242" y1="158" x2="1254" y2="146"/><line x1="1158" y1="242" x2="1146" y2="254"/></g>
+      <g stroke="#ff8787" stroke-width="4"><circle cx="1110" cy="370" r="30" fill="#c92a2a"/><line x1="1110" y1="332" x2="1110" y2="322"/><line x1="1110" y1="408" x2="1110" y2="418"/><line x1="1072" y1="370" x2="1062" y2="370"/><line x1="1148" y1="370" x2="1158" y2="370"/></g>
+      <text x="1590" y="510" font-size="18" fill="#c9d4ee" text-anchor="end">⚠ 단순하게 그린 모식도(크기 비율 아님)</text>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">생명과학 · Ⅱ-2 인체의 면역 반응 · 01</p>
+    <h1>병원체와 방어 작용</h1>
+    <p class="sub" data-step="1">병원체는 무엇이고, 우리 몸은 몇 겹으로 막아 낼까</p>
+  </div>
+  <aside class="script">
+    <p>오늘부터 면역 단원입니다. 병원체의 종류와, 몸이 병원체를 막는 방법을 봅니다. 학습지 빈칸 번호가 화면 번호와 같으니, 번호가 열리면 그대로 받아 적게 합니다.</p>
+    <p data-at="1">부제의 질문을 기억하게 하고, 수업 끝에 다시 묻겠다고만 말합니다.</p>
+  </aside>
+</section>
+
+<!-- 2 도입 · 첫 추리 -->
+<section class="slide soft" id="i1-hook" data-title="첫 추리 — 감기에 항생제?" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>감기에 걸렸을 때 항생제를 먹으면 나을까?</h2>
+  <div class="cols w64">
+    <div class="card">
+      <p>감기에 걸린 친구가 “지난번에 먹다 남은 항생제가 있으니 그걸 먹으면 금방 낫겠지” 하고 말한다.</p>
+      <p class="mt">친구의 생각은 맞을까?</p>
+    </div>
+    <div class="card yel">
+      <h3>여러분의 추리는?</h3>
+      <div class="opts">
+        <div class="opt">㉠ 맞다. 항생제는 모든 병원체를 없앤다</div>
+        <div class="opt">㉡ 틀리다. 감기는 주로 바이러스가 원인이라 항생제가 듣지 않는다</div>
+        <div class="opt">㉢ 맞다. 감기는 세균이 원인이다</div>
+      </div>
+      <p class="small mt" data-step="1">하나를 고르고, 고른 까닭을 한 문장으로 말해 보세요. 답은 오늘 수업 앞부분에서 확인합니다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>첫 추리 질문입니다. 지난 시간 마지막 화면에서 던진 질문이에요.</p>
+    <p data-at="1">손을 들어 고르게 하고 두세 명에게 까닭을 묻습니다. 답은 주지 않고 넘어갑니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="i1-key" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 네 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(4,1fr)">
+    <div class="card"><b>병원체</b><span>병을 일으키는 세균 · 바이러스 등</span></div>
+    <div class="card"><b>선천적 면역</b><span>종류를 가리지 않고 빠르게 막는 방어</span></div>
+    <div class="card"><b>후천적 면역</b><span>특정 항원만 골라 공격하는 방어</span></div>
+    <div class="card"><b>림프구</b><span>T 림프구 · B 림프구</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~14번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 네 개를 읽어 주기만 하고 설명은 하지 않습니다. 수업 끝 정리에서 다시 나옵니다.</p>
+  </aside>
+</section>
+
+<!-- 4 병원체의 종류 -->
+<section class="slide" id="i1-path" data-title="병원체의 종류" data-part="① 병원체">
+  <p class="kicker">① 병원체 · 병을 일으키는 것들</p>
+  <h2>병원체는 생김새도, 사는 방식도 다르다</h2>
+  <div class="cols pg" style="grid-template-columns:repeat(5,1fr)">
+    <div class="card" data-step="1"><h3><b class="blank" data-n="1" data-step="1">세균</b></h3><p>세포로 되어 있고 스스로 분열해 늘어난다</p><p class="small mt">결핵 · 콜레라 · 파상풍</p></div>
+    <div class="card" data-step="2"><h3><b class="blank" data-n="2" data-step="2">바이러스</b></h3><p>세포 구조가 없고 살아 있는 세포 안에서만 늘어난다</p><p class="small mt">감기 · 독감 · 홍역</p></div>
+    <div class="card" data-step="3"><h3>원생생물</h3><p>핵이 있는 단세포 생물, 모기 등으로 옮기도 한다</p><p class="small mt">말라리아 · 수면병</p></div>
+    <div class="card" data-step="3"><h3>균류</h3><p>곰팡이 무리</p><p class="small mt">무좀 · 칸디다증</p></div>
+    <div class="card" data-step="3"><h3>변형 프라이온</h3><p>구조가 바뀐 단백질</p><p class="small mt">크로이츠펠트 · 야코프병</p></div>
+  </div>
+  <p class="center mt2" data-step="2">크기: 바이러스는 세균보다 훨씬 작아 일반 광학 현미경으로는 보이지 않는다</p>
+  <aside class="script">
+    <p>병을 일으키는 것을 통틀어 병원체라고 합니다.</p>
+    <p data-at="1">빈칸 1번, 세균. 세포로 되어 있어 스스로 물질대사를 하고 분열해 늘어나요.</p>
+    <p data-at="2">빈칸 2번, 바이러스. 단백질 껍질 안에 유전 물질만 있고 세포가 아니어서, 살아 있는 세포에 들어가야만 늘어납니다. 크기도 세균보다 훨씬 작아요.</p>
+    <p data-at="3">그 밖에 원생생물, 균류, 그리고 구조가 바뀐 단백질인 변형 프라이온도 병을 일으킵니다.</p>
+  </aside>
+</section>
+
+<!-- 5 치료법 · 첫 추리의 답 -->
+<section class="slide soft" id="i1-drug" data-title="세균과 바이러스의 치료" data-part="① 병원체">
+  <p class="kicker">① 병원체 · 첫 추리의 답</p>
+  <h2>항생제는 세균에만 듣는다</h2>
+  <table class="tb">
+    <tr><th style="width:24%"></th><th>세균</th><th>바이러스</th></tr>
+    <tr><th>구조</th><td>세포(세포벽 · 세포막 등)</td><td>단백질 껍질 + 유전 물질</td></tr>
+    <tr><th>스스로 증식</th><td>할 수 있다</td><td>숙주 세포 안에서만</td></tr>
+    <tr><th>치료제</th><td data-step="1"><b class="blank" data-n="3" data-step="1">항생제</b></td><td data-step="2"><b class="blank" data-n="4" data-step="2">항바이러스제</b></td></tr>
+  </table>
+  <div class="card yel mt2" data-step="3"><p style="margin:0">감기는 주로 <b>바이러스</b>가 원인 → 항생제는 효과가 없다. 첫 추리의 답은 <b>㉡</b>. 필요 없이 먹은 항생제는 항생제가 듣지 않는 세균(내성 세균)이 늘어나는 원인이 될 수 있다.</p></div>
+  <aside class="script">
+    <p>세균과 바이러스를 나란히 놓고 봅니다.</p>
+    <p data-at="1">빈칸 3번, 항생제. 세균의 세포벽 같은 세균만의 구조나 작용을 방해해 세균을 죽이거나 늘어나지 못하게 해요.</p>
+    <p data-at="2">빈칸 4번, 항바이러스제. 바이러스는 그런 구조가 없으니 항생제가 듣지 않고, 바이러스가 늘어나는 것을 막는 약을 따로 씁니다.</p>
+    <p data-at="3">그래서 첫 추리의 답은 ㉡입니다. 남은 항생제를 아무 때나 먹으면 내성 세균이 생기는 원인이 될 수 있다는 것까지 짚어 줍니다.</p>
+  </aside>
+</section>
+
+<!-- 6 방어 체계 전체 -->
+<section class="slide" id="i1-map" data-title="우리 몸의 방어 체계" data-part="② 선천적 면역">
+  <p class="kicker">② 방어 작용 · 한눈에 보기</p>
+  <h2>먼저 가리지 않고 막고, 그다음 골라서 공격</h2>
+  <svg viewBox="0 0 1400 330" width="1400" height="330" aria-label="병원체가 들어오면 먼저 피부와 점막이 막고, 뚫고 들어오면 식세포 작용과 염증 반응이 일어난다. 여기까지가 선천적 면역이다. 그래도 남으면 림프구가 특정 항원을 골라 공격하는 후천적 면역이 일어난다">
+    <defs><marker id="i1-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#161b28"/></marker></defs>
+    <g font-size="26" font-weight="900" text-anchor="middle">
+      <rect x="20" y="120" width="200" height="90" rx="18" fill="#ffe3e3" stroke="#f03e3e" stroke-width="4"/><text x="120" y="176" fill="#c92a2a">병원체 침입</text>
+      <rect x="300" y="120" width="250" height="90" rx="18" fill="#fff" stroke="#0ca678" stroke-width="4"/><text x="425" y="160" fill="#087f5b">1차: 피부 · 점막</text><text x="425" y="192" font-size="20" fill="#5f6b80">들어오지 못하게</text>
+      <rect x="630" y="120" width="300" height="90" rx="18" fill="#fff" stroke="#0ca678" stroke-width="4"/><text x="780" y="160" fill="#087f5b">2차: 식세포 · 염증</text><text x="780" y="192" font-size="20" fill="#5f6b80">들어온 것을 바로 처리</text>
+      <g data-step="2"><rect x="1010" y="120" width="370" height="90" rx="18" fill="#fff" stroke="#1c7ed6" stroke-width="4"/><text x="1195" y="160" fill="#1864ab">3차: 림프구</text><text x="1195" y="192" font-size="20" fill="#5f6b80">특정 항원만 골라 공격</text></g>
+    </g>
+    <g stroke="#161b28" stroke-width="5"><line x1="225" y1="165" x2="290" y2="165" marker-end="url(#i1-ar)"/><line x1="555" y1="165" x2="620" y2="165" marker-end="url(#i1-ar)"/><line x1="935" y1="165" x2="1000" y2="165" marker-end="url(#i1-ar)" data-step="2"/></g>
+    <g data-step="1"><path d="M300 240 L 300 260 L 930 260 L 930 240" fill="none" stroke="#0ca678" stroke-width="4"/><text x="615" y="296" font-size="24" font-weight="900" fill="#087f5b" text-anchor="middle">선천적(비특이적) 면역 · 빠르다</text></g>
+    <g data-step="2"><path d="M1010 240 L 1010 260 L 1380 260 L 1380 240" fill="none" stroke="#1c7ed6" stroke-width="4"/><text x="1195" y="296" font-size="24" font-weight="900" fill="#1864ab" text-anchor="middle">후천적(특이적) 면역</text></g>
+    <text x="1395" y="22" font-size="18" fill="#7b8598" text-anchor="end">⚠ 방어 순서만 단순하게 나타낸 흐름도</text>
+  </svg>
+  <p class="center"><span data-step="1">병원체의 종류를 가리지 않는 <b class="blank" data-n="5" data-step="1">선천적 면역</b></span><span data-step="2"> · 특정 항원만 골라 공격하는 <b class="blank" data-n="6" data-step="2">후천적 면역</b></span></p>
+  <aside class="script">
+    <p>몸의 방어는 여러 겹입니다. 먼저 피부와 점막이 막고, 뚫고 들어오면 식세포와 염증 반응이 처리해요.</p>
+    <p data-at="1">빈칸 5번, 선천적 면역. 태어날 때부터 가지고 있고, 병원체 종류를 가리지 않아 비특이적 면역이라고도 합니다. 빠르게 일어나요.</p>
+    <p data-at="2">빈칸 6번, 후천적 면역. 그래도 남은 병원체는 림프구가 특정 항원만 골라 공격합니다. 그래서 특이적 면역이라고 해요.</p>
+  </aside>
+</section>
+
+<!-- 7 피부와 점막 -->
+<section class="slide" id="i1-skin" data-title="피부와 점막" data-part="② 선천적 면역">
+  <p class="kicker">② 선천적 면역 · 1차 방어</p>
+  <h2>들어오는 길목부터 막는다</h2>
+  <div class="cols" style="grid-template-columns:repeat(3,1fr)">
+    <div class="card" data-step="1"><h3>피부</h3><p>죽은 세포가 겹겹이 쌓인 각질층이 병원체가 들어오는 것을 막는다</p></div>
+    <div class="card" data-step="2"><h3><b class="blank" data-n="7" data-step="2">점막</b></h3><p>호흡기 · 소화기 안쪽을 덮고, 끈끈한 점액이 병원체를 붙잡아 내보낸다</p></div>
+    <div class="card" data-step="3"><h3>분비물</h3><p>눈물 · 침의 <b class="blank" data-n="8" data-step="3">라이소자임</b>은 세균의 세포벽을 분해, 위의 강한 산(위산)은 병원체를 죽인다</p></div>
+  </div>
+  <aside class="script">
+    <p>1차 방어는 아예 들어오지 못하게 막는 것입니다.</p>
+    <p data-at="1">피부 바깥쪽의 각질층이 단단한 벽 역할을 해요. 그래서 상처가 나면 감염되기 쉽습니다.</p>
+    <p data-at="2">빈칸 7번, 점막. 코, 기관, 소화관 안쪽을 덮고, 점액으로 병원체를 붙잡아요. 기침이나 가래로 내보내기도 합니다.</p>
+    <p data-at="3">빈칸 8번, 라이소자임. 눈물과 침에 들어 있어 세균의 세포벽을 분해합니다. 위산도 먹은 음식 속 병원체를 죽여요.</p>
+  </aside>
+</section>
+
+<!-- 8 염증 반응 -->
+<section class="slide" id="i1-inflam" data-title="염증 반응과 식세포 작용" data-part="② 선천적 면역">
+  <p class="kicker">② 선천적 면역 · 2차 방어</p>
+  <h2>상처가 붉게 붓고 열이 나는 까닭</h2>
+  <svg viewBox="0 0 1400 300" width="1400" height="300" aria-label="상처로 병원체가 들어오면 비만세포가 히스타민을 분비하고, 모세 혈관이 넓어지며 혈관벽 투과성이 커져 백혈구가 상처 부위로 나와 식세포 작용으로 병원체를 삼켜 분해한다">
+    <defs><marker id="i1-ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#161b28"/></marker></defs>
+    <g font-size="24" font-weight="900" text-anchor="middle">
+      <rect x="20" y="60" width="290" height="110" rx="18" fill="#ffe3e3" stroke="#f03e3e" stroke-width="4"/><text x="165" y="108" fill="#c92a2a">① 상처로</text><text x="165" y="142" fill="#c92a2a">병원체 침입</text>
+      <g data-step="2"><rect x="370" y="60" width="300" height="110" rx="18" fill="#fff3bf" stroke="#f08c00" stroke-width="4"/><text x="520" y="108" fill="#e67700">② 비만세포가</text><text x="520" y="142" fill="#e67700">히스타민 분비</text></g>
+      <g data-step="2"><rect x="730" y="60" width="300" height="110" rx="18" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="4"/><text x="880" y="108" fill="#1864ab">③ 모세 혈관 확장</text><text x="880" y="142" fill="#1864ab">혈관벽 투과성 ↑</text></g>
+      <g data-step="3"><rect x="1090" y="60" width="290" height="110" rx="18" fill="#e6fcf5" stroke="#0ca678" stroke-width="4"/><text x="1235" y="108" fill="#087f5b">④ 백혈구가 나와</text><text x="1235" y="142" fill="#087f5b">병원체를 삼킴</text></g>
+    </g>
+    <g stroke="#161b28" stroke-width="5"><line x1="312" y1="115" x2="362" y2="115" marker-end="url(#i1-ar2)" data-step="2"/><line x1="672" y1="115" x2="722" y2="115" marker-end="url(#i1-ar2)" data-step="2"/><line x1="1032" y1="115" x2="1082" y2="115" marker-end="url(#i1-ar2)" data-step="3"/></g>
+    <text x="700" y="240" font-size="26" font-weight="800" fill="#c92a2a" text-anchor="middle" data-step="1">상처 부위가 붉어지고 · 열이 나고 · 부어오르고 · 아프다</text>
+    <text x="1395" y="294" font-size="18" fill="#7b8598" text-anchor="end">⚠ 과정만 단순하게 나타낸 흐름도</text>
+  </svg>
+  <p class="center"><span data-step="1">이 과정 = <b class="blank" data-n="9" data-step="1">염증 반응</b></span><span data-step="2"> · 혈관 확장 물질 <b class="blank" data-n="10" data-step="2">히스타민</b></span><span data-step="3"> · 병원체를 삼키는 <b class="blank" data-n="11" data-step="3">식세포 작용</b></span></p>
+  <aside class="script">
+    <p>넘어져 무릎이 까지면 그 자리가 붉게 붓고 뜨겁고 아프지요.</p>
+    <p data-at="1">빈칸 9번, 염증 반응. 상처로 들어온 병원체를 처리하는 과정에서 붉어짐, 열, 부어오름, 통증이 나타납니다.</p>
+    <p data-at="2">빈칸 10번, 히스타민. 손상된 부위의 비만세포가 히스타민을 내보내면 모세 혈관이 넓어지고 혈관벽 틈이 커져요. 피가 몰려 붉고 뜨거워지는 까닭입니다.</p>
+    <p data-at="3">빈칸 11번, 식세포 작용. 넓어진 혈관에서 대식세포 같은 백혈구가 빠져나와 병원체를 삼켜 분해합니다. 여기까지가 선천적 면역이에요.</p>
+  </aside>
+</section>
+
+<!-- 9 세포성 면역 -->
+<section class="slide" id="i1-cell" data-title="세포성 면역" data-part="③ 후천적 면역">
+  <p class="kicker">③ 후천적 면역 · 감염된 세포를 직접 없앤다</p>
+  <h2>T 림프구가 감염된 세포를 직접 공격</h2>
+  <svg viewBox="0 0 1400 320" width="1400" height="320" aria-label="대식세포가 병원체를 삼켜 항원을 제시하면 보조 T 림프구가 활성화되고, 보조 T 림프구가 세포독성 T 림프구의 활성화를 도와 세포독성 T 림프구가 병원체에 감염된 세포를 직접 파괴한다">
+    <defs><marker id="i1-ar3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#161b28"/></marker></defs>
+    <g font-size="24" font-weight="900" text-anchor="middle">
+      <rect x="20" y="80" width="280" height="110" rx="18" fill="#e6fcf5" stroke="#0ca678" stroke-width="4"/><text x="160" y="128" fill="#087f5b">대식세포</text><text x="160" y="162" font-size="20" fill="#5f6b80">항원을 제시</text>
+      <g data-step="1"><rect x="380" y="80" width="280" height="110" rx="18" fill="#f3f0ff" stroke="#7048e8" stroke-width="4"/><text x="520" y="128" fill="#5f3dc4">보조 T 림프구</text><text x="520" y="162" font-size="20" fill="#5f6b80">항원을 알아보고 활성화</text></g>
+      <g data-step="2"><rect x="740" y="80" width="280" height="110" rx="18" fill="#fff" stroke="#d9302c" stroke-width="4"/><text x="880" y="128" fill="#c92a2a">세포독성 T 림프구</text><text x="880" y="162" font-size="20" fill="#5f6b80">활성화</text></g>
+      <g data-step="2"><rect x="1100" y="80" width="280" height="110" rx="18" fill="#ffe3e3" stroke="#f03e3e" stroke-width="4"/><text x="1240" y="128" fill="#c92a2a">감염된 세포</text><text x="1240" y="162" font-size="20" fill="#c92a2a">직접 파괴</text></g>
+    </g>
+    <g stroke="#161b28" stroke-width="5"><line x1="302" y1="135" x2="372" y2="135" marker-end="url(#i1-ar3)" data-step="1"/><line x1="662" y1="135" x2="732" y2="135" marker-end="url(#i1-ar3)" data-step="2"/><line x1="1022" y1="135" x2="1092" y2="135" marker-end="url(#i1-ar3)" data-step="2"/></g>
+    <text x="700" y="260" font-size="24" font-weight="800" fill="#5f6b80" text-anchor="middle">림프구는 골수에서 만들어진다 · T 림프구는 가슴샘에서, B 림프구는 골수에서 성숙</text>
+    <text x="1395" y="314" font-size="18" fill="#7b8598" text-anchor="end">⚠ 과정만 단순하게 나타낸 흐름도</text>
+  </svg>
+  <p class="center"><span data-step="1">활성화를 돕는 <b class="blank" data-n="12" data-step="1">보조 T 림프구</b></span><span data-step="2"> · 감염된 세포를 직접 없애는 <b class="blank" data-n="13" data-step="2">세포성 면역</b></span></p>
+  <aside class="script">
+    <p>선천적 면역을 뚫은 병원체는 림프구가 맡습니다. 먼저 대식세포가 병원체를 삼킨 뒤 그 조각, 곧 항원을 세포 표면에 내보여요.</p>
+    <p data-at="1">빈칸 12번, 보조 T 림프구. 제시된 항원을 알아보고 활성화되어 다른 림프구를 돕습니다.</p>
+    <p data-at="2">빈칸 13번, 세포성 면역. 세포독성 T 림프구가 바이러스 등에 감염된 세포를 직접 찾아 파괴하는 방어예요. 항체 없이 세포가 직접 싸운다고 해서 세포성 면역입니다.</p>
+  </aside>
+</section>
+
+<!-- 10 체액성 면역 -->
+<section class="slide" id="i1-humoral" data-title="체액성 면역" data-part="③ 후천적 면역">
+  <p class="kicker">③ 후천적 면역 · 항체로 막는다</p>
+  <h2>B 림프구는 항체를 만드는 세포가 된다</h2>
+  <svg viewBox="0 0 1400 330" width="1400" height="330" aria-label="보조 T 림프구의 도움을 받은 B 림프구가 형질 세포와 기억 세포로 분화하고, 형질 세포가 항체를 만들어 항원과 결합해 병원체를 제거한다">
+    <defs><marker id="i1-ar4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#161b28"/></marker></defs>
+    <g font-size="24" font-weight="900" text-anchor="middle">
+      <rect x="20" y="110" width="260" height="100" rx="18" fill="#f3f0ff" stroke="#7048e8" stroke-width="4"/><text x="150" y="156" fill="#5f3dc4">보조 T 림프구</text><text x="150" y="188" font-size="20" fill="#5f6b80">도움</text>
+      <rect x="360" y="110" width="240" height="100" rx="18" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="4"/><text x="480" y="168" fill="#1864ab">B 림프구</text>
+      <g data-step="1"><rect x="700" y="30" width="260" height="100" rx="18" fill="#fff" stroke="#1c7ed6" stroke-width="4"/><text x="830" y="90" fill="#1864ab">형질 세포</text></g>
+      <g data-step="1"><rect x="700" y="200" width="260" height="100" rx="18" fill="#fff" stroke="#868e96" stroke-width="4"/><text x="830" y="246" fill="#495057">기억 세포</text><text x="830" y="278" font-size="20" fill="#5f6b80">다음 시간에!</text></g>
+      <g data-step="2"><rect x="1060" y="30" width="320" height="100" rx="18" fill="#fff3bf" stroke="#f08c00" stroke-width="4"/><text x="1220" y="76" fill="#e67700">항체 생성</text><text x="1220" y="108" font-size="20" fill="#5f6b80">항원과 결합 → 병원체 제거</text></g>
+    </g>
+    <g stroke="#161b28" stroke-width="5" fill="none"><line x1="282" y1="160" x2="352" y2="160" marker-end="url(#i1-ar4)"/><path d="M602 150 L 692 85" marker-end="url(#i1-ar4)" data-step="1"/><path d="M602 170 L 692 245" marker-end="url(#i1-ar4)" data-step="1"/><line x1="962" y1="80" x2="1052" y2="80" marker-end="url(#i1-ar4)" data-step="2"/></g>
+    <text x="1395" y="324" font-size="18" fill="#7b8598" text-anchor="end">⚠ 과정만 단순하게 나타낸 흐름도</text>
+  </svg>
+  <p class="center">B 림프구 → 형질 세포 → <span data-step="2"><b class="blank" data-n="14" data-step="2">항체</b>로 항원을 제거하는 체액성 면역</span></p>
+  <aside class="script">
+    <p>후천적 면역의 또 다른 길입니다. 보조 T 림프구의 도움을 받은 B 림프구가 활성화돼요.</p>
+    <p data-at="1">B 림프구는 형질 세포와 기억 세포로 나뉘어 자랍니다. 기억 세포는 다음 시간 백신에서 다시 나와요.</p>
+    <p data-at="2">빈칸 14번, 항체. 형질 세포가 항체를 만들어 혈액 같은 체액으로 내보내고, 항체가 항원과 결합해 병원체를 없앱니다. 체액 속 항체로 싸운다고 해서 체액성 면역이에요.</p>
+  </aside>
+</section>
+
+<!-- 11 비교 -->
+<section class="slide soft" id="i1-cmp" data-title="선천적 면역과 후천적 면역" data-part="③ 후천적 면역">
+  <p class="kicker">③ 후천적 면역 · 한 표로 비교</p>
+  <h2>선천적 면역과 후천적 면역</h2>
+  <table class="tb">
+    <tr><th style="width:22%"></th><th>선천적(비특이적) 면역</th><th>후천적(특이적) 면역</th></tr>
+    <tr><th>대상</th><td>병원체 종류를 가리지 않음</td><td data-step="1">특정 항원만</td></tr>
+    <tr><th>빠르기</th><td>빠르다</td><td data-step="1">처음에는 시간이 걸린다</td></tr>
+    <tr><th>예</th><td>피부 · 점막, 염증 반응, 식세포 작용</td><td data-step="2">세포성 면역(세포독성 T 림프구), 체액성 면역(항체)</td></tr>
+  </table>
+  <aside class="script">
+    <p>오늘 내용을 표 하나로 묶습니다. 선천적 면역은 누구든 가리지 않고 바로 막아요.</p>
+    <p data-at="1">후천적 면역은 특정 항원만 골라 공격하고, 처음 만난 항원에는 시간이 걸립니다.</p>
+    <p data-at="2">후천적 면역은 세포가 직접 싸우는 세포성 면역과 항체로 싸우는 체액성 면역으로 나뉩니다.</p>
+  </aside>
+</section>
+
+<!-- 12 확인 -->
+<section class="slide" id="i1-check" data-title="확인 — 후천적 면역" data-part="정리">
+  <p class="kicker">확인</p>
+  <h2>후천적 면역에 해당하는 것은?</h2>
+  <div class="card">
+    <div class="opts">
+      <div class="opt wrong" data-step="1">㉠ 눈물 속 라이소자임이 세균의 세포벽을 분해한다</div>
+      <div class="opt wrong" data-step="1">㉡ 상처 부위에서 염증 반응이 일어난다</div>
+      <div class="opt right" data-step="1">㉢ 형질 세포가 만든 항체가 특정 항원과 결합한다</div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>손가락으로 답을 들게 해요.</p>
+    <p data-at="1">㉢입니다. 특정 항원만 골라 결합하니 후천적 면역이에요. ㉠과 ㉡은 병원체 종류를 가리지 않는 선천적 면역입니다.</p>
+  </aside>
+</section>
+
+<!-- 13 정리 -->
+<section class="slide soft" id="i1-sum" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>병원체와 우리 몸의 방어</h2>
+  <ul class="sumlist">
+    <li data-k="1" data-step="1"><b>병원체</b>: 세균(항생제) · 바이러스(항바이러스제) · 원생생물 · 균류 · 변형 프라이온</li>
+    <li data-k="2" data-step="2"><b>선천적 면역</b>: 피부 · 점막(라이소자임) → 염증 반응(히스타민) · 식세포 작용</li>
+    <li data-k="3" data-step="3"><b>세포성 면역</b>: 보조 T 림프구 → 세포독성 T 림프구가 감염 세포 파괴</li>
+    <li data-k="4" data-step="4"><b>체액성 면역</b>: B 림프구 → 형질 세포 → 항체가 항원과 결합</li>
+  </ul>
+  <aside class="script">
+    <p>학습지를 덮고 한 줄씩 말로 먼저 떠올리게 한 다음 열어 줍니다.</p>
+    <p data-at="4">표지의 질문, 우리 몸은 몇 겹으로 막을까에 한 문장으로 답하게 하고 마칩니다.</p>
+  </aside>
+</section>
+
+<!-- 14 문제 -->
+<section class="slide" id="i1-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <h2>두 문제만 풀어 봅시다</h2>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. 결핵처럼 세균이 일으키는 병의 치료에 쓰는 약은?</p>
+      <div class="opts">
+        <div class="opt right" data-step="1">㉠ 항생제</div>
+        <div class="opt wrong" data-step="1">㉡ 항바이러스제</div>
+        <div class="opt wrong" data-step="1">㉢ 히스타민</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. 바이러스에 감염된 세포를 직접 파괴하는 세포는?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="2">㉠ B 림프구</div>
+        <div class="opt right" data-step="2">㉡ 세포독성 T 림프구</div>
+        <div class="opt wrong" data-step="2">㉢ 형질 세포</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">1번은 ㉠. 세균에는 항생제가 듣습니다.</p>
+    <p data-at="2">2번은 ㉡. 세포독성 T 림프구가 감염 세포를 직접 없애는 세포성 면역이에요. 형질 세포는 항체를 만듭니다.</p>
+  </aside>
+</section>
+
+<!-- 15 교실 활동·다음 시간 -->
+<section class="slide dark" id="i1-next" data-title="교실에서 해 보기 · 다음 시간" data-part="정리">
+  <p class="kicker">교실에서 해 보기</p>
+  <h2>우리 몸의 방어선을 성에 빗대어 보기</h2>
+  <div class="cols">
+    <div class="card"><h3>모둠 활동 · 생각해 볼 질문</h3><p>피부 · 점막, 식세포, 보조 T 림프구, 세포독성 T 림프구, 항체를 성의 성벽 · 경비병 · 지휘관 · 특수 부대 등에 빗대어 그려 보세요. 보조 T 림프구가 줄어들면 방어는 어떻게 될까요?</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">칠판모드 목록으로 →</a></p></div>
+    <div class="card"><h3>다음 시간 · 02 항원 항체 반응과 백신</h3><p>한 번 걸린 수두에 다시 잘 걸리지 않는 까닭은 무엇일까요?</p></div>
+  </div>
+  <aside class="script">
+    <p>남은 시간에는 모둠별로 방어선을 그려 발표하게 합니다.</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+<script src="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/video-links.js" defer></script>
+</body>
+</html>

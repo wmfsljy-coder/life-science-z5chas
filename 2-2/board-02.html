@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 항원 항체 반응과 백신 (생명과학 Ⅱ-2 02)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  table.tb { border-collapse: collapse; font-size: 28px; width: 100%; }
+  table.tb td, table.tb th { border: 2px solid var(--line); padding: 12px 18px; text-align: center; line-height: 1.4; }
+  table.tb th { background: var(--soft); }
+  .sumlist { list-style: none; padding: 0; margin: 0; }
+  .sumlist li { position: relative; padding: 18px 24px 18px 84px; margin-bottom: 16px; background: #fff; border-radius: 20px; font-size: 30px; }
+  .sumlist li::before { content: attr(data-k); position: absolute; left: 24px; top: 18px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; text-align: center; line-height: 44px; }
+  .q { font-size: 32px !important; font-weight: 800; margin-bottom: 14px !important; }
+  #i2-quiz .opt, #i2-check .opt { font-size: 27px; padding: 14px 22px; }
+  .vc .card h3 { font-size: 28px; }
+  .vc .card p { font-size: 24px; line-height: 1.45; }
+  .ag { color: #c92a2a; font-weight: 900; }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="i2-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="Y자 모양 항체 두 개와 그 끝에 맞물린 항원 모식도">
+      <g stroke="#74c0fc" stroke-width="16" stroke-linecap="round" fill="none">
+        <path d="M560 420 L 560 290 L 480 190"/><path d="M560 290 L 640 190"/>
+        <path d="M1040 420 L 1040 290 L 960 190"/><path d="M1040 290 L 1120 190"/>
+      </g>
+      <g fill="#ff8787" stroke="#ffc9c9" stroke-width="4">
+        <path d="M455 160 L 505 160 L 505 140 L 480 120 L 455 140 Z"/><path d="M615 160 L 665 160 L 665 140 L 640 120 L 615 140 Z"/>
+        <circle cx="960" cy="150" r="26"/><circle cx="1120" cy="150" r="26"/>
+      </g>
+      <text x="1590" y="510" font-size="18" fill="#c9d4ee" text-anchor="end">⚠ 단순하게 그린 모식도</text>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">생명과학 · Ⅱ-2 인체의 면역 반응 · 02</p>
+    <h1>항원 항체 반응과 백신</h1>
+    <p class="sub" data-step="1">한 번 만난 병원체를 몸은 어떻게 기억할까</p>
+  </div>
+  <aside class="script">
+    <p>지난 시간에 형질 세포가 항체를 만든다는 데까지 봤습니다. 오늘은 항체가 항원과 결합하는 방식, 혈액형, 그리고 백신을 봅니다. 학습지 빈칸 번호가 화면 번호와 같아요.</p>
+    <p data-at="1">부제의 질문을 기억하게 하고, 수업 끝에 다시 묻겠다고만 말합니다.</p>
+  </aside>
+</section>
+
+<!-- 2 도입 · 첫 추리 -->
+<section class="slide soft" id="i2-hook" data-title="첫 추리 — 수두에 다시 안 걸리는 까닭" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>수두를 한 번 앓으면 다시 잘 걸리지 않는 까닭은?</h2>
+  <div class="cols w64">
+    <div class="card">
+      <p>어릴 때 수두를 앓은 사람은 나중에 수두 환자와 함께 지내도 대부분 다시 수두에 걸리지 않는다.</p>
+      <p class="mt">몸에 무엇이 남아 있기 때문일까?</p>
+    </div>
+    <div class="card yel">
+      <h3>여러분의 추리는?</h3>
+      <div class="opts">
+        <div class="opt">㉠ 바이러스가 몸에 남아 계속 싸우고 있어서</div>
+        <div class="opt">㉡ 그 바이러스를 기억하는 세포가 남아 있어서</div>
+        <div class="opt">㉢ 피부가 두꺼워져 못 들어와서</div>
+      </div>
+      <p class="small mt" data-step="1">하나를 고르고, 고른 까닭을 한 문장으로 말해 보세요. 답은 오늘 수업 앞부분에서 확인합니다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>지난 시간 마지막 화면의 질문입니다. 지난 시간에 B 림프구가 두 가지 세포로 나뉜다고 했던 것을 떠올리게 합니다.</p>
+    <p data-at="1">손을 들어 고르게 하고 두세 명에게 까닭을 묻습니다. 답은 주지 않고 넘어갑니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="i2-key" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 네 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(4,1fr)">
+    <div class="card"><b>특이성</b><span>항체는 정해진 항원과만 결합</span></div>
+    <div class="card"><b>2차 면역 반응</b><span>두 번째에는 빠르고 많이</span></div>
+    <div class="card"><b>응집원 · 응집소</b><span>ABO식 혈액형을 정하는 것</span></div>
+    <div class="card"><b>백신</b><span>기억 세포를 미리 만들게 하는 것</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~14번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 네 개를 읽어 주기만 하고 설명은 하지 않습니다. 수업 끝 정리에서 다시 나옵니다.</p>
+  </aside>
+</section>
+
+<!-- 4 항원과 항체 -->
+<section class="slide" id="i2-spec" data-title="항원 항체 반응의 특이성" data-part="① 항원 항체 반응">
+  <p class="kicker">① 항원 항체 반응 · 자물쇠와 열쇠처럼</p>
+  <h2>항체는 꼭 맞는 항원과만 결합한다</h2>
+  <svg viewBox="0 0 1400 330" width="1400" height="330" aria-label="세모 모양 항원에 맞는 항체는 세모 항원과 결합하고, 동그라미 모양 항원과는 결합하지 않는다">
+    <g stroke="#1c7ed6" stroke-width="14" stroke-linecap="round" fill="none">
+      <path d="M380 300 L 380 200 L 310 120"/><path d="M380 200 L 450 120"/>
+      <path d="M1020 300 L 1020 200 L 950 120"/><path d="M1020 200 L 1090 120"/>
+    </g>
+    <g stroke="#1c7ed6" stroke-width="5" fill="none"><path d="M292 112 L 310 90 L 328 112"/><path d="M432 112 L 450 90 L 468 112"/><path d="M932 112 L 950 90 L 968 112"/><path d="M1072 112 L 1090 90 L 1108 112"/></g>
+    <g data-step="1" fill="#f03e3e"><path d="M292 108 L 328 108 L 310 70 Z"/><path d="M432 108 L 468 108 L 450 70 Z"/></g>
+    <g data-step="1" fill="#f08c00"><circle cx="880" cy="60" r="22"/><circle cx="1160" cy="60" r="22"/></g>
+    <g data-step="1" font-size="26" font-weight="900" text-anchor="middle"><text x="380" y="40" fill="#087f5b">결합한다 ✓</text><text x="1020" y="40" fill="#c92a2a">결합하지 않는다 ✗</text></g>
+    <g font-size="22" font-weight="800" fill="#1864ab"><text x="400" y="270">항체</text><text x="1040" y="270">같은 항체</text></g>
+    <text x="1395" y="324" font-size="18" fill="#7b8598" text-anchor="end">⚠ 모양으로 나타낸 모식도(실제 모양 아님)</text>
+  </svg>
+  <p class="center"><span data-step="1">면역 반응을 일으키는 <b class="blank" data-n="1" data-step="1">항원</b> · 이와 결합하는 <b class="blank" data-n="2" data-step="1">항체</b></span><span data-step="2"> · 정해진 짝끼리만 = <b class="blank" data-n="3" data-step="2">특이성</b></span></p>
+  <aside class="script">
+    <p>지난 시간에 형질 세포가 항체를 만든다고 했지요. 항체는 Y자 모양 단백질이고, 두 팔 끝에 항원과 결합하는 부위가 있어요.</p>
+    <p data-at="1">빈칸 1번 항원, 빈칸 2번 항체. 병원체 표면의 단백질처럼 면역 반응을 일으키는 물질이 항원입니다. 이 항체는 세모 항원과는 맞물리지만 동그라미 항원과는 결합하지 않아요.</p>
+    <p data-at="2">빈칸 3번, 특이성. 자물쇠와 열쇠처럼 한 항체는 정해진 항원과만 결합합니다. 그래서 수두 항체는 홍역 바이러스를 막지 못해요.</p>
+  </aside>
+</section>
+
+<!-- 5 1차·2차 면역 반응 -->
+<section class="slide" id="i2-graph" data-title="1차·2차 면역 반응" data-part="① 항원 항체 반응">
+  <p class="kicker">① 항원 항체 반응 · 그래프로 보기</p>
+  <h2>같은 항원이 두 번째 오면, 더 빠르고 많이</h2>
+  <svg viewBox="0 0 1400 360" width="1400" height="360" aria-label="같은 항원을 두 번 주입했을 때 혈액 속 항체 농도 그래프. 첫 주입 뒤에는 한참 뒤에야 항체가 조금 생기고, 두 번째 주입 뒤에는 짧은 시간 안에 항체가 훨씬 많이 생긴다">
+    <line x1="120" y1="310" x2="1320" y2="310" stroke="#161b28" stroke-width="3"/>
+    <line x1="120" y1="310" x2="120" y2="20" stroke="#161b28" stroke-width="3"/>
+    <text x="1320" y="346" font-size="22" font-weight="800" fill="#161b28" text-anchor="end">시간 →</text>
+    <text x="112" y="40" font-size="22" font-weight="800" fill="#161b28" text-anchor="end">항체</text><text x="112" y="66" font-size="22" font-weight="800" fill="#161b28" text-anchor="end">농도</text>
+    <g stroke="#adb5bd" stroke-width="3" stroke-dasharray="6 6"><line x1="200" y1="60" x2="200" y2="310"/><line x1="760" y1="60" x2="760" y2="310"/></g>
+    <g font-size="22" font-weight="800" fill="#495057" text-anchor="middle"><text x="200" y="54">항원 1번째</text><text x="760" y="54">같은 항원 2번째</text></g>
+    <path data-step="1" d="M120 305 L 360 305 C 420 305, 440 240, 500 240 C 560 240, 600 300, 700 302 L 760 302" fill="none" stroke="#1c7ed6" stroke-width="6"/>
+    <path data-step="2" d="M760 302 L 800 302 C 830 302, 850 80, 920 80 C 1000 80, 1080 150, 1320 190" fill="none" stroke="#f03e3e" stroke-width="6"/>
+    <g data-step="1" font-size="22" font-weight="800" fill="#1864ab"><text x="210" y="290">잠복기가 길다</text><text x="510" y="226">항체가 적다</text></g>
+    <g data-step="2" font-size="22" font-weight="800" fill="#c92a2a"><text x="940" y="70">빠르고 많다</text></g>
+    <text x="1395" y="22" font-size="18" fill="#7b8598" text-anchor="end">⚠ 변화의 모양만 나타낸 그래프(값 없음)</text>
+  </svg>
+  <p class="center"><span data-step="1">처음 만났을 때 <b class="blank" data-n="4" data-step="1">1차 면역 반응</b></span><span data-step="2"> · 다시 만났을 때 <b class="blank" data-n="5" data-step="2">2차 면역 반응</b></span></p>
+  <aside class="script">
+    <p>같은 항원을 시간 간격을 두고 두 번 넣었을 때 혈액 속 항체 농도입니다. 세로축 값은 없고 모양만 봅니다.</p>
+    <p data-at="1">빈칸 4번, 1차 면역 반응. 처음에는 그 항원에 맞는 림프구가 적어서 항체가 생길 때까지 오래 걸리고, 양도 적어요.</p>
+    <p data-at="2">빈칸 5번, 2차 면역 반응. 같은 항원이 다시 오면 훨씬 빨리, 훨씬 많은 항체가 생깁니다. 무엇이 달라졌기에 그럴까요? 다음 화면에서 봅니다.</p>
+  </aside>
+</section>
+
+<!-- 6 기억 세포 · 첫 추리의 답 -->
+<section class="slide soft" id="i2-memory" data-title="기억 세포" data-part="① 항원 항체 반응">
+  <p class="kicker">① 항원 항체 반응 · 첫 추리의 답</p>
+  <h2>처음 만들어 둔 기억 세포가 다시 일한다</h2>
+  <svg viewBox="0 0 1400 320" width="1400" height="320" aria-label="1차 면역 반응에서 B 림프구가 형질 세포와 기억 세포로 분화한다. 같은 항원이 다시 들어오면 기억 세포가 빠르게 형질 세포로 분화해 항체를 많이 만든다">
+    <defs><marker id="i2-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#161b28"/></marker></defs>
+    <g font-size="24" font-weight="900" text-anchor="middle">
+      <text x="300" y="34" fill="#1864ab">1차</text><text x="1060" y="34" fill="#c92a2a">2차 (같은 항원)</text>
+      <rect x="20" y="110" width="220" height="90" rx="18" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="4"/><text x="130" y="164" fill="#1864ab">B 림프구</text>
+      <rect x="330" y="50" width="240" height="90" rx="18" fill="#fff" stroke="#1c7ed6" stroke-width="4"/><text x="450" y="94" fill="#1864ab">형질 세포</text><text x="450" y="124" font-size="20" fill="#5f6b80">항체 생성</text>
+      <g data-step="1"><rect x="330" y="180" width="240" height="90" rx="18" fill="#fff3bf" stroke="#f08c00" stroke-width="4"/><text x="450" y="234" fill="#e67700">기억 세포</text></g>
+      <g data-step="2"><rect x="700" y="180" width="240" height="90" rx="18" fill="#fff3bf" stroke="#f08c00" stroke-width="4"/><text x="820" y="224" fill="#e67700">기억 세포</text><text x="820" y="254" font-size="20" fill="#5f6b80">오래 남아 있다</text>
+        <rect x="1060" y="110" width="320" height="90" rx="18" fill="#ffe3e3" stroke="#f03e3e" stroke-width="4"/><text x="1220" y="152" fill="#c92a2a">빠르게 형질 세포로</text><text x="1220" y="182" font-size="20" fill="#c92a2a">항체를 많이</text></g>
+    </g>
+    <g stroke="#161b28" stroke-width="5" fill="none"><path d="M242 145 L 322 100" marker-end="url(#i2-ar)"/><path d="M242 170 L 322 220" marker-end="url(#i2-ar)" data-step="1"/><line x1="572" y1="225" x2="692" y2="225" marker-end="url(#i2-ar)" data-step="2"/><path d="M942 215 L 1052 165" marker-end="url(#i2-ar)" data-step="2"/></g>
+    <text x="1395" y="314" font-size="18" fill="#7b8598" text-anchor="end">⚠ 과정만 단순하게 나타낸 흐름도</text>
+  </svg>
+  <p class="center"><span data-step="1">항원을 기억하는 <b class="blank" data-n="6" data-step="1">기억 세포</b></span><span data-step="3"> · 첫 추리의 답은 <b>㉡</b></span></p>
+  <aside class="script">
+    <p>1차 면역 반응에서 B 림프구가 형질 세포가 되어 항체를 만듭니다.</p>
+    <p data-at="1">빈칸 6번, 기억 세포. 이때 그 항원을 기억하는 기억 세포도 함께 만들어져요.</p>
+    <p data-at="2">기억 세포는 몸에 오래 남아 있다가, 같은 항원이 다시 들어오면 빠르게 형질 세포로 분화해 항체를 많이 만듭니다. 이것이 2차 면역 반응이에요.</p>
+    <p data-at="3">그래서 첫 추리의 답은 ㉡입니다. 수두 바이러스를 기억하는 세포가 남아 있어서, 증상이 나타나기 전에 빠르게 막아요.</p>
+  </aside>
+</section>
+
+<!-- 7 ABO식 혈액형 -->
+<section class="slide" id="i2-abo" data-title="ABO식 혈액형" data-part="② 혈액형">
+  <p class="kicker">② 혈액형 · 항원 항체 반응의 쓰임</p>
+  <h2>적혈구에는 응집원, 혈장에는 응집소</h2>
+  <table class="tb">
+    <tr><th style="width:24%">혈액형</th><th>A형</th><th>B형</th><th>AB형</th><th>O형</th></tr>
+    <tr><th>응집원 (적혈구 막)</th><td>A</td><td>B</td><td>A, B</td><td>없음</td></tr>
+    <tr data-step="2"><th>응집소 (혈장)</th><td>β</td><td>α</td><td>없음</td><td>α, β</td></tr>
+  </table>
+  <p class="center mt2"><span data-step="1">적혈구 막의 <b class="blank" data-n="7" data-step="1">응집원</b>(항원)</span><span data-step="2"> · 혈장의 <b class="blank" data-n="8" data-step="2">응집소</b>(항체)</span></p>
+  <p class="center" data-step="3">응집원 A + 응집소 α, 응집원 B + 응집소 β가 만나면 적혈구가 엉겨 붙는 <b class="blank" data-n="9" data-step="3">응집</b> 반응이 일어난다</p>
+  <aside class="script">
+    <p>항원 항체 반응의 특이성을 이용하는 예가 혈액형 판정입니다.</p>
+    <p data-at="1">빈칸 7번, 응집원. 적혈구 막에 있는 항원이에요. A형은 응집원 A, B형은 B, AB형은 둘 다, O형은 둘 다 없습니다.</p>
+    <p data-at="2">빈칸 8번, 응집소. 혈장에 있는 항체예요. 자기 응집원과 맞는 응집소는 갖고 있지 않아요. A형은 β, B형은 α를 가집니다.</p>
+    <p data-at="3">빈칸 9번, 응집. 응집원 A와 응집소 α가 만나면 적혈구가 엉겨 붙습니다. 그래서 수혈할 때 혈액형을 맞춰요.</p>
+  </aside>
+</section>
+
+<!-- 8 혈액형 판정 -->
+<section class="slide soft" id="i2-test" data-title="혈액형 판정" data-part="② 혈액형">
+  <p class="kicker">② 혈액형 · 혈청으로 판정하기</p>
+  <h2>항 A 혈청과 항 B 혈청에 떨어뜨려 본다</h2>
+  <table class="tb">
+    <tr><th style="width:18%">혈액</th><th>항 A 혈청 (응집소 α)</th><th>항 B 혈청 (응집소 β)</th><th style="width:24%">혈액형</th></tr>
+    <tr><th>㈎</th><td>응집 ○</td><td>응집 ×</td><td data-step="1">A형</td></tr>
+    <tr><th>㈏</th><td>응집 ×</td><td>응집 ○</td><td data-step="2"><b class="blank" data-n="10" data-step="2">B형</b></td></tr>
+    <tr><th>㈐</th><td>응집 ○</td><td>응집 ○</td><td data-step="3">AB형</td></tr>
+    <tr><th>㈑</th><td>응집 ×</td><td>응집 ×</td><td data-step="3"><b class="blank" data-n="11" data-step="3">O형</b></td></tr>
+  </table>
+  <p class="center mt2" data-step="1">항 A 혈청에 응집하면 응집원 A가 있고, 항 B 혈청에 응집하면 응집원 B가 있다</p>
+  <aside class="script">
+    <p>항 A 혈청에는 응집소 α가, 항 B 혈청에는 응집소 β가 들어 있습니다. 혈액을 한 방울씩 떨어뜨려 엉기는지 봅니다.</p>
+    <p data-at="1">㈎는 항 A 혈청에만 응집했으니 응집원 A만 있는 A형입니다.</p>
+    <p data-at="2">빈칸 10번, B형. 항 B 혈청에만 응집했으니 응집원 B만 있어요.</p>
+    <p data-at="3">㈐는 둘 다 응집해 AB형, 빈칸 11번, ㈑는 둘 다 응집하지 않으니 응집원이 없는 O형입니다.</p>
+  </aside>
+</section>
+
+<!-- 9 백신의 원리 -->
+<section class="slide" id="i2-vaccine" data-title="백신의 원리" data-part="③ 백신">
+  <p class="kicker">③ 백신 · 기억 세포를 미리 만든다</p>
+  <h2>병에 걸리기 전에 1차 면역 반응을 미리</h2>
+  <svg viewBox="0 0 1400 280" width="1400" height="280" aria-label="백신을 맞으면 1차 면역 반응이 일어나 기억 세포가 생기고, 나중에 진짜 병원체가 들어오면 기억 세포 덕분에 2차 면역 반응이 빠르게 일어나 병에 걸리지 않거나 가볍게 지나간다">
+    <defs><marker id="i2-ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#161b28"/></marker></defs>
+    <g font-size="24" font-weight="900" text-anchor="middle">
+      <rect x="20" y="70" width="250" height="100" rx="18" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="4"/><text x="145" y="114" fill="#1864ab">백신 접종</text><text x="145" y="146" font-size="20" fill="#5f6b80">약화 · 죽은 병원체 등</text>
+      <g data-step="1"><rect x="370" y="70" width="270" height="100" rx="18" fill="#fff" stroke="#1c7ed6" stroke-width="4"/><text x="505" y="114" fill="#1864ab">1차 면역 반응</text><text x="505" y="146" font-size="20" fill="#e67700">기억 세포 생김</text></g>
+      <g data-step="2"><rect x="740" y="70" width="270" height="100" rx="18" fill="#ffe3e3" stroke="#f03e3e" stroke-width="4"/><text x="875" y="114" fill="#c92a2a">진짜 병원체</text><text x="875" y="146" font-size="20" fill="#5f6b80">나중에 침입</text></g>
+      <g data-step="2"><rect x="1110" y="70" width="270" height="100" rx="18" fill="#e6fcf5" stroke="#0ca678" stroke-width="4"/><text x="1245" y="114" fill="#087f5b">2차 면역 반응</text><text x="1245" y="146" font-size="20" fill="#087f5b">빠르게 막는다</text></g>
+    </g>
+    <g stroke="#161b28" stroke-width="5"><line x1="272" y1="120" x2="362" y2="120" marker-end="url(#i2-ar2)" data-step="1"/><line x1="642" y1="120" x2="732" y2="120" marker-end="url(#i2-ar2)" data-step="2"/><line x1="1012" y1="120" x2="1102" y2="120" marker-end="url(#i2-ar2)" data-step="2"/></g>
+    <text x="1395" y="274" font-size="18" fill="#7b8598" text-anchor="end">⚠ 과정만 단순하게 나타낸 흐름도</text>
+  </svg>
+  <p class="center"><span data-step="1">병원체의 항원을 넣어 기억 세포를 만들게 하는 <b class="blank" data-n="12" data-step="1">백신</b></span><span data-step="3"> · 백신은 치료가 아니라 <b class="blank" data-n="13" data-step="3">예방</b></span></p>
+  <aside class="script">
+    <p>수두를 앓지 않고도 기억 세포를 가질 방법이 있을까요?</p>
+    <p data-at="1">빈칸 12번, 백신. 병을 일으키지 못하도록 약하게 하거나 죽인 병원체, 또는 병원체의 일부를 넣어 1차 면역 반응을 일으키고 기억 세포를 만들게 합니다.</p>
+    <p data-at="2">나중에 진짜 병원체가 들어오면 기억 세포 덕분에 2차 면역 반응이 빠르게 일어나 병에 걸리지 않거나 가볍게 지나가요.</p>
+    <p data-at="3">빈칸 13번, 예방. 백신은 기억 세포를 미리 만드는 것이라, 이미 걸린 병을 낫게 하는 약이 아닙니다.</p>
+  </aside>
+</section>
+
+<!-- 10 백신의 종류 -->
+<section class="slide" id="i2-kinds" data-title="백신의 종류" data-part="③ 백신">
+  <p class="kicker">③ 백신 · 무엇을 넣을까</p>
+  <h2>백신에 넣는 것은 여러 가지</h2>
+  <div class="cols vc" style="grid-template-columns:repeat(4,1fr)">
+    <div class="card" data-step="1"><h3>약화된 병원체</h3><p>살아 있지만 병을 일으키지 못하게 약하게 만든 병원체</p><p class="small mt">예: 수두 · 홍역 백신</p></div>
+    <div class="card" data-step="1"><h3>죽은 병원체</h3><p>열이나 약품으로 죽인 병원체</p><p class="small mt">예: 일부 독감 백신</p></div>
+    <div class="card" data-step="2"><h3>병원체의 일부</h3><p>병원체 표면의 단백질 같은 항원 부분만</p><p class="small mt">예: B형 간염 백신</p></div>
+    <div class="card" data-step="2"><h3>mRNA</h3><p>몸의 세포가 병원체의 단백질을 잠깐 만들게 하는 유전 정보</p><p class="small mt">예: 일부 코로나19 백신</p></div>
+  </div>
+  <p class="center mt2" data-step="3">어느 것이든 목표는 같다: 병에 걸리지 않고 <b>기억 세포</b>를 만드는 것</p>
+  <aside class="script">
+    <p>백신에 넣는 것에 따라 종류를 나눠 봅니다.</p>
+    <p data-at="1">살아 있지만 약하게 만든 병원체, 또는 죽인 병원체를 넣는 백신이 있어요.</p>
+    <p data-at="2">병원체 전체가 아니라 항원 역할을 하는 단백질만 넣기도 하고, 우리 몸의 세포가 그 단백질을 잠깐 만들게 하는 mRNA 백신도 있습니다.</p>
+    <p data-at="3">방법은 달라도 목표는 같아요. 병에 걸리지 않고 기억 세포를 만드는 것입니다. 종류별 자세한 특징은 모둠 조사로 이어 갑니다.</p>
+  </aside>
+</section>
+
+<!-- 11 집단 면역 -->
+<section class="slide soft" id="i2-herd" data-title="집단 면역" data-part="③ 백신">
+  <p class="kicker">③ 백신 · 함께 맞는 까닭</p>
+  <h2>많은 사람이 맞으면, 못 맞는 사람도 지켜진다</h2>
+  <svg viewBox="0 0 1400 300" width="1400" height="300" aria-label="왼쪽 집단은 백신 접종자가 적어 감염이 사람에서 사람으로 넓게 퍼지고, 오른쪽 집단은 대부분이 접종해 감염이 퍼지지 못하고 접종하지 못한 사람도 보호된다">
+    <g font-size="24" font-weight="900" text-anchor="middle"><text x="330" y="34" fill="#c92a2a">접종한 사람이 적을 때</text><text x="1050" y="34" fill="#087f5b">접종한 사람이 많을 때</text></g>
+    <g id="i2-dots">
+      <g fill="#ff8787"><circle cx="150" cy="90" r="22"/><circle cx="230" cy="90" r="22"/><circle cx="390" cy="90" r="22"/><circle cx="470" cy="90" r="22"/><circle cx="150" cy="170" r="22"/><circle cx="230" cy="170" r="22"/><circle cx="310" cy="170" r="22"/><circle cx="470" cy="170" r="22"/><circle cx="310" cy="250" r="22"/><circle cx="390" cy="250" r="22"/><circle cx="510" cy="250" r="22"/></g>
+      <g fill="#74c0fc"><circle cx="310" cy="90" r="22"/><circle cx="390" cy="170" r="22"/><circle cx="150" cy="250" r="22"/><circle cx="230" cy="250" r="22"/></g>
+    </g>
+    <g data-step="1">
+      <g fill="#74c0fc"><circle cx="870" cy="90" r="22"/><circle cx="950" cy="90" r="22"/><circle cx="1110" cy="90" r="22"/><circle cx="1190" cy="90" r="22"/><circle cx="870" cy="170" r="22"/><circle cx="1030" cy="170" r="22"/><circle cx="1110" cy="170" r="22"/><circle cx="1190" cy="170" r="22"/><circle cx="950" cy="250" r="22"/><circle cx="1030" cy="250" r="22"/><circle cx="1110" cy="250" r="22"/><circle cx="1190" cy="250" r="22"/></g>
+      <g fill="#ff8787"><circle cx="1030" cy="90" r="22"/></g>
+      <g fill="#dee2e6" stroke="#868e96" stroke-width="3"><circle cx="950" cy="170" r="22"/><circle cx="870" cy="250" r="22"/></g>
+    </g>
+    <g font-size="20" font-weight="800"><circle cx="600" cy="110" r="12" fill="#74c0fc"/><text x="620" y="117" fill="#161b28">접종</text><circle cx="600" cy="150" r="12" fill="#ff8787"/><text x="620" y="157" fill="#161b28">감염</text><circle cx="600" cy="190" r="12" fill="#dee2e6" stroke="#868e96" stroke-width="3"/><text x="620" y="197" fill="#161b28">접종 못 함</text><text x="620" y="220" font-size="18" fill="#5f6b80">(감염 안 됨)</text></g>
+    <text x="1395" y="294" font-size="18" fill="#7b8598" text-anchor="end">⚠ 생각을 돕는 모식도(실제 비율 아님)</text>
+  </svg>
+  <p class="center" data-step="2">감염이 퍼지지 못하는 <b class="blank" data-n="14" data-step="2">집단 면역</b> · 못 맞는 사람도 보호된다</p>
+  <aside class="script">
+    <p>왼쪽처럼 접종한 사람이 적으면 감염이 사람에서 사람으로 넓게 퍼집니다.</p>
+    <p data-at="1">오른쪽처럼 대부분이 접종하면 감염된 사람이 하나 있어도 옮길 사람이 없어 퍼지지 못해요. 회색은 접종하지 못한 사람인데도 감염되지 않았습니다.</p>
+    <p data-at="2">빈칸 14번, 집단 면역. 너무 어리거나 병 때문에 백신을 맞지 못하는 사람도 주변 사람들 덕분에 보호받아요. 백신이 나 한 사람만의 문제가 아닌 까닭입니다.</p>
+  </aside>
+</section>
+
+<!-- 12 확인 -->
+<section class="slide" id="i2-check" data-title="확인 — 백신" data-part="정리">
+  <p class="kicker">확인</p>
+  <h2>백신에 대한 설명으로 옳은 것은?</h2>
+  <div class="card">
+    <div class="opts">
+      <div class="opt wrong" data-step="1">㉠ 이미 걸린 감염병을 빠르게 치료하는 약이다</div>
+      <div class="opt right" data-step="1">㉡ 1차 면역 반응을 일으켜 기억 세포를 미리 만들게 한다</div>
+      <div class="opt wrong" data-step="1">㉢ 한 백신으로 모든 병원체를 막을 수 있다</div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>손가락으로 답을 들게 해요.</p>
+    <p data-at="1">㉡입니다. 백신은 예방이지 치료가 아니고, 항원 항체 반응의 특이성 때문에 한 백신은 정해진 병원체만 막아요.</p>
+  </aside>
+</section>
+
+<!-- 13 정리 -->
+<section class="slide soft" id="i2-sum" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>몸이 병원체를 기억하는 방법</h2>
+  <ul class="sumlist">
+    <li data-k="1" data-step="1"><b>특이성</b>: 항체는 정해진 항원과만 결합한다</li>
+    <li data-k="2" data-step="2"><b>2차 면역 반응</b>: 기억 세포가 빠르게 형질 세포로 → 항체가 빠르고 많이</li>
+    <li data-k="3" data-step="3"><b>ABO식 혈액형</b>: 응집원 A + 응집소 α, B + β → 응집 · 항 A · 항 B 혈청으로 판정</li>
+    <li data-k="4" data-step="4"><b>백신</b>: 기억 세포를 미리 만들게 하는 예방 · 집단 면역</li>
+  </ul>
+  <aside class="script">
+    <p>학습지를 덮고 한 줄씩 말로 먼저 떠올리게 한 다음 열어 줍니다.</p>
+    <p data-at="4">표지의 질문, 몸은 한 번 만난 병원체를 어떻게 기억할까에 한 문장으로 답하게 하고 마칩니다.</p>
+  </aside>
+</section>
+
+<!-- 14 문제 -->
+<section class="slide" id="i2-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <h2>두 문제만 풀어 봅시다</h2>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. 2차 면역 반응이 빠르게 일어나는 까닭은?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="1">㉠ 피부가 두꺼워졌기 때문</div>
+        <div class="opt right" data-step="1">㉡ 기억 세포가 남아 있기 때문</div>
+        <div class="opt wrong" data-step="1">㉢ 항원의 모양이 바뀌었기 때문</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. 항 A 혈청에만 응집한 혈액의 혈액형은?</p>
+      <div class="opts">
+        <div class="opt right" data-step="2">㉠ A형</div>
+        <div class="opt wrong" data-step="2">㉡ B형</div>
+        <div class="opt wrong" data-step="2">㉢ O형</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">1번은 ㉡. 1차 면역 반응 때 생긴 기억 세포가 빠르게 형질 세포로 분화합니다.</p>
+    <p data-at="2">2번은 ㉠. 항 A 혈청의 응집소 α와 응집했으니 응집원 A만 있는 A형이에요.</p>
+  </aside>
+</section>
+
+<!-- 15 교실 활동·다음 시간 -->
+<section class="slide dark" id="i2-next" data-title="교실에서 해 보기 · 다음 시간" data-part="정리">
+  <p class="kicker">교실에서 해 보기</p>
+  <h2>백신 한 가지를 골라 조사하고 알리기</h2>
+  <div class="cols">
+    <div class="card"><h3>모둠 활동 · 생각해 볼 질문</h3><p>모둠마다 백신 한 가지를 골라 무엇을 넣었는지, 어떤 병을 막는지 조사해 친구들에게 알리는 카드를 만들어 보세요. 왜 독감 백신은 해마다 새로 맞을까요?</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">칠판모드 목록으로 →</a></p></div>
+    <div class="card"><h3>다음 시간 · Ⅲ-1 01 염색체와 유전자</h3><p>내 몸의 세포 하나하나에 들어 있는 유전 정보는 어디에 어떻게 담겨 있을까요?</p></div>
+  </div>
+  <aside class="script">
+    <p>남은 시간에는 모둠별로 백신 카드를 만들어 발표하게 합니다. 서로 다른 의견을 존중하며 근거로 이야기하도록 안내해요.</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+<script src="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/video-links.js" defer></script>
+</body>
+</html>

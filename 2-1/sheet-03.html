@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개념정리 학습지 · 항상성 유지 (생명과학 Ⅱ-1 03)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<style>
+  /* 개념정리 학습지 — 칠판 강의 화면(board-01.html)의 빈칸 번호와 1:1. 주소 끝 ?key=1 이면 교사용 정답이 보인다. */
+  @import url('https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;500;700;800;900&display=swap');
+  @page { size: A4; margin: 13mm 14mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #e9edf2; font-family: "Gothic A1", "Malgun Gothic", sans-serif; color: #161b28; }
+  .paper { width: 210mm; min-height: 297mm; margin: 18px auto; background: #fff; padding: 13mm 14mm; box-shadow: 0 4px 24px rgba(0,0,0,.12); }
+  .tools { width: 210mm; margin: 18px auto 0; display: flex; gap: 10px; justify-content: flex-end; font-size: 14px; }
+  .tools a, .tools button { font: inherit; font-weight: 800; padding: 8px 14px; border-radius: 10px; border: 2px solid #c9d1dd; background: #fff; color: #161b28; text-decoration: none; cursor: pointer; }
+  .tools button.main { background: #1462d8; border-color: #1462d8; color: #fff; }
+  header { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 3px solid #161b28; padding-bottom: 8px; margin-bottom: 12px; }
+  header .k { font-size: 11.5px; font-weight: 800; color: #5f6b80; }
+  header h1 { font-size: 22px; font-weight: 900; margin: 2px 0 0; letter-spacing: -.03em; }
+  header .who { display: flex; gap: 8px; font-size: 12px; font-weight: 800; }
+  header .who span { border: 1.5px solid #9aa4b5; border-radius: 6px; padding: 6px 10px; min-width: 92px; }
+  .key-mark { display: none; color: #d9302c; font-weight: 900; font-size: 12px; }
+  .key .key-mark { display: inline; }
+  .guide { font-size: 11.5px; color: #5f6b80; margin: 0 0 10px; }
+  h2 { font-size: 15.5px; font-weight: 900; margin: 11px 0 5px; padding: 4px 10px; background: #eef2f8; border-left: 5px solid #1462d8; border-radius: 4px; }
+  p, li { font-size: 13.5px; line-height: 1.88; margin: 0; }
+  ul { margin: 0; padding-left: 18px; }
+  .blank { position: relative; display: inline-block; min-width: 4.4em; padding: 0 1.1em 0 1.7em; margin: 0 2px; border-bottom: 1.6px solid #161b28; color: transparent; line-height: 1.5; text-align: center; font-weight: 800; }
+  .blank::before { content: attr(data-n); position: absolute; left: 0; top: 50%; transform: translateY(-50%); width: 15px; height: 15px; border-radius: 50%; background: #1462d8; color: #fff; font-size: 9.5px; font-weight: 900; line-height: 15px; text-align: center; }
+  .key .blank { color: #d9302c; }
+  table { border-collapse: collapse; width: 100%; font-size: 12.5px; margin: 4px 0 2px; }
+  td, th { border: 1px solid #c9d1dd; padding: 4px 8px; text-align: left; line-height: 1.6; }
+  th { background: #f4f6fa; font-weight: 800; }
+  .formula { font-weight: 800; background: #f8fafc; border: 1px dashed #c9d1dd; border-radius: 6px; padding: 2px 10px; display: inline-block; }
+  .q { margin-top: 6px; }
+  .q p { line-height: 1.7; }
+  .q .ans { display: none; color: #d9302c; font-weight: 900; }
+  .key .q .ans { display: inline; }
+  .write { border: 1.5px solid #9aa4b5; border-radius: 8px; height: 54px; margin-top: 4px; }
+  .foot { margin-top: 10px; font-size: 10.5px; color: #8a94a6; display: flex; justify-content: space-between; }
+  @media print {
+    body { background: #fff; }
+    .tools { display: none; }
+    .paper { margin: 0; box-shadow: none; width: auto; min-height: 0; padding: 0; }
+  }
+/* 한 쪽 맞춤 */ @media print { p, li { line-height: 1.62 !important; } h2 { margin-top: 8px !important; margin-bottom: 3px !important; } td, th { padding: 3px 7px !important; line-height: 1.45 !important; } textarea, .write, .box { min-height: 44px !important; height: 44px !important; } }
+</style>
+</head>
+<body>
+<div class="tools">
+  <a href="board-03.html">칠판 강의 화면</a>
+  <a id="keyLink" href="?key=1" hidden>교사용 정답 보기</a>
+  <button class="main" onclick="window.print()">인쇄하기</button>
+</div>
+<div class="paper">
+  <header>
+    <div>
+      <div class="k">생명과학 · Ⅱ-1 자극에 대한 반응과 항상성 · 03 &nbsp;<span class="key-mark">[교사용 정답]</span></div>
+      <h1>개념정리 학습지 · 항상성 유지</h1>
+    </div>
+    <div class="who"><span>학번</span><span>이름</span></div>
+  </header>
+  <p class="guide">칠판 화면에 번호가 열리면 같은 번호 빈칸에 받아 적으세요. (빈칸 1~14)</p>
+
+  <h2>① 호르몬</h2>
+  <ul>
+    <li>호르몬은 <b class="blank" data-n="1">내분비샘</b>에서 <b class="blank" data-n="2">혈액</b>으로 분비되어 온몸을 돌지만, 수용체가 있는 <b class="blank" data-n="3">표적 세포</b>만 반응한다.</li>
+  </ul>
+  <table>
+    <tr><th style="width:22%"></th><th>호르몬</th><th>신경</th></tr>
+    <tr><td>전달 경로</td><td>혈액을 따라 온몸</td><td>뉴런을 따라 정해진 곳</td></tr>
+    <tr><td>빠르기 · 효과</td><td>느리지만 오래</td><td>빠르지만 짧게</td></tr>
+    <tr><td>작용 범위</td><td>넓다</td><td>좁다</td></tr>
+  </table>
+  <ul>
+    <li><b class="blank" data-n="4">뇌하수체</b>: TSH 등으로 다른 내분비샘 조절, 후엽에서 ADH · 갑상샘: 티록신 · 이자: 인슐린 · 글루카곤 · 부신: 에피네프린</li>
+  </ul>
+
+  <h2>② 음성 피드백</h2>
+  <ul>
+    <li>시상 하부(TRH) → 뇌하수체(TSH) → 갑상샘 → <b class="blank" data-n="5">티록신</b> 분비</li>
+    <li>티록신이 많아지면 시상 하부 · 뇌하수체를 억제 → TRH · TSH ↓ → 티록신 ↓ : 결과가 원인을 억제하는 <b class="blank" data-n="6">음성 피드백</b></li>
+  </ul>
+
+  <h2>③ 혈당 조절</h2>
+  <table>
+    <tr><th style="width:22%">혈당</th><th>분비 (<b class="blank" data-n="7">이자</b>)</th><th>작용</th></tr>
+    <tr><td>높을 때(식사 뒤)</td><td><b class="blank" data-n="8">인슐린</b></td><td>간에서 포도당 → 글리코젠 저장, 세포의 포도당 흡수 ↑ → 혈당 ↓</td></tr>
+    <tr><td>낮을 때(공복)</td><td><b class="blank" data-n="9">글루카곤</b></td><td>간에 저장된 <b class="blank" data-n="10">글리코젠</b> → 포도당 분해 → 혈당 ↑</td></tr>
+  </table>
+  <ul><li>두 호르몬은 서로 반대로 작용한다(길항 작용). 식사 뒤 인슐린은 혈당을 뒤따라 늘었다가 혈당이 돌아오면 줄어든다.</li></ul>
+
+  <h2>④ 체온과 물의 양 조절</h2>
+  <ul>
+    <li>체온 조절 중추: 간뇌의 <b class="blank" data-n="11">시상 하부</b></li>
+    <li>추울 때: 피부 혈관 <b class="blank" data-n="12">수축</b> → 열 방출 ↓, 근육 떨림 · 물질대사 촉진 → 열 발생 ↑ / 더울 때: 피부 혈관 확장 · 땀 분비 ↑</li>
+    <li>혈장 삼투압 ↑ → 뇌하수체 후엽에서 <b class="blank" data-n="13">항이뇨 호르몬</b> ↑ → 콩팥에서 물 <b class="blank" data-n="14">재흡수</b> ↑ → 오줌량 ↓ → 삼투압 정상</li>
+  </ul>
+
+  <h2>문제로 확인하기</h2>
+  <div class="q">
+    <p>1. 밥을 먹은 직후 분비가 늘어나는 호르몬은? <span class="ans">→ ㉠</span><br>
+      ㉠ 인슐린 &nbsp; ㉡ 글루카곤 &nbsp; ㉢ 항이뇨 호르몬</p>
+    <p>2. 물을 한꺼번에 많이 마시면? <span class="ans">→ ㉠</span><br>
+      ㉠ 항이뇨 호르몬이 줄어 오줌량이 늘어난다 &nbsp; ㉡ 항이뇨 호르몬이 늘어 오줌량이 줄어든다 &nbsp; ㉢ 아무 조절도 일어나지 않는다</p>
+  </div>
+  <h2>한 문장 정리</h2>
+  <p>추운 날 몸이 떨리는 까닭을 오늘 배운 낱말 두 개 이상을 넣어 한 문장으로 쓰세요.</p>
+  <div class="write"></div>
+  <div class="foot"><span>칠판 강의 화면: board-03.html · 생명과학 Ⅱ-1 03</span><span>과학 수업 도구</span></div>
+</div>
+<script>
+  if (new URLSearchParams(location.search).get("key") === "1") {
+    document.body.classList.add("key");
+    var a = document.getElementById("keyLink"); a.textContent = "학생용으로 보기"; a.href = "?"; a.hidden = false;
+  }
+</script>
+</body>
+</html>

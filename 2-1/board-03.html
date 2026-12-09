@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 항상성 유지 (생명과학 Ⅱ-1 03)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  table.tb { border-collapse: collapse; font-size: 28px; width: 100%; }
+  table.tb td, table.tb th { border: 2px solid var(--line); padding: 12px 18px; text-align: center; line-height: 1.4; }
+  table.tb th { background: var(--soft); }
+  .sumlist { list-style: none; padding: 0; margin: 0; }
+  .sumlist li { position: relative; padding: 18px 24px 18px 84px; margin-bottom: 16px; background: #fff; border-radius: 20px; font-size: 30px; }
+  .sumlist li::before { content: attr(data-k); position: absolute; left: 24px; top: 18px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; text-align: center; line-height: 44px; }
+  .q { font-size: 32px !important; font-weight: 800; margin-bottom: 14px !important; }
+  #n3-quiz .opt, #n3-check .opt { font-size: 27px; padding: 14px 22px; }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="n3-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="체온계와 혈액 방울, 그리고 결과가 원인을 되돌려 조절하는 고리 화살표">
+      <defs><marker id="n3-cv" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#63e6be"/></marker></defs>
+      <rect x="430" y="80" width="56" height="300" rx="28" fill="#24304f" stroke="#dbe7ff" stroke-width="4"/>
+      <circle cx="458" cy="400" r="50" fill="#ff6b6b" stroke="#dbe7ff" stroke-width="4"/>
+      <rect x="446" y="200" width="24" height="200" fill="#ff6b6b"/>
+      <path d="M1100 120 C 1160 200, 1190 260, 1190 310 A 90 90 0 1 1 1010 310 C 1010 260, 1040 200, 1100 120 Z" fill="#c92a2a" stroke="#ffc9c9" stroke-width="4"/>
+      <path d="M620 300 A 160 120 0 1 1 900 300" fill="none" stroke="#63e6be" stroke-width="8" marker-end="url(#n3-cv)"/>
+      <path d="M900 330 A 160 120 0 0 1 620 330" fill="none" stroke="#63e6be" stroke-width="8" stroke-dasharray="14 10" marker-end="url(#n3-cv)"/>
+      <text x="1590" y="510" font-size="18" fill="#c9d4ee" text-anchor="end">⚠ 단순하게 그린 모식도</text>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">생명과학 · Ⅱ-1 자극에 대한 반응과 항상성 · 03</p>
+    <h1>항상성 유지</h1>
+    <p class="sub" data-step="1">밖이 바뀌어도 몸 안은 그대로 — 호르몬과 신경은 어떻게 몸 안을 지킬까</p>
+  </div>
+  <aside class="script">
+    <p>오늘은 체온, 혈당, 몸속 물의 양처럼 몸 안의 상태를 일정하게 지키는 항상성을 봅니다. 학습지 빈칸 번호가 화면 번호와 같으니, 번호가 열리면 그대로 받아 적게 합니다.</p>
+    <p data-at="1">부제의 질문을 기억하게 하고, 수업 끝에 다시 묻겠다고만 말합니다.</p>
+  </aside>
+</section>
+
+<!-- 2 도입 · 첫 추리 -->
+<section class="slide soft" id="n3-hook" data-title="첫 추리 — 추울 때 떨리는 까닭" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>추운 날 몸이 저절로 떨리는 까닭은?</h2>
+  <div class="cols w64">
+    <div class="card">
+      <p>한겨울 아침, 얇은 옷차림으로 밖에 나갔더니 이가 딱딱 부딪히고 몸이 덜덜 떨린다.</p>
+      <p class="mt">떨려고 마음먹은 것도 아닌데 왜 떨릴까?</p>
+    </div>
+    <div class="card yel">
+      <h3>여러분의 추리는?</h3>
+      <div class="opts">
+        <div class="opt">㉠ 근육이 추위에 얼어 굳어 가는 것이다</div>
+        <div class="opt">㉡ 근육을 떨게 해 열을 만들어 체온을 지키려는 것이다</div>
+        <div class="opt">㉢ 차가운 피부에 몸이 놀라 생기는 반응일 뿐이다</div>
+      </div>
+      <p class="small mt" data-step="1">하나를 고르고, 고른 까닭을 한 문장으로 말해 보세요. 답은 오늘 수업 뒤쪽에서 확인합니다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>첫 추리 질문입니다. 지난 시간에 간뇌가 체온을 조절한다고 했던 것을 떠올리게 합니다.</p>
+    <p data-at="1">손을 들어 고르게 하고 두세 명에게 까닭을 묻습니다. 답은 주지 않고 다음 장면으로 넘어갑니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="n3-key" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 네 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(4,1fr)">
+    <div class="card"><b>호르몬</b><span>혈액을 타고 가서 표적 세포에 작용하는 물질</span></div>
+    <div class="card"><b>음성 피드백</b><span>결과가 원인을 억제해 알맞게 되돌리는 조절</span></div>
+    <div class="card"><b>인슐린 · 글루카곤</b><span>혈당을 내리고 올리는 두 호르몬</span></div>
+    <div class="card"><b>체온 조절</b><span>열 발생과 열 방출을 맞추는 조절</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~14번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 네 개를 읽어 주기만 하고 설명은 하지 않습니다. 수업 끝 정리에서 다시 나옵니다.</p>
+  </aside>
+</section>
+
+<!-- 4 호르몬 -->
+<section class="slide" id="n3-hormone" data-title="호르몬은 혈액을 타고" data-part="① 호르몬">
+  <p class="kicker">① 호르몬 · 온몸에 보내지만, 받는 세포는 정해져 있다</p>
+  <h2>혈액을 타고 온몸으로, 수용체가 있는 세포만 반응</h2>
+  <svg viewBox="0 0 1400 360" width="1400" height="360" aria-label="내분비샘이 호르몬을 혈관으로 내보내고, 혈액을 따라 여러 세포에 닿지만 호르몬과 맞는 수용체가 있는 표적 세포만 반응한다">
+    <ellipse cx="170" cy="180" rx="110" ry="80" fill="#fff3bf" stroke="#f08c00" stroke-width="4"/>
+    <text x="170" y="190" font-size="26" font-weight="900" fill="#e67700" text-anchor="middle">내분비샘</text>
+    <path d="M280 180 L 1340 180" stroke="#ffc9c9" stroke-width="56" stroke-linecap="round"/>
+    <text x="760" y="140" font-size="24" font-weight="900" fill="#c92a2a" text-anchor="middle">혈관</text>
+    <g data-step="1" fill="#e8590c"><circle cx="340" cy="172" r="8"/><circle cx="460" cy="188" r="8"/><circle cx="600" cy="174" r="8"/><circle cx="760" cy="190" r="8"/><circle cx="900" cy="172" r="8"/><circle cx="1060" cy="186" r="8"/><circle cx="1220" cy="176" r="8"/></g>
+    <g>
+      <rect x="420" y="250" width="160" height="80" rx="16" fill="#f1f3f5" stroke="#adb5bd" stroke-width="3"/><text x="500" y="298" font-size="22" font-weight="800" fill="#868e96" text-anchor="middle">반응 없음</text>
+      <rect x="1020" y="250" width="160" height="80" rx="16" fill="#f1f3f5" stroke="#adb5bd" stroke-width="3"/><text x="1100" y="298" font-size="22" font-weight="800" fill="#868e96" text-anchor="middle">반응 없음</text>
+      <rect x="720" y="250" width="160" height="80" rx="16" fill="#e6fcf5" stroke="#0ca678" stroke-width="4"/>
+      <path d="M780 250 q 0 -16 10 -16 q 10 0 10 16" fill="none" stroke="#0ca678" stroke-width="4"/>
+      <g data-step="2"><circle cx="790" cy="238" r="8" fill="#e8590c"/><text x="800" y="300" font-size="22" font-weight="900" fill="#087f5b" text-anchor="middle">반응!</text></g>
+      <text x="800" y="352" font-size="20" font-weight="800" fill="#087f5b" text-anchor="middle">수용체 있음</text>
+    </g>
+    <text x="1395" y="22" font-size="18" fill="#7b8598" text-anchor="end">⚠ 세포와 분자 크기를 단순하게 그린 모식도</text>
+  </svg>
+  <p class="center"><b class="blank" data-n="1" data-step="1">내분비샘</b>에서 <b class="blank" data-n="2" data-step="1">혈액</b>으로 분비 → 온몸을 돌지만 <span data-step="2">수용체가 있는 <b class="blank" data-n="3" data-step="2">표적 세포</b>만 반응</span></p>
+  <aside class="script">
+    <p>호르몬을 만드는 곳부터 봅니다. 땀샘처럼 관으로 내보내지 않고 혈관으로 바로 내보내는 곳이에요.</p>
+    <p data-at="1">빈칸 1번 내분비샘, 빈칸 2번 혈액. 호르몬은 혈액을 타고 온몸의 세포에 닿습니다.</p>
+    <p data-at="2">빈칸 3번, 표적 세포. 그 호르몬과 맞는 수용체가 있는 세포만 반응해요. 온몸에 보내지만 받는 세포는 정해져 있습니다.</p>
+  </aside>
+</section>
+
+<!-- 5 호르몬과 신경 -->
+<section class="slide soft" id="n3-vs" data-title="호르몬과 신경의 비교" data-part="① 호르몬">
+  <p class="kicker">① 호르몬 · 신경과 무엇이 다를까</p>
+  <h2>신경은 빠르고 짧게, 호르몬은 느리지만 오래</h2>
+  <table class="tb">
+    <tr><th style="width:24%"></th><th>호르몬</th><th>신경</th></tr>
+    <tr><th>전달 경로</th><td>혈액을 따라 온몸</td><td data-step="1">뉴런을 따라 정해진 곳</td></tr>
+    <tr><th>빠르기</th><td>느리다</td><td data-step="1">빠르다</td></tr>
+    <tr><th>효과</th><td>오래 간다</td><td data-step="2">짧다</td></tr>
+    <tr><th>작용 범위</th><td>넓다(표적 세포가 있는 여러 기관)</td><td data-step="2">좁다(연결된 곳)</td></tr>
+  </table>
+  <aside class="script">
+    <p>지난 두 시간에 배운 신경과 비교합니다. 호르몬은 혈액을 따라 갑니다.</p>
+    <p data-at="1">신경은 뉴런을 따라 정해진 곳으로 빠르게 가요.</p>
+    <p data-at="2">대신 호르몬은 느리지만 효과가 오래 가고 여러 기관에 작용합니다. 항상성은 이 둘이 함께 조절해요.</p>
+  </aside>
+</section>
+
+<!-- 6 주요 내분비샘 -->
+<section class="slide" id="n3-glands" data-title="주요 내분비샘과 호르몬" data-part="① 호르몬">
+  <p class="kicker">① 호르몬 · 우리 몸의 내분비샘</p>
+  <h2>어디서 어떤 호르몬이 나올까</h2>
+  <div class="cols" style="grid-template-columns:repeat(4,1fr)">
+    <div class="card" data-step="1"><h3><b class="blank" data-n="4" data-step="1">뇌하수체</b></h3><p>갑상샘 자극 호르몬(TSH) 등 다른 내분비샘을 조절, 후엽에서 항이뇨 호르몬(ADH)</p></div>
+    <div class="card" data-step="2"><h3>갑상샘</h3><p>티록신 → 물질대사 촉진</p></div>
+    <div class="card" data-step="3"><h3>이자</h3><p>인슐린 · 글루카곤 → 혈당 조절</p></div>
+    <div class="card" data-step="4"><h3>부신</h3><p>에피네프린 → 긴장 · 위급할 때 혈당을 높이고 심장 박동 촉진</p></div>
+  </div>
+  <p class="center mt2" data-step="4">이 내분비샘들은 간뇌의 시상 하부와 신경계의 조절을 함께 받는다</p>
+  <aside class="script">
+    <p>오늘 나올 내분비샘 네 곳을 먼저 지도처럼 봅니다.</p>
+    <p data-at="1">빈칸 4번, 뇌하수체. 다른 내분비샘에 명령을 내리는 호르몬을 내보내, 내분비샘의 조절자라고 불러요.</p>
+    <p data-at="2">갑상샘은 티록신으로 물질대사를 촉진합니다.</p>
+    <p data-at="3">이자는 혈당을 조절하는 두 호르몬을 만들어요.</p>
+    <p data-at="4">부신의 에피네프린은 지난 시간의 교감 신경처럼 긴장할 때 작용합니다. 신경과 호르몬이 함께 일하는 예예요.</p>
+  </aside>
+</section>
+
+<!-- 7 음성 피드백 -->
+<section class="slide" id="n3-feedback" data-title="음성 피드백 — 티록신" data-part="② 음성 피드백">
+  <p class="kicker">② 음성 피드백 · 많아지면 스스로 줄인다</p>
+  <h2>티록신이 많아지면, 만들라는 명령이 줄어든다</h2>
+  <svg viewBox="0 0 1400 380" width="1400" height="380" aria-label="시상 하부가 TRH를, 뇌하수체가 TSH를 내보내 갑상샘이 티록신을 분비한다. 티록신이 많아지면 시상 하부와 뇌하수체를 억제해 TRH와 TSH 분비가 줄어든다">
+    <defs><marker id="n3-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#161b28"/></marker>
+      <marker id="n3-ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#d9302c"/></marker></defs>
+    <g font-size="28" font-weight="900" text-anchor="middle">
+      <rect x="40" y="130" width="250" height="100" rx="20" fill="#f3f0ff" stroke="#7048e8" stroke-width="4"/><text x="165" y="190" fill="#5f3dc4">시상 하부</text>
+      <rect x="400" y="130" width="250" height="100" rx="20" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="4"/><text x="525" y="190" fill="#1864ab">뇌하수체</text>
+      <rect x="760" y="130" width="250" height="100" rx="20" fill="#fff3bf" stroke="#f08c00" stroke-width="4"/><text x="885" y="190" fill="#e67700">갑상샘</text>
+      <rect x="1120" y="130" width="250" height="100" rx="20" fill="#ffe3e3" stroke="#f03e3e" stroke-width="4"/><text x="1245" y="190" fill="#c92a2a">티록신 ↑</text>
+    </g>
+    <g stroke="#161b28" stroke-width="5">
+      <line x1="295" y1="180" x2="390" y2="180" marker-end="url(#n3-ar)"/><line x1="655" y1="180" x2="750" y2="180" marker-end="url(#n3-ar)"/><line x1="1015" y1="180" x2="1110" y2="180" marker-end="url(#n3-ar)"/>
+    </g>
+    <g font-size="22" font-weight="800" fill="#161b28" text-anchor="middle"><text x="342" y="160">TRH</text><text x="702" y="160">TSH</text><text x="1062" y="160">분비</text></g>
+    <g data-step="2" stroke="#d9302c" stroke-width="5" fill="none" stroke-dasharray="12 8">
+      <path d="M1245 235 C 1245 330, 525 330, 525 240" marker-end="url(#n3-ar2)"/>
+      <path d="M1245 125 C 1245 30, 165 30, 165 120" marker-end="url(#n3-ar2)"/>
+    </g>
+    <g data-step="2" font-size="24" font-weight="900" fill="#d9302c" text-anchor="middle"><text x="885" y="350">억제: TSH 분비 ↓</text><text x="700" y="30">억제: TRH 분비 ↓</text></g>
+    <text x="1395" y="374" font-size="18" fill="#7b8598" text-anchor="end">⚠ 조절 경로만 단순하게 나타낸 흐름도</text>
+  </svg>
+  <p class="center"><span data-step="1">갑상샘에서 분비되는 <b class="blank" data-n="5" data-step="1">티록신</b></span><span data-step="2"> · 결과가 원인을 억제해 되돌리는 <b class="blank" data-n="6" data-step="2">음성 피드백</b></span></p>
+  <aside class="script">
+    <p>시상 하부가 TRH를 내면 뇌하수체가 TSH를 내고, TSH가 갑상샘을 자극합니다.</p>
+    <p data-at="1">빈칸 5번, 티록신. 갑상샘이 티록신을 분비해 물질대사를 촉진해요.</p>
+    <p data-at="2">빈칸 6번, 음성 피드백. 티록신이 많아지면 거꾸로 시상 하부와 뇌하수체를 억제해 TRH, TSH가 줄고, 결국 티록신 분비도 줄어듭니다. 결과가 원인을 눌러 알맞은 양으로 되돌리는 거예요.</p>
+  </aside>
+</section>
+
+<!-- 8 혈당 조절 -->
+<section class="slide" id="n3-glucose" data-title="혈당 조절" data-part="③ 혈당 조절">
+  <p class="kicker">③ 혈당 조절 · 이자의 두 호르몬</p>
+  <h2>높으면 내리고, 낮으면 올린다</h2>
+  <svg viewBox="0 0 1400 380" width="1400" height="380" aria-label="혈당량이 높으면 이자에서 인슐린이 분비되어 간에서 포도당을 글리코젠으로 저장하고 세포가 포도당을 흡수해 혈당이 낮아진다. 혈당량이 낮으면 글루카곤이 분비되어 간의 글리코젠을 포도당으로 분해해 혈당이 높아진다">
+    <defs><marker id="n3-ar3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#161b28"/></marker></defs>
+    <g font-size="26" font-weight="900" text-anchor="middle">
+      <rect x="40" y="40" width="250" height="90" rx="18" fill="#ffe3e3" stroke="#f03e3e" stroke-width="4"/><text x="165" y="96" fill="#c92a2a">혈당 ↑ (식사 뒤)</text>
+      <rect x="40" y="250" width="250" height="90" rx="18" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="4"/><text x="165" y="306" fill="#1864ab">혈당 ↓ (공복)</text>
+      <rect x="430" y="140" width="200" height="100" rx="20" fill="#fff3bf" stroke="#f08c00" stroke-width="4"/><text x="530" y="200" fill="#e67700">이자</text>
+      <g data-step="2"><rect x="730" y="40" width="220" height="90" rx="18" fill="#fff" stroke="#f03e3e" stroke-width="4"/><text x="840" y="96" fill="#c92a2a">인슐린</text></g>
+      <g data-step="3"><rect x="730" y="250" width="220" height="90" rx="18" fill="#fff" stroke="#1c7ed6" stroke-width="4"/><text x="840" y="306" fill="#1864ab">글루카곤</text></g>
+    </g>
+    <g stroke="#161b28" stroke-width="5" fill="none">
+      <path d="M295 85 L 420 170" marker-end="url(#n3-ar3)" data-step="1"/><path d="M295 295 L 420 215" marker-end="url(#n3-ar3)" data-step="1"/>
+      <path d="M635 170 L 720 95" marker-end="url(#n3-ar3)" data-step="2"/><path d="M635 215 L 720 290" marker-end="url(#n3-ar3)" data-step="3"/>
+    </g>
+    <g font-size="22" font-weight="800">
+      <text x="975" y="78" fill="#161b28" data-step="2">간: 포도당 → 글리코젠 저장</text>
+      <text x="975" y="112" fill="#161b28" data-step="2">세포의 포도당 흡수 ↑ → 혈당 ↓</text>
+      <text x="975" y="288" fill="#161b28" data-step="3">간: 글리코젠 → 포도당 분해</text>
+      <text x="975" y="322" fill="#161b28" data-step="3">→ 혈당 ↑</text>
+    </g>
+    <text x="1395" y="374" font-size="18" fill="#7b8598" text-anchor="end">⚠ 조절 경로만 단순하게 나타낸 흐름도</text>
+  </svg>
+  <p class="center"><span data-step="1">혈당을 감지하는 <b class="blank" data-n="7" data-step="1">이자</b></span><span data-step="2"> · 혈당을 내리는 <b class="blank" data-n="8" data-step="2">인슐린</b></span><span data-step="3"> · 올리는 <b class="blank" data-n="9" data-step="3">글루카곤</b> · 간에 저장된 <b class="blank" data-n="10" data-step="3">글리코젠</b></span></p>
+  <aside class="script">
+    <p>밥을 먹고 나면 혈액 속 포도당, 곧 혈당량이 올라가고, 오래 굶으면 내려갑니다.</p>
+    <p data-at="1">빈칸 7번, 이자. 이자가 혈당 변화를 감지합니다.</p>
+    <p data-at="2">빈칸 8번, 인슐린. 혈당이 높으면 인슐린이 분비되어 간이 포도당을 글리코젠으로 저장하고, 세포가 포도당을 받아들이게 해 혈당을 낮춰요.</p>
+    <p data-at="3">빈칸 9번 글루카곤, 빈칸 10번 글리코젠. 혈당이 낮으면 글루카곤이 간의 글리코젠을 포도당으로 분해해 혈당을 높입니다. 두 호르몬이 반대로 작용하는 길항 작용이에요.</p>
+  </aside>
+</section>
+
+<!-- 9 식사 뒤 변화 -->
+<section class="slide" id="n3-meal" data-title="식사 뒤 혈당과 인슐린" data-part="③ 혈당 조절">
+  <p class="kicker">③ 혈당 조절 · 그래프로 보기</p>
+  <h2>식사 뒤 혈당이 오르면, 인슐린이 뒤따른다</h2>
+  <svg viewBox="0 0 1400 380" width="1400" height="380" aria-label="식사 뒤 혈당량이 올랐다가 다시 원래 수준으로 돌아오고, 인슐린 농도는 혈당을 뒤따라 오른 뒤 줄어드는 그래프">
+    <line x1="140" y1="330" x2="1300" y2="330" stroke="#161b28" stroke-width="3"/>
+    <line x1="140" y1="330" x2="140" y2="30" stroke="#161b28" stroke-width="3"/>
+    <text x="1300" y="364" font-size="22" font-weight="800" fill="#161b28" text-anchor="end">시간 →</text>
+    <line x1="300" y1="40" x2="300" y2="330" stroke="#adb5bd" stroke-width="3" stroke-dasharray="6 6"/>
+    <text x="300" y="30" font-size="22" font-weight="800" fill="#495057" text-anchor="middle">식사</text>
+    <path d="M140 230 L 300 230 C 380 230, 420 80, 500 80 C 600 80, 680 230, 820 232 L 1300 232" fill="none" stroke="#f03e3e" stroke-width="6" data-step="1"/>
+    <text x="510" y="66" font-size="24" font-weight="900" fill="#c92a2a" data-step="1">혈당량</text>
+    <path d="M140 300 L 330 300 C 420 300, 480 140, 580 140 C 680 140, 760 300, 900 300 L 1300 300" fill="none" stroke="#1c7ed6" stroke-width="6" stroke-dasharray="14 8" data-step="2"/>
+    <text x="600" y="128" font-size="24" font-weight="900" fill="#1864ab" data-step="2">인슐린</text>
+    <text x="1000" y="214" font-size="22" font-weight="800" fill="#c92a2a" data-step="2">원래 수준으로 돌아옴</text>
+    <text x="1395" y="22" font-size="18" fill="#7b8598" text-anchor="end">⚠ 변화의 모양만 나타낸 그래프(값 없음)</text>
+  </svg>
+  <aside class="script">
+    <p>식사 뒤 시간에 따른 그래프입니다. 세로축 값은 없고 모양만 봅니다.</p>
+    <p data-at="1">식사 뒤 혈당량이 올라갑니다.</p>
+    <p data-at="2">인슐린이 조금 늦게 뒤따라 올라가고, 그 결과 혈당이 원래 수준으로 돌아오면 인슐린도 줄어들어요. 혈당이 낮아진 결과가 인슐린 분비를 줄이는 음성 피드백입니다.</p>
+  </aside>
+</section>
+
+<!-- 10 체온 조절 -->
+<section class="slide" id="n3-temp" data-title="체온 조절" data-part="④ 체온과 물">
+  <p class="kicker">④ 체온과 물 · 첫 추리의 답</p>
+  <h2>추우면 열 방출은 줄이고, 열 발생은 늘린다</h2>
+  <svg viewBox="0 0 1400 360" width="1400" height="360" aria-label="체온이 내려가면 간뇌의 시상 하부가 감지해 피부 혈관을 수축시켜 열 방출을 줄이고, 근육 떨림과 물질대사 촉진으로 열 발생을 늘린다. 체온이 오르면 피부 혈관이 확장되고 땀 분비가 늘어 열 방출이 늘어난다">
+    <defs><marker id="n3-ar4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#161b28"/></marker></defs>
+    <g font-size="26" font-weight="900" text-anchor="middle">
+      <rect x="40" y="40" width="230" height="90" rx="18" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="4"/><text x="155" y="96" fill="#1864ab">체온 ↓ (추위)</text>
+      <rect x="40" y="230" width="230" height="90" rx="18" fill="#ffe3e3" stroke="#f03e3e" stroke-width="4"/><text x="155" y="286" fill="#c92a2a">체온 ↑ (더위)</text>
+      <rect x="420" y="135" width="260" height="90" rx="20" fill="#f3f0ff" stroke="#7048e8" stroke-width="4"/><text x="550" y="190" fill="#5f3dc4">간뇌 시상 하부</text>
+    </g>
+    <g stroke="#161b28" stroke-width="5" fill="none">
+      <path d="M275 85 L 410 160" marker-end="url(#n3-ar4)"/><path d="M275 275 L 410 205" marker-end="url(#n3-ar4)"/>
+      <path d="M685 160 L 790 85" marker-end="url(#n3-ar4)" data-step="1"/><path d="M685 205 L 790 275" marker-end="url(#n3-ar4)" data-step="3"/>
+    </g>
+    <g data-step="1" font-size="24" font-weight="800" fill="#1864ab">
+      <text x="800" y="60">피부 혈관 수축 → 열 방출 ↓</text>
+    </g>
+    <g data-step="2" font-size="24" font-weight="800" fill="#1864ab">
+      <text x="800" y="100">근육 떨림 · 물질대사 촉진 → 열 발생 ↑</text>
+    </g>
+    <g data-step="3" font-size="24" font-weight="800" fill="#c92a2a">
+      <text x="800" y="270">피부 혈관 확장 · 땀 분비 ↑ → 열 방출 ↑</text>
+    </g>
+    <text x="1395" y="354" font-size="18" fill="#7b8598" text-anchor="end">⚠ 조절 경로만 단순하게 나타낸 흐름도</text>
+  </svg>
+  <p class="center"><span data-step="1">체온 조절 중추 = 간뇌의 <b class="blank" data-n="11" data-step="1">시상 하부</b> · 추우면 피부 혈관 <b class="blank" data-n="12" data-step="1">수축</b></span><span data-step="2"> · 근육 떨림으로 열을 만든다</span></p>
+  <aside class="script">
+    <p>첫 추리로 돌아갑니다. 체온이 내려가면 무슨 일이 생길까요?</p>
+    <p data-at="1">빈칸 11번 시상 하부, 빈칸 12번 수축. 피부 가까운 혈관이 좁아져 피가 덜 흐르니 몸 밖으로 빠지는 열이 줄어요. 추우면 얼굴이 창백해지는 까닭입니다.</p>
+    <p data-at="2">그리고 근육을 떨게 하고 물질대사를 촉진해 열을 만듭니다. 첫 추리의 답은 ㉡이에요.</p>
+    <p data-at="3">더우면 반대로 혈관을 넓히고 땀을 내 열을 내보냅니다.</p>
+  </aside>
+</section>
+
+<!-- 11 물과 삼투압 조절 -->
+<section class="slide" id="n3-water" data-title="몸속 물의 양 조절" data-part="④ 체온과 물">
+  <p class="kicker">④ 체온과 물 · 짠 음식을 먹으면</p>
+  <h2>혈장 삼투압이 높아지면, 오줌을 줄여 물을 아낀다</h2>
+  <svg viewBox="0 0 1400 330" width="1400" height="330" aria-label="혈장 삼투압이 높아지면 뇌하수체 후엽에서 항이뇨 호르몬 분비가 늘고, 콩팥에서 물 재흡수가 늘어 오줌량이 줄고 삼투압이 낮아진다">
+    <defs><marker id="n3-ar5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#161b28"/></marker>
+      <marker id="n3-ar6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#0ca678"/></marker></defs>
+    <g font-size="24" font-weight="900" text-anchor="middle">
+      <rect x="20" y="60" width="250" height="100" rx="18" fill="#ffe3e3" stroke="#f03e3e" stroke-width="4"/><text x="145" y="102" fill="#c92a2a">혈장 삼투압 ↑</text><text x="145" y="136" font-size="20" fill="#5f6b80">(짠 음식 · 땀)</text>
+      <rect x="370" y="60" width="270" height="100" rx="18" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="4"/><text x="505" y="102" fill="#1864ab">뇌하수체 후엽</text><text x="505" y="136" font-size="20" fill="#5f6b80">(시상 하부가 감지)</text>
+      <g data-step="1"><rect x="740" y="60" width="270" height="100" rx="18" fill="#fff3bf" stroke="#f08c00" stroke-width="4"/><text x="875" y="118" fill="#e67700">항이뇨 호르몬 ↑</text></g>
+      <g data-step="2"><rect x="1100" y="60" width="270" height="100" rx="18" fill="#e6fcf5" stroke="#0ca678" stroke-width="4"/><text x="1235" y="102" fill="#087f5b">콩팥</text><text x="1235" y="136" font-size="20" fill="#087f5b">물 재흡수 ↑</text></g>
+      <g data-step="3"><rect x="740" y="220" width="270" height="80" rx="18" fill="#fff" stroke="#0ca678" stroke-width="4"/><text x="875" y="270" fill="#087f5b">오줌량 ↓</text>
+        <rect x="370" y="220" width="270" height="80" rx="18" fill="#fff" stroke="#0ca678" stroke-width="4"/><text x="505" y="270" fill="#087f5b">삼투압 ↓ (정상)</text></g>
+    </g>
+    <g stroke="#161b28" stroke-width="5">
+      <line x1="275" y1="110" x2="360" y2="110" marker-end="url(#n3-ar5)"/>
+      <line x1="645" y1="110" x2="730" y2="110" marker-end="url(#n3-ar5)" data-step="1"/>
+      <line x1="1015" y1="110" x2="1090" y2="110" marker-end="url(#n3-ar5)" data-step="2"/>
+    </g>
+    <g stroke="#0ca678" stroke-width="5" data-step="3"><path d="M1235 165 L 1235 260 L 1020 260" fill="none" marker-end="url(#n3-ar6)"/><line x1="735" y1="260" x2="650" y2="260" marker-end="url(#n3-ar6)"/></g>
+    <text x="1395" y="324" font-size="18" fill="#7b8598" text-anchor="end">⚠ 조절 경로만 단순하게 나타낸 흐름도</text>
+  </svg>
+  <p class="center"><span data-step="1">뇌하수체 후엽에서 분비되는 <b class="blank" data-n="13" data-step="1">항이뇨 호르몬</b>(ADH)</span><span data-step="2"> → 콩팥에서 물 <b class="blank" data-n="14" data-step="2">재흡수</b> ↑</span><span data-step="3"> → 오줌량 ↓</span></p>
+  <aside class="script">
+    <p>짠 음식을 먹거나 땀을 많이 흘리면 혈액이 진해져 혈장 삼투압이 높아집니다. 시상 하부가 이를 감지해요.</p>
+    <p data-at="1">빈칸 13번, 항이뇨 호르몬. 뇌하수체 후엽에서 분비가 늘어납니다.</p>
+    <p data-at="2">빈칸 14번, 재흡수. 콩팥에서 물을 더 많이 다시 거두어들여요.</p>
+    <p data-at="3">그래서 오줌량이 줄고 진한 오줌이 나오며, 혈장 삼투압이 정상으로 돌아옵니다. 물을 많이 마시면 반대로 항이뇨 호르몬이 줄어 오줌이 많아져요.</p>
+  </aside>
+</section>
+
+<!-- 12 확인 -->
+<section class="slide" id="n3-check" data-title="확인 — 호르몬의 전달" data-part="정리">
+  <p class="kicker">확인</p>
+  <h2>호르몬의 전달에 대한 설명으로 옳은 것은?</h2>
+  <div class="card">
+    <div class="opts">
+      <div class="opt wrong" data-step="1">㉠ 신경처럼 특정 세포에만 빠르게 전달된다</div>
+      <div class="opt right" data-step="1">㉡ 혈액을 따라 온몸으로 가지만, 수용체가 있는 표적 세포만 반응한다</div>
+      <div class="opt wrong" data-step="1">㉢ 온몸의 모든 세포에 똑같이 작용한다</div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>손가락으로 답을 들게 해요.</p>
+    <p data-at="1">㉡입니다. 호르몬은 온몸으로 가지만 받는 세포가 정해져 있고, 신경보다 느리게 작용해요. 첫 추리와 함께 처음 생각이 어떻게 바뀌었는지 한 명에게 묻습니다.</p>
+  </aside>
+</section>
+
+<!-- 13 정리 -->
+<section class="slide soft" id="n3-sum" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>몸 안을 일정하게 지키는 방법</h2>
+  <ul class="sumlist">
+    <li data-k="1" data-step="1"><b>호르몬</b>: 내분비샘 → 혈액 → 표적 세포, 느리지만 오래 · 넓게</li>
+    <li data-k="2" data-step="2"><b>음성 피드백</b>: 티록신 ↑ → TRH · TSH ↓ → 티록신 ↓</li>
+    <li data-k="3" data-step="3">혈당 ↑ → <b>인슐린</b>(글리코젠 저장) · 혈당 ↓ → <b>글루카곤</b>(글리코젠 분해), 길항 작용</li>
+    <li data-k="4" data-step="4"><b>체온 조절</b>: 시상 하부, 추우면 혈관 수축 · 떨림 / 삼투압 ↑ → ADH ↑ → 물 재흡수 ↑</li>
+  </ul>
+  <aside class="script">
+    <p>학습지를 덮고 한 줄씩 말로 먼저 떠올리게 한 다음 열어 줍니다.</p>
+    <p data-at="4">표지의 질문, 호르몬과 신경은 어떻게 몸 안을 지킬까에 한 문장으로 답하게 하고 마칩니다.</p>
+  </aside>
+</section>
+
+<!-- 14 문제 -->
+<section class="slide" id="n3-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <h2>두 문제만 풀어 봅시다</h2>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. 밥을 먹은 직후 분비가 늘어나는 호르몬은?</p>
+      <div class="opts">
+        <div class="opt right" data-step="1">㉠ 인슐린</div>
+        <div class="opt wrong" data-step="1">㉡ 글루카곤</div>
+        <div class="opt wrong" data-step="1">㉢ 항이뇨 호르몬</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. 물을 한꺼번에 많이 마시면?</p>
+      <div class="opts">
+        <div class="opt right" data-step="2">㉠ 항이뇨 호르몬이 줄어 오줌량이 늘어난다</div>
+        <div class="opt wrong" data-step="2">㉡ 항이뇨 호르몬이 늘어 오줌량이 줄어든다</div>
+        <div class="opt wrong" data-step="2">㉢ 아무 조절도 일어나지 않는다</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">1번은 ㉠. 혈당이 오르니 인슐린이 분비됩니다.</p>
+    <p data-at="2">2번은 ㉠. 혈장 삼투압이 낮아져 항이뇨 호르몬이 줄고, 물 재흡수가 줄어 오줌이 많아져요.</p>
+  </aside>
+</section>
+
+<!-- 15 교실 활동·다음 시간 -->
+<section class="slide dark" id="n3-next" data-title="교실에서 해 보기 · 다음 시간" data-part="정리">
+  <p class="kicker">교실에서 해 보기</p>
+  <h2>피드백 고리를 내 말로 그려 보기</h2>
+  <div class="cols">
+    <div class="card"><h3>모둠 활동 · 생각해 볼 질문</h3><p>체온 · 혈당 · 삼투압 가운데 하나를 골라 ‘변화 → 감지 → 조절 → 결과가 원인을 억제’의 고리로 그려 보세요. 인슐린이 제대로 작용하지 않으면 혈당은 어떻게 될까요?</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">칠판모드 목록으로 →</a></p></div>
+    <div class="card"><h3>다음 시간 · Ⅱ-2 01 병원체와 방어 작용</h3><p>감기에 걸렸을 때 항생제를 먹으면 나을까요?</p></div>
+  </div>
+  <aside class="script">
+    <p>남은 시간에는 모둠별로 피드백 고리를 하나씩 그려 발표하게 합니다.</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+<script src="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/video-links.js" defer></script>
+</body>
+</html>
