@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 개체군과 군집의 특성 (생명과학 Ⅰ-3 02)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  .sumlist { list-style: none; padding: 0; margin: 0; }
+  .sumlist li { position: relative; padding: 18px 24px 18px 84px; margin-bottom: 16px; background: #fff; border-radius: 20px; font-size: 29px; }
+  .sumlist li::before { content: attr(data-k); position: absolute; left: 24px; top: 18px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; text-align: center; line-height: 44px; }
+  .q { font-size: 32px !important; font-weight: 800; margin-bottom: 14px !important; }
+  #n02-quiz .opt, #n02-check .opt { font-size: 27px; padding: 14px 22px; }
+  table.ledger.plain td, table.ledger.plain th { text-align: left; }
+  table.ledger.plain td:first-child { font-weight: 900; width: 24%; }
+  table.ledger.num td, table.ledger.num th { text-align: center; }
+  .pm { font-weight: 900; font-family: inherit; }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="n02-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="개체 수가 처음엔 천천히, 중간에 빠르게 늘다가 일정한 값에 가까워지는 S자형 곡선">
+      <line x1="300" y1="440" x2="1300" y2="440" stroke="#7b8598" stroke-width="5"/>
+      <line x1="300" y1="440" x2="300" y2="60" stroke="#7b8598" stroke-width="5"/>
+      <line x1="300" y1="130" x2="1300" y2="130" stroke="#ffd43b" stroke-width="4" stroke-dasharray="14 10"/>
+      <path d="M300 430 C 700 430, 760 140, 1290 132" fill="none" stroke="#69db7c" stroke-width="10" stroke-linecap="round"/>
+      <path d="M300 430 C 520 425, 640 330, 720 60" fill="none" stroke="#ff8787" stroke-width="6" stroke-dasharray="12 10"/>
+      <text x="1300" y="110" font-size="26" font-weight="900" fill="#ffd43b" text-anchor="end">환경 수용력</text>
+      <text x="740" y="80" font-size="24" font-weight="900" fill="#ff8787">이론</text>
+      <text x="1200" y="180" font-size="24" font-weight="900" fill="#69db7c" text-anchor="middle">실제</text>
+      <text x="1560" y="510" fill="#7b8598" font-size="18" text-anchor="end">⚠ 생장 곡선을 단순하게 나타낸 그림</text>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">생명과학 · Ⅰ 생명 시스템의 구성 · Ⅰ-3 생태계 · 02</p>
+    <h1>개체군과 군집의 특성</h1>
+    <p class="sub" data-step="1">같은 종끼리, 다른 종끼리 영향을 주고받으며 산다</p>
+  </div>
+  <aside class="script">
+    <p>지난 시간 생태계의 구성 요소와 물질, 에너지를 봤습니다. 오늘은 생물적 요인 안을 더 들여다봅니다. 같은 종의 모임인 개체군, 여러 종의 모임인 군집입니다.</p>
+    <p data-at="1">학습지 빈칸 번호가 화면 번호와 같다는 것을 다시 알려 줍니다.</p>
+  </aside>
+</section>
+
+<!-- 2 도입 -->
+<section class="slide soft" id="n02-hook" data-title="첫 추리 — 짚신벌레는 끝없이 늘어날까" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>먹이를 넉넉히 주면 짚신벌레는 끝없이 늘어날까?</h2>
+  <div class="cols w64">
+    <div class="card">
+      <p>작은 배양 용기에 짚신벌레 몇 마리를 넣고, 먹이는 떨어지지 않게 계속 넣어 주었다. 짚신벌레는 분열해 처음에는 빠르게 늘어났다.</p>
+      <p class="mt">용기 크기는 그대로일 때, 몇 주 뒤 개체 수는 어떻게 될까요?</p>
+    </div>
+    <div class="card yel">
+      <h3>여러분의 추리는?</h3>
+      <div class="opts">
+        <div class="opt">㉠ 먹이가 넉넉하니 끝없이 늘어난다</div>
+        <div class="opt">㉡ 어느 정도까지 늘다가 더 늘지 않는다</div>
+        <div class="opt">㉢ 처음부터 줄어들기 시작한다</div>
+      </div>
+      <p class="small mt" data-step="1">하나를 고르고, 고른 까닭을 한 문장으로 말해 보세요. 답은 수업 중에 확인합니다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>짚신벌레는 하나가 둘로 나뉘며 번식한다는 것을 먼저 짚습니다.</p>
+    <p data-at="1">두세 명에게 까닭을 묻고, 답은 주지 않습니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="n02-key" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 다섯 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(5,1fr)">
+    <div class="card"><b>개체군</b><span>한 지역에 사는 같은 종의 무리</span></div>
+    <div class="card"><b>군집</b><span>한 지역에 사는 여러 개체군의 모임</span></div>
+    <div class="card"><b>환경 수용력</b><span>환경이 버틸 수 있는 최대 개체 수</span></div>
+    <div class="card"><b>종간 경쟁</b><span>다른 종끼리 같은 자원을 두고 다툼</span></div>
+    <div class="card"><b>천이</b><span>군집이 시간에 따라 바뀌어 감</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~13번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 다섯 개를 읽어 주기만 합니다.</p>
+  </aside>
+</section>
+
+<!-- 4 개체군과 밀도 -->
+<section class="slide" id="n02-pop" data-title="개체군과 개체군 밀도" data-part="① 개체군">
+  <p class="kicker">① 개체군 · 뜻과 밀도</p>
+  <h2>얼마나 빽빽하게 사는지 수로 나타낸다</h2>
+  <div class="cols">
+    <div class="card"><h3>개체군</h3><p>일정한 지역에 사는 같은 종의 개체 무리<br>예: 한 연못의 붕어 무리, 한 숲의 소나무 무리</p></div>
+    <div class="card yel" data-step="1"><h3>밀도</h3><p>일정한 공간에 사는 개체 수<br>밀도 = 개체 수 ÷ 면적(또는 부피)</p></div>
+  </div>
+  <p class="big center mt2" data-step="1">일정한 공간에 사는 개체 수 → <b class="blank" data-n="1" data-step="1">개체군 밀도</b></p>
+  <p class="big center" data-step="2">출생·이입은 밀도를 높이고, 사망·이출은 밀도를 낮춘다</p>
+  <aside class="script">
+    <p>같은 종이 한 지역에 모여 사는 것이 개체군입니다.</p>
+    <p data-at="1">빈칸 1번, 개체군 밀도. 예: 10 m² 풀밭에 민들레가 50포기면 밀도는 1 m²당 5포기입니다.</p>
+    <p data-at="2">태어나거나 들어오면 늘고, 죽거나 나가면 줄어듭니다.</p>
+  </aside>
+</section>
+
+<!-- 5 생장 곡선 -->
+<section class="slide" id="n02-curve" data-title="개체군의 생장 곡선" data-part="① 개체군">
+  <p class="kicker">① 개체군 · 생장 곡선</p>
+  <h2>실제 개체군은 S자를 그리며 늘어난다</h2>
+  <svg viewBox="0 0 1400 320" width="1400" height="320" aria-label="이론적인 J자형 생장 곡선과 실제 S자형 생장 곡선, 환경 수용력을 나타낸 점선, 두 곡선 사이의 환경 저항을 나타낸 그래프">
+    <line x1="120" y1="290" x2="900" y2="290" stroke="#495057" stroke-width="4"/>
+    <line x1="120" y1="290" x2="120" y2="20" stroke="#495057" stroke-width="4"/>
+    <text x="900" y="315" font-size="20" font-weight="800" fill="#495057" text-anchor="end">시간</text>
+    <text x="110" y="30" font-size="20" font-weight="800" fill="#495057" text-anchor="end">개체 수</text>
+    <path d="M120 280 C 330 275, 470 200, 560 25" fill="none" stroke="#e03131" stroke-width="6" stroke-dasharray="12 8"/>
+    <g data-step="1"><path d="M120 280 C 420 280, 520 92, 890 86" fill="none" stroke="#2b8a3e" stroke-width="8"/></g>
+    <g data-step="2"><line x1="120" y1="84" x2="900" y2="84" stroke="#f59f00" stroke-width="4" stroke-dasharray="14 10"/></g>
+    <g font-size="22" font-weight="900">
+      <text x="960" y="60" fill="#e03131">- - J자형: 이론적 생장 곡선</text>
+      <text x="960" y="110" fill="#2b8a3e" data-step="1">── S자형: 실제 생장 곡선</text>
+      <text x="960" y="160" fill="#f59f00" data-step="2">- - 환경 수용력</text>
+      <text x="960" y="210" fill="#495057" data-step="1">J와 S 사이의 차이 = 환경 저항</text>
+    </g>
+    <text x="1395" y="315" font-size="18" fill="#7b8598" text-anchor="end">⚠ 모양만 나타낸 그래프</text>
+  </svg>
+  <p class="big" data-step="1">먹이 부족, 공간 부족, 노폐물 축적, 질병처럼 개체군 생장을 억제하는 요인 → <b class="blank" data-n="2" data-step="1">환경 저항</b></p>
+  <p class="big" data-step="2">한 서식지에서 환경이 수용할 수 있는 최대 개체 수 → <b class="blank" data-n="3" data-step="2">환경 수용력</b></p>
+  <aside class="script">
+    <p>아무 제한이 없다면 개체 수는 빨간 점선처럼 J자 모양으로 끝없이 늘어납니다. 이론적인 곡선입니다.</p>
+    <p data-at="1">빈칸 2번, 환경 저항. 실제로는 개체가 많아질수록 먹이와 공간이 모자라고 노폐물이 쌓여 생장이 느려지므로 S자를 그립니다.</p>
+    <p data-at="2">빈칸 3번, 환경 수용력. 개체 수는 이 값 가까이에서 더 늘지 않습니다.</p>
+  </aside>
+</section>
+
+<!-- 6 오개념 + 첫 추리 답 -->
+<section class="slide soft" id="n02-myth" data-title="먹이만 있으면 끝없이 늘까" data-part="① 개체군">
+  <p class="kicker">① 개체군 · 흔한 착각 · 첫 추리의 답</p>
+  <h2>“먹이만 충분하면 개체군은 J자로 끝없이 늘어난다”?</h2>
+  <div class="cols">
+    <div class="card"><h3>× 착각</h3><p>개체군의 생장을 막는 것은 먹이뿐이다. 먹이를 계속 주면 계속 늘어난다.</p></div>
+    <div class="card yel" data-step="1"><h3>○ 바른 생각</h3><p>먹이가 넉넉해도 생활 공간이 좁아지고, 노폐물이 쌓이고, 질병이 퍼지기 쉬워진다. 이런 환경 저항 때문에 개체 수는 환경 수용력 가까이에서 멈춘다.</p></div>
+  </div>
+  <p class="big center mt2" data-step="2">첫 추리의 답은 ㉡ — 어느 정도까지 늘다가 더 늘지 않는다</p>
+  <aside class="script">
+    <p>먹이를 계속 넣어 준 짚신벌레를 떠올립니다.</p>
+    <p data-at="1">용기 크기는 그대로이니 공간이 모자라고 노폐물이 쌓입니다.</p>
+    <p data-at="2">답은 ㉡입니다. 먹이 말고도 환경 저항이 여럿 있다는 것을 강조합니다.</p>
+  </aside>
+</section>
+
+<!-- 7 개체군 내 상호작용 -->
+<section class="slide" id="n02-intra" data-title="개체군 안의 상호작용" data-part="① 개체군">
+  <p class="kicker">① 개체군 · 같은 종끼리</p>
+  <h2>같은 종끼리도 질서를 만들어 함께 산다</h2>
+  <table class="ledger plain">
+    <tr><th>상호작용</th><th>특징</th><th>예</th></tr>
+    <tr data-step="1"><td><b class="blank" data-n="4" data-step="1">텃세</b></td><td>일정한 생활 공간을 차지하고 다른 개체가 들어오지 못하게 한다</td><td>은어, 물개</td></tr>
+    <tr data-step="2"><td><b class="blank" data-n="5" data-step="2">순위제</b></td><td>힘의 세기에 따라 서열을 정해 먹이나 짝을 얻는 순서를 정한다</td><td>닭</td></tr>
+    <tr data-step="3"><td>리더제</td><td>한 개체가 무리 전체를 이끈다</td><td>기러기, 양</td></tr>
+    <tr data-step="3"><td>사회생활</td><td>일을 나누어 맡고(분업) 협력한다</td><td>꿀벌, 개미</td></tr>
+    <tr data-step="3"><td>가족생활</td><td>혈연관계의 개체들이 함께 생활한다</td><td>사자, 코끼리</td></tr>
+  </table>
+  <aside class="script">
+    <p>개체군 안에서는 먹이, 공간, 짝을 두고 경쟁이 생깁니다. 이를 줄이는 질서가 있습니다.</p>
+    <p data-at="1">빈칸 4번, 텃세. 은어는 일정한 구역을 지키며 다른 은어를 쫓아냅니다.</p>
+    <p data-at="2">빈칸 5번, 순위제. 닭의 모이 쪼는 순서가 대표적입니다.</p>
+    <p data-at="3">리더제는 순위제와 달리 우두머리 한 개체만 정해진다는 점을 비교합니다.</p>
+  </aside>
+</section>
+
+<!-- 8 군집 — 경쟁과 분서 -->
+<section class="slide" id="n02-comp" data-title="군집 — 경쟁과 분서" data-part="② 군집">
+  <p class="kicker">② 군집 · 다른 종끼리 ①</p>
+  <h2>같은 자원을 두고 다투거나, 나누어 쓴다</h2>
+  <div class="cols">
+    <div class="card" data-step="1"><h3><b class="blank" data-n="6" data-step="1">종간 경쟁</b></h3><p>먹이나 서식 공간이 비슷한 두 종이 같은 자원을 두고 다툰다. 경쟁에서 진 종은 그 지역에서 사라질 수 있다 (경쟁 배타).<br>예: 두 종의 짚신벌레를 함께 기르면 한 종만 남는다</p></div>
+    <div class="card yel" data-step="2"><h3><b class="blank" data-n="7" data-step="2">분서</b></h3><p>비슷한 두 종이 먹이, 서식 공간, 활동 시간을 나누어 경쟁을 피한다.<br>예: 한 나무에서 솔새 여러 종이 서로 다른 높이에서 먹이를 찾는다</p></div>
+  </div>
+  <p class="big center mt2">군집: 일정한 지역에 사는 여러 개체군의 모임</p>
+  <aside class="script">
+    <p>이제 서로 다른 종 사이를 봅니다. 여러 개체군이 모인 것이 군집입니다.</p>
+    <p data-at="1">빈칸 6번, 종간 경쟁. 생태적으로 비슷할수록 경쟁이 심합니다.</p>
+    <p data-at="2">빈칸 7번, 분서. 자원을 나누어 쓰면 함께 살 수 있습니다.</p>
+  </aside>
+</section>
+
+<!-- 9 공생·기생·포식 -->
+<section class="slide" id="n02-sym" data-title="군집 — 공생, 기생, 포식과 피식" data-part="② 군집">
+  <p class="kicker">② 군집 · 다른 종끼리 ②</p>
+  <h2>이익(+)과 손해(−)로 관계를 나눈다</h2>
+  <table class="ledger plain">
+    <tr><th>관계</th><th>두 종이 받는 영향</th><th>예</th></tr>
+    <tr data-step="1"><td>상리 <b class="blank" data-n="8" data-step="1">공생</b></td><td><span class="pm">+ / +</span> 두 종 모두 이익</td><td>콩과 식물과 뿌리혹박테리아, 흰동가리와 말미잘</td></tr>
+    <tr data-step="2"><td>편리공생</td><td><span class="pm">+ / 0</span> 한 종은 이익, 다른 종은 이익도 손해도 없음</td><td>빨판상어와 거북</td></tr>
+    <tr data-step="3"><td><b class="blank" data-n="9" data-step="3">기생</b></td><td><span class="pm">+ / −</span> 한 종이 다른 종(숙주)에 붙어 양분을 빼앗는다</td><td>겨우살이와 참나무, 기생충과 사람</td></tr>
+    <tr data-step="4"><td>포식과 피식</td><td><span class="pm">+ / −</span> 잡아먹는 종(포식자)과 먹히는 종(피식자)</td><td>스라소니와 눈신토끼</td></tr>
+  </table>
+  <aside class="script">
+    <p>두 종이 이익을 보면 +, 손해를 보면 −, 영향이 없으면 0으로 나타냅니다.</p>
+    <p data-at="1">빈칸 8번, 공생. 상리 공생은 둘 다 이익입니다. 지난 시간 질소 고정의 뿌리혹박테리아가 여기 다시 나옵니다.</p>
+    <p data-at="2">편리공생은 한쪽만 이익입니다.</p>
+    <p data-at="3">빈칸 9번, 기생.</p>
+    <p data-at="4">포식자와 피식자의 개체 수는 서로 영향을 주며 주기적으로 오르내립니다.</p>
+  </aside>
+</section>
+
+<!-- 10 방형구법 -->
+<section class="slide" id="n02-quad" data-title="방형구법과 우점종" data-part="② 군집">
+  <p class="kicker">② 군집 · 식물 군집 조사</p>
+  <h2>방형구로 어떤 종이 가장 중요한지 찾는다</h2>
+  <svg viewBox="0 0 1400 180" width="1400" height="180" aria-label="풀밭에 놓은 네 개의 방형구 안에 종 A는 초록 원, 종 B는 주황 세모로 표시한 모식도">
+    <g fill="none" stroke="#495057" stroke-width="4">
+      <rect x="60" y="20" width="140" height="140"/><rect x="260" y="20" width="140" height="140"/><rect x="460" y="20" width="140" height="140"/><rect x="660" y="20" width="140" height="140"/>
+    </g>
+    <g fill="#2b8a3e"><circle cx="95" cy="55" r="12"/><circle cx="150" cy="80" r="12"/><circle cx="110" cy="130" r="12"/><circle cx="300" cy="60" r="12"/><circle cx="360" cy="120" r="12"/><circle cx="560" cy="70" r="12"/><circle cx="700" cy="120" r="12"/><circle cx="760" cy="50" r="12"/></g>
+    <g fill="#f59f00"><path d="M170 120 l14 24 h-28 z"/><path d="M320 100 l14 24 h-28 z"/><path d="M500 40 l14 24 h-28 z"/><path d="M520 110 l14 24 h-28 z"/></g>
+    <g font-size="24" font-weight="900"><text x="860" y="60" fill="#2b8a3e">● 종 A</text><text x="860" y="100" fill="#f59f00">▲ 종 B</text></g>
+    <text x="860" y="145" font-size="20" font-weight="700" fill="#495057">밀도: 개체 수 · 빈도: 나타난 방형구 수 · 피도: 덮은 면적</text>
+    <text x="1395" y="178" font-size="18" fill="#7b8598" text-anchor="end">⚠ 방형구 모식도 (계산은 다음 장)</text>
+  </svg>
+  <p class="big" data-step="1"><b class="blank" data-n="10" data-step="1">중요치</b> = 상대 밀도 + 상대 빈도 + 상대 피도</p>
+  <p class="big" data-step="2">중요치가 가장 큰 종 → 그 군집을 대표하는 <b class="blank" data-n="11" data-step="2">우점종</b></p>
+  <p class="small" data-step="1">상대 밀도(%) = 특정 종의 밀도 ÷ 조사한 모든 종의 밀도 합 × 100 (상대 빈도, 상대 피도도 같은 방법)</p>
+  <aside class="script">
+    <p>식물 군집은 일정한 크기의 틀인 방형구를 여러 곳에 놓고 조사합니다. 종마다 개체 수, 나타난 방형구 수, 덮은 면적을 셉니다.</p>
+    <p data-at="1">빈칸 10번, 중요치. 세 상댓값을 더합니다.</p>
+    <p data-at="2">빈칸 11번, 우점종. 개체 수만 많다고 우점종이 되는 것은 아니라는 점을 짚습니다.</p>
+  </aside>
+</section>
+
+<!-- 11 중요치 계산 -->
+<section class="slide soft" id="n02-calc" data-title="중요치 계산" data-part="② 군집">
+  <p class="kicker">② 군집 · 계산해 보기</p>
+  <h2>어느 종이 우점종일까?</h2>
+  <table class="ledger num">
+    <tr><th>종</th><th>상대 밀도(%)</th><th>상대 빈도(%)</th><th>상대 피도(%)</th><th>중요치</th></tr>
+    <tr><td>A</td><td>50</td><td>30</td><td>40</td><td data-step="1"><b>120</b></td></tr>
+    <tr><td>B</td><td>30</td><td>40</td><td>45</td><td data-step="1"><b>115</b></td></tr>
+    <tr><td>C</td><td>20</td><td>30</td><td>15</td><td data-step="1"><b>65</b></td></tr>
+  </table>
+  <p class="big center mt2" data-step="2">우점종은 중요치가 가장 큰 A — B는 상대 빈도와 상대 피도가 더 크지만 합은 A보다 작다</p>
+  <p class="small center" data-step="2">⚠ 가상의 조사 값 · 세 종의 상댓값은 각각 더하면 100</p>
+  <aside class="script">
+    <p>가상의 조사 결과입니다. 학생이 먼저 세 값을 더하게 합니다.</p>
+    <p data-at="1">A는 120, B는 115, C는 65입니다.</p>
+    <p data-at="2">B가 빈도와 피도는 더 크지만 합은 A가 가장 큽니다. 한 가지 값만 보고 판단하지 않는다는 점이 핵심입니다.</p>
+  </aside>
+</section>
+
+<!-- 12 천이 -->
+<section class="slide" id="n02-succ" data-title="군집의 천이" data-part="② 군집">
+  <p class="kicker">② 군집 · 시간에 따른 변화</p>
+  <h2>맨땅에서 숲까지, 군집은 차례로 바뀐다</h2>
+  <svg viewBox="0 0 1400 170" width="1400" height="170" aria-label="1차 천이에서 지의류와 이끼, 초원, 관목림, 양수림, 혼합림, 음수림 순서로 군집이 바뀌는 과정">
+    <defs><marker id="n02-s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#495057"/></marker></defs>
+    <g font-size="24" font-weight="900" text-anchor="middle">
+      <rect x="10" y="40" width="190" height="80" rx="18" fill="#f1f3f5" stroke="#868e96" stroke-width="4"/><text x="105" y="88" fill="#495057">지의류·이끼</text>
+      <rect x="240" y="40" width="190" height="80" rx="18" fill="#ebfbee" stroke="#8ce99a" stroke-width="4"/><text x="335" y="88" fill="#2b8a3e">초원</text>
+      <rect x="470" y="40" width="190" height="80" rx="18" fill="#d3f9d8" stroke="#69db7c" stroke-width="4"/><text x="565" y="88" fill="#2b8a3e">관목림</text>
+      <rect x="700" y="40" width="190" height="80" rx="18" fill="#b2f2bb" stroke="#40c057" stroke-width="4"/><text x="795" y="88" fill="#2b8a3e">양수림</text>
+      <rect x="930" y="40" width="190" height="80" rx="18" fill="#8ce99a" stroke="#2f9e44" stroke-width="4"/><text x="1025" y="88" fill="#1b5e20">혼합림</text>
+      <rect x="1160" y="40" width="230" height="80" rx="18" fill="#2f9e44" stroke="#1b5e20" stroke-width="4"/><text x="1275" y="88" fill="#fff">음수림</text>
+    </g>
+    <g stroke="#495057" stroke-width="5"><line x1="202" y1="80" x2="236" y2="80" marker-end="url(#n02-s)"/><line x1="432" y1="80" x2="466" y2="80" marker-end="url(#n02-s)"/><line x1="662" y1="80" x2="696" y2="80" marker-end="url(#n02-s)"/><line x1="892" y1="80" x2="926" y2="80" marker-end="url(#n02-s)"/><line x1="1122" y1="80" x2="1156" y2="80" marker-end="url(#n02-s)"/></g>
+    <text x="10" y="25" font-size="20" font-weight="800" fill="#495057">용암 대지처럼 토양이 없는 곳 (1차 천이)</text>
+    <text x="1395" y="160" font-size="18" fill="#7b8598" text-anchor="end">⚠ 육상 1차 천이의 대표적인 순서</text>
+  </svg>
+  <p class="big" data-step="1">군집의 종류와 구성이 시간에 따라 차례로 바뀌어 가는 것 → <b class="blank" data-n="12" data-step="1">천이</b></p>
+  <p class="big" data-step="2">천이의 마지막에 이르는 안정된 상태 → <b class="blank" data-n="13" data-step="2">극상</b> (예: 음수림)</p>
+  <p class="small" data-step="3">양수림 아래는 그늘져 양수의 어린나무는 잘 자라지 못하고, 그늘에서도 잘 자라는 음수가 늘어 음수림이 된다 · 산불 뒤처럼 토양이 남은 곳에서 시작하면 2차 천이 (초원부터, 더 빠름)</p>
+  <aside class="script">
+    <p>화산 폭발로 생긴 용암 대지에는 흙이 없습니다. 지의류가 먼저 들어와 바위를 부수고 흙을 만듭니다. 그다음 이끼, 풀, 키 작은 나무, 큰 나무 순으로 바뀝니다.</p>
+    <p data-at="1">빈칸 12번, 천이.</p>
+    <p data-at="2">빈칸 13번, 극상. 더 이상 크게 바뀌지 않는 안정된 군집입니다.</p>
+    <p data-at="3">양수림이 음수림으로 바뀌는 까닭은 숲 바닥에 닿는 빛의 양입니다. 지난 시간의 작용, 반작용과 이어서 설명할 수 있습니다.</p>
+  </aside>
+</section>
+
+<!-- 13 확인 -->
+<section class="slide" id="n02-check" data-title="확인 — 관계 고르기" data-part="정리">
+  <p class="kicker">확인 · 보기 고르기</p>
+  <h2>콩과 식물과 뿌리혹박테리아처럼 두 종이 모두 이익을 얻는 관계는?</h2>
+  <div class="opts" style="max-width:1200px">
+    <div class="opt wrong" data-step="1">㉠ 기생</div>
+    <div class="opt right" data-step="1">㉡ 상리 공생</div>
+    <div class="opt wrong" data-step="1">㉢ 종간 경쟁</div>
+  </div>
+  <aside class="script">
+    <p>손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">㉡입니다. 식물은 질소 화합물을, 세균은 양분과 살 곳을 얻습니다.</p>
+  </aside>
+</section>
+
+<!-- 14 정리 -->
+<section class="slide soft" id="n02-sum" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>같은 종끼리, 다른 종끼리 영향을 주고받는다</h2>
+  <ul class="sumlist">
+    <li data-k="1" data-step="1"><b>개체군 밀도</b> = 개체 수 ÷ 면적 · 실제 생장은 <b>환경 저항</b> 때문에 S자형, <b>환경 수용력</b> 가까이에서 멈춘다</li>
+    <li data-k="2" data-step="2">개체군 안: <b>텃세</b>, <b>순위제</b>, 리더제, 사회생활, 가족생활</li>
+    <li data-k="3" data-step="3">군집 안: <b>종간 경쟁</b>, <b>분서</b>, 상리 <b>공생</b>(+/+), 편리공생(+/0), <b>기생</b>·포식과 피식(+/−)</li>
+    <li data-k="4" data-step="4"><b>중요치</b> = 상대 밀도 + 상대 빈도 + 상대 피도 → 가장 크면 <b>우점종</b> · <b>천이</b>를 거쳐 <b>극상</b>에 이른다</li>
+  </ul>
+  <aside class="script">
+    <p>학습지를 덮고 한 줄씩 말로 먼저 떠올리게 한 다음 열어 줍니다.</p>
+  </aside>
+</section>
+
+<!-- 15 문제 -->
+<section class="slide" id="n02-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <h2>두 문제만 풀어 봅시다</h2>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. 닭이 모이를 먹는 순서가 힘의 세기에 따라 정해지는 것은?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="1">㉠ 텃세</div>
+        <div class="opt right" data-step="1">㉡ 순위제</div>
+        <div class="opt wrong" data-step="1">㉢ 분서</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. 실제 개체군의 생장 곡선이 S자형이 되는 까닭은?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="2">㉠ 출생률이 처음부터 0이라서</div>
+        <div class="opt right" data-step="2">㉡ 환경 저항이 작용해서</div>
+        <div class="opt wrong" data-step="2">㉢ 먹이가 끝없이 많아서</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">1번은 ㉡. 분서는 다른 종 사이의 관계입니다.</p>
+    <p data-at="2">2번은 ㉡. 공간 부족, 노폐물 축적 같은 환경 저항입니다.</p>
+  </aside>
+</section>
+
+<!-- 16 교실에서 해 보기 · 다음 시간 -->
+<section class="slide dark" id="n02-next" data-title="교실에서 해 보기 · 다음 시간" data-part="정리">
+  <p class="kicker">교실에서 해 보기</p>
+  <h2>우리 동네 생물의 상호작용 찾기</h2>
+  <div class="cols">
+    <div class="card"><h3>모둠 활동</h3><p>모둠마다 개체군 안 상호작용 하나와 군집 안 상호작용 하나를 맡아 우리 주변이나 믿을 만한 자료에서 예를 찾고, +/− 표시와 함께 한 장으로 정리해 발표해 보자.</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">칠판모드 목록으로 →</a></p></div>
+    <div class="card"><h3>다음 시간 · Ⅱ-1 자극에 대한 반응과 항상성</h3><p>Ⅰ단원을 마치고, 우리 몸이 자극을 받아들이고 반응하는 신경의 작용으로 넘어갑니다.</p></div>
+  </div>
+  <aside class="script">
+    <p>출처를 꼭 쓰게 하고, 예가 개체군 안의 관계인지 다른 종 사이의 관계인지 먼저 구분하게 합니다.</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+<script src="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/video-links.js" defer></script>
+</body>
+</html>
